@@ -5,17 +5,152 @@
     "1000000000": {
       "psgc": "1000000000",
       "name": "Region X (Northern Mindanao)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-1000-ocd-region10",
+          "agency": "Office of Civil Defense (OCD) Region X Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Northern Mindanao regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(088) 857-3988",
+              "dial": "+63888573988",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region X Operations Center telefax",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.deped.gov.ph/"
+            },
+            {
+              "display": "0917-159-4486",
+              "dial": "+639171594486",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.deped.gov.ph/"
+            },
+            {
+              "display": "0917-316-6160",
+              "dial": "+639173166160",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.deped.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "1100000000": {
       "psgc": "1100000000",
       "name": "Region XI (Davao Region)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-1100-ocd-region11",
+          "agency": "Office of Civil Defense (OCD) Region XI Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Davao Region disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(082) 233-0295",
+              "dial": "+63822330295",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region XI Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
+            },
+            {
+              "display": "0917-178-9711",
+              "dial": "+639171789711",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            },
+            {
+              "display": "0939-373-0049",
+              "dial": "+639393730049",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            }
+          ]
+        }
+      ]
     },
     "1200000000": {
       "psgc": "1200000000",
       "name": "Region XII (SOCCSKSARGEN)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-1200-ocd-region12",
+          "agency": "Office of Civil Defense (OCD) Region XII Operations Center",
+          "category": "drrmo",
+          "coverage_note": "SOCCSKSARGEN regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(083) 553-2994",
+              "dial": "+63835532994",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region XII Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dost.gov.ph/"
+            },
+            {
+              "display": "0917-770-7771",
+              "dial": "+639177707771",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            }
+          ]
+        }
+      ]
     },
     "1300000000": {
       "psgc": "1300000000",
@@ -53,6 +188,51 @@
               "source_url": "https://mmda.gov.ph/"
             }
           ]
+        },
+        {
+          "id": "reg-1300-ocd-ncr",
+          "agency": "Office of Civil Defense (OCD) NCR Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Metro Manila regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(02) 8421-1918",
+              "dial": "+63284211918",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD NCR Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            },
+            {
+              "display": "(02) 8913-2786",
+              "dial": "+63289132786",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            },
+            {
+              "display": "0917-827-6325",
+              "dial": "+639178276325",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            }
+          ]
         }
       ],
       "updated_at": "2026-12-11"
@@ -60,72 +240,773 @@
     "1400000000": {
       "psgc": "1400000000",
       "name": "Cordillera Administrative Region (CAR)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-1400-ocd-car",
+          "agency": "Office of Civil Defense (OCD) CAR Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Cordillera regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(074) 619-0986",
+              "dial": "+63746190986",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD CAR Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dilg.gov.ph/"
+            },
+            {
+              "display": "(074) 304-2256",
+              "dial": "+63743042256",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dilg.gov.ph/"
+            },
+            {
+              "display": "0916-507-0989",
+              "dial": "+639165070989",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dilg.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "1600000000": {
       "psgc": "1600000000",
       "name": "Region XIII (Caraga)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-1600-ocd-caraga",
+          "agency": "Office of Civil Defense (OCD) Caraga Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Caraga regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(085) 342-8753",
+              "dial": "+63853428753",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Caraga Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philgeps.gov.ph/"
+            },
+            {
+              "display": "0947-946-8145",
+              "dial": "+639479468145",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.deped.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "1700000000": {
       "psgc": "1700000000",
       "name": "MIMAROPA Region",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-1700-ocd-mimaropa",
+          "agency": "Office of Civil Defense (OCD) MIMAROPA Operations Center",
+          "category": "drrmo",
+          "coverage_note": "MIMAROPA regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(043) 723-4248",
+              "dial": "+63437234248",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD MIMAROPA Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            },
+            {
+              "display": "(043) 702-9361",
+              "dial": "+63437029361",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            },
+            {
+              "display": "0917-533-0400",
+              "dial": "+639175330400",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            },
+            {
+              "display": "0908-820-5177",
+              "dial": "+639088205177",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "1800000000": {
       "psgc": "1800000000",
       "name": "Negros Island Region (NIR)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-1800-ocd-nir",
+          "agency": "Office of Civil Defense (OCD) Negros Island Region Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Negros Island Region disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "0954-357-8896",
+              "dial": "+639543578896",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "notes": "OCD NIR / RDRRMC NIR hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://depednir.net/"
+            }
+          ]
+        }
+      ]
     },
     "1900000000": {
       "psgc": "1900000000",
       "name": "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-1900-readi-barmm",
+          "agency": "BARMM Rapid Emergency Action on Disaster Incidence (READi-BARMM)",
+          "category": "drrmo",
+          "coverage_note": "MILG-BARMM regional disaster emergency operations center.",
+          "numbers": [
+            {
+              "display": "0996-301-8777",
+              "dial": "+639963018777",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "READi-BARMM Emergency Operations Center hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://bangsamoro.gov.ph/"
+            },
+            {
+              "display": "0936-339-5221",
+              "dial": "+639363395221",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://bangsamoro.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "reg-1900-ocd-barmm",
+          "agency": "Office of Civil Defense (OCD) BARMM Operations Center",
+          "category": "drrmo",
+          "coverage_note": "OCD regional disaster coordination for BARMM.",
+          "numbers": [
+            {
+              "display": "(064) 431-0001",
+              "dial": "+63644310001",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD BARMM Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            },
+            {
+              "display": "(064) 552-1535",
+              "dial": "+63645521535",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            },
+            {
+              "display": "0927-712-7466",
+              "dial": "+639277127466",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            }
+          ]
+        }
+      ]
     },
     "0100000000": {
       "psgc": "0100000000",
       "name": "Region I (Ilocos Region)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-0100-ocd-region1",
+          "agency": "Office of Civil Defense (OCD) Region I Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Ilocos Region disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(072) 607-6528",
+              "dial": "+63726076528",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region I Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            },
+            {
+              "display": "0917-300-5096",
+              "dial": "+639173005096",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            }
+          ]
+        }
+      ]
     },
     "0200000000": {
       "psgc": "0200000000",
       "name": "Region II (Cagayan Valley)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-0200-ocd-region2",
+          "agency": "Office of Civil Defense (OCD) Region II Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Cagayan Valley regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(078) 304-1630",
+              "dial": "+63783041630",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region II Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            },
+            {
+              "display": "(078) 304-1631",
+              "dial": "+63783041631",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            },
+            {
+              "display": "0927-425-1954",
+              "dial": "+639274251954",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            }
+          ]
+        }
+      ]
     },
     "0300000000": {
       "psgc": "0300000000",
       "name": "Region III (Central Luzon)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-0300-ocd-region3",
+          "agency": "Office of Civil Defense (OCD) Region III Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Central Luzon regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(045) 455-0033",
+              "dial": "+63454550033",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region III Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/"
+            },
+            {
+              "display": "(045) 455-1526",
+              "dial": "+63454551526",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            },
+            {
+              "display": "0917-547-2805",
+              "dial": "+639175472805",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/"
+            },
+            {
+              "display": "0939-939-3051",
+              "dial": "+639399393051",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            }
+          ]
+        }
+      ]
     },
     "0400000000": {
       "psgc": "0400000000",
       "name": "Region IV-A (CALABARZON)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-0400-ocd-region4a",
+          "agency": "Office of Civil Defense (OCD) Region IV-A Operations Center",
+          "category": "drrmo",
+          "coverage_note": "CALABARZON regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(049) 531-7266",
+              "dial": "+63495317266",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region IV-A Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.deped.gov.ph/"
+            },
+            {
+              "display": "(049) 531-7279",
+              "dial": "+63495317279",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.deped.gov.ph/"
+            },
+            {
+              "display": "(049) 834-4244",
+              "dial": "+63498344244",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.deped.gov.ph/"
+            },
+            {
+              "display": "0908-889-8948",
+              "dial": "+639088898948",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.deped.gov.ph/"
+            },
+            {
+              "display": "0917-809-3903",
+              "dial": "+639178093903",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.deped.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0500000000": {
       "psgc": "0500000000",
       "name": "Region V (Bicol Region)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-0500-ocd-region5",
+          "agency": "Office of Civil Defense (OCD) Region V Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Bicol Region disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(052) 742-1176",
+              "dial": "+63527421176",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region V Operations Center telefax",
+              "verified_at": "2026-12-11",
+              "source_url": "https://depediriga.ph/"
+            },
+            {
+              "display": "0917-574-7880",
+              "dial": "+639175747880",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://depediriga.ph/"
+            },
+            {
+              "display": "0928-505-3861",
+              "dial": "+639285053861",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://depediriga.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0600000000": {
       "psgc": "0600000000",
       "name": "Region VI (Western Visayas)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-0600-ocd-region6",
+          "agency": "Office of Civil Defense (OCD) Region VI Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Western Visayas regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(033) 337-6671",
+              "dial": "+63333376671",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region VI Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dilg.gov.ph/"
+            },
+            {
+              "display": "(033) 509-7971",
+              "dial": "+63335097971",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dilg.gov.ph/"
+            },
+            {
+              "display": "0949-180-6115",
+              "dial": "+639491806115",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            }
+          ]
+        }
+      ]
     },
     "0700000000": {
       "psgc": "0700000000",
       "name": "Region VII (Central Visayas)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-0700-ocd-region7",
+          "agency": "Office of Civil Defense (OCD) Region VII Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Central Visayas regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(032) 410-6451",
+              "dial": "+63324106451",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region VII Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philgeps.gov.ph/"
+            },
+            {
+              "display": "(032) 253-8730",
+              "dial": "+63322538730",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            },
+            {
+              "display": "0917-704-1070",
+              "dial": "+639177041070",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            }
+          ]
+        }
+      ]
     },
     "0800000000": {
       "psgc": "0800000000",
       "name": "Region VIII (Eastern Visayas)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-0800-ocd-region8",
+          "agency": "Office of Civil Defense (OCD) Region VIII Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Eastern Visayas regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(053) 530-4935",
+              "dial": "+63535304935",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region VIII Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dswd.gov.ph/"
+            },
+            {
+              "display": "(053) 523-1112",
+              "dial": "+63535231112",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dswd.gov.ph/"
+            },
+            {
+              "display": "0917-842-7606",
+              "dial": "+639178427606",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            }
+          ]
+        }
+      ]
     },
     "0900000000": {
       "psgc": "0900000000",
       "name": "Region IX (Zamboanga Peninsula)",
-      "contacts": []
+      "updated_at": "2026-12-11",
+      "contacts": [
+        {
+          "id": "reg-0900-ocd-region9",
+          "agency": "Office of Civil Defense (OCD) Region IX Operations Center",
+          "category": "drrmo",
+          "coverage_note": "Zamboanga Peninsula regional disaster risk reduction and emergency operations center.",
+          "numbers": [
+            {
+              "display": "(062) 925-6854",
+              "dial": "+63629256854",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "OCD Region IX Operations Center line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://depdev.gov.ph/"
+            },
+            {
+              "display": "(062) 945-0969",
+              "dial": "+63629450969",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            },
+            {
+              "display": "0915-647-8884",
+              "dial": "+639156478884",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms",
+                "viber"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philembassy.org.au/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

@@ -11,7 +11,56 @@
       "name": "Leyte",
       "type": "province",
       "slug": "leyte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "pnp-08037-leyte-ppo",
+          "agency": "Leyte Police Provincial Office (LPPO)",
+          "category": "police",
+          "coverage_note": "Province-wide police tactical operations center for Leyte.",
+          "numbers": [
+            {
+              "display": "(053) 888-3403",
+              "dial": "+63538883403",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Operations Branch",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0915-358-4617",
+              "dial": "+639153584617",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0998-847-9590",
+              "dial": "+639988479590",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "unknown",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Office of the Provincial Director",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        }
+      ]
     },
     "0803701000": {
       "psgc": "0803701000",
@@ -313,7 +362,75 @@
       "type": "huc",
       "slug": "city-of-tacloban--leyte",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "pnp-08316-tacloban-cpo",
+          "agency": "Tacloban City Police Office (TCPO)",
+          "category": "police",
+          "coverage_note": "Tacloban City 24/7 police tactical operations center.",
+          "numbers": [
+            {
+              "display": "(053) 888-0628",
+              "dial": "+63538880628",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0917-631-7752",
+              "dial": "+639176317752",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0998-598-6679",
+              "dial": "+639985986679",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "prc-08316-leyte-chapter",
+          "agency": "Philippine Red Cross — Leyte Chapter",
+          "category": "medical",
+          "coverage_note": "Humanitarian, blood services, and disaster relief in Tacloban and Leyte.",
+          "numbers": [
+            {
+              "display": "(053) 321-3330",
+              "dial": "+63533213330",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

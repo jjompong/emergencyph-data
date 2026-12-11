@@ -54,7 +54,66 @@
       "name": "City of Biñan",
       "type": "city",
       "slug": "city-of-binan--laguna",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0403403-binan-cdrrmo",
+          "agency": "Biñan City DRRMO (BIÑAN 911)",
+          "category": "drrmo",
+          "coverage_note": "City-wide 24/7 emergency response for City of Biñan.",
+          "numbers": [
+            {
+              "display": "(049) 523-5911",
+              "dial": "+63495235911",
+              "type": "landline",
+              "carrier": "pldt",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.binan.gov.ph/"
+            },
+            {
+              "display": "(049) 513-9111",
+              "dial": "+63495139111",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Intelco landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.binan.gov.ph/"
+            },
+            {
+              "display": "0908-891-9711",
+              "dial": "+639088919711",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.binan.gov.ph/"
+            },
+            {
+              "display": "0917-120-8911",
+              "dial": "+639171208911",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.binan.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0403404000": {
       "psgc": "0403404000",
@@ -68,7 +127,27 @@
       "name": "City of Calamba",
       "type": "city",
       "slug": "city-of-calamba--laguna",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0403405-calamba-ldrrmd",
+          "agency": "Calamba City LDRRMD / City Hall",
+          "category": "drrmo",
+          "coverage_note": "City emergency and disaster dispatch for City of Calamba.",
+          "numbers": [
+            {
+              "display": "(049) 545-6789",
+              "dial": "+63495456789",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://calambacity.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0403406000": {
       "psgc": "0403406000",
@@ -229,7 +308,39 @@
       "name": "City of Santa Rosa",
       "type": "city",
       "slug": "city-of-santa-rosa--laguna",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0403428-santa-rosa-city-hall",
+          "agency": "City of Santa Rosa LGU Trunklines",
+          "category": "drrmo",
+          "coverage_note": "City government trunklines for City of Santa Rosa.",
+          "numbers": [
+            {
+              "display": "(049) 530-0015",
+              "dial": "+63495300015",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://santarosacity.gov.ph/"
+            },
+            {
+              "display": "(02) 8519-4024",
+              "dial": "+63285194024",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Metro Manila direct line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://santarosacity.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0403429000": {
       "psgc": "0403429000",
