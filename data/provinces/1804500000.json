@@ -11,7 +11,72 @@
       "name": "Negros Occidental",
       "type": "province",
       "slug": "negros-occidental",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "pnp-18045-negocc-ppo",
+          "agency": "Negros Occidental Police Provincial Office (NOCPPO)",
+          "category": "police",
+          "coverage_note": "Province-wide police tactical operations center for Negros Occidental.",
+          "numbers": [
+            {
+              "display": "0998-598-7409",
+              "dial": "+639985987409",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0950-987-0349",
+              "dial": "+639509870349",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0908-695-1938",
+              "dial": "+639086951938",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0998-967-4399",
+              "dial": "+639989674399",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "unknown",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Office of the Provincial Director",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        }
+      ]
     },
     "1804502000": {
       "psgc": "1804502000",
@@ -236,7 +301,193 @@
       "type": "huc",
       "slug": "city-of-bacolod--negros-occidental",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-18302-bacolod-cdrrmo",
+          "agency": "Bacolod City DRRMO (CDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Bacolod City 24/7 emergency dispatch and disaster response.",
+          "numbers": [
+            {
+              "display": "(034) 432-3871",
+              "dial": "+63344323871",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+            },
+            {
+              "display": "(034) 432-3872",
+              "dial": "+63344323872",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+            },
+            {
+              "display": "(034) 432-3873",
+              "dial": "+63344323873",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+            },
+            {
+              "display": "0930-243-4706",
+              "dial": "+639302434706",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+            },
+            {
+              "display": "(034) 432-3879",
+              "dial": "+63344323879",
+              "type": "landline",
+              "hours": "office_hours",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Admin office (office hours only)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+            },
+            {
+              "display": "(034) 469-8932",
+              "dial": "+63344698932",
+              "type": "landline",
+              "hours": "office_hours",
+              "channels": [
+                "voice"
+              ],
+              "notes": "LDRRMO office (office hours only)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+            }
+          ]
+        },
+        {
+          "id": "bfp-18302-bacolod",
+          "agency": "Bureau of Fire Protection (BFP) — Bacolod City",
+          "category": "fire",
+          "coverage_note": "Fire emergency dispatch in Bacolod City.",
+          "numbers": [
+            {
+              "display": "(034) 434-5022",
+              "dial": "+63344345022",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://bacolodcity.gov.ph/bfp-new-years-call-with-mabb/"
+            },
+            {
+              "display": "0968-865-1001",
+              "dial": "+639688651001",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://bacolodcity.gov.ph/bfp-new-years-call-with-mabb/"
+            }
+          ]
+        },
+        {
+          "id": "pnp-18302-bacolod-cpo",
+          "agency": "Bacolod City Police Office (BCPO)",
+          "category": "police",
+          "coverage_note": "Bacolod City 24/7 police headquarters and tactical operations center.",
+          "numbers": [
+            {
+              "display": "(034) 433-6566",
+              "dial": "+63344336566",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.bacolodcity.gov.ph/wp-content/uploads/2026/02/Bacolod-City-DRRM-Plan-2026-2028-Annexes.pdf"
+            },
+            {
+              "display": "0907-278-0149",
+              "dial": "+639072780149",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "prc-18302-bacolod-chapter",
+          "agency": "Philippine Red Cross — Negros Occidental–Bacolod City Chapter",
+          "category": "medical",
+          "coverage_note": "Blood services, ambulance, and disaster response in Bacolod and Negros Occidental.",
+          "numbers": [
+            {
+              "display": "(034) 434-9122",
+              "dial": "+63344349122",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://bacolodcity.gov.ph/contact-us/"
+            },
+            {
+              "display": "(034) 432-7196",
+              "dial": "+63344327196",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://bacolodcity.gov.ph/contact-us/"
+            },
+            {
+              "display": "(034) 434-9286",
+              "dial": "+63344349286",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Blood services / fax",
+              "verified_at": "2026-12-11",
+              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

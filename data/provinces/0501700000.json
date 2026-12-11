@@ -11,7 +11,68 @@
       "name": "Camarines Sur",
       "type": "province",
       "slug": "camarines-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-05017-camarines-sur-edmero",
+          "agency": "Camarines Sur EDMERO / PDRRMO",
+          "category": "drrmo",
+          "coverage_note": "Province-wide disaster management and 24/7 emergency response (EDMERO) for Camarines Sur.",
+          "numbers": [
+            {
+              "display": "0998-576-2071",
+              "dial": "+639985762071",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "EDMERO 24/7 emergency hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pili.gov.ph/"
+            },
+            {
+              "display": "0998-576-2072",
+              "dial": "+639985762072",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "EDMERO 24/7 emergency hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pili.gov.ph/"
+            },
+            {
+              "display": "(054) 477-7000",
+              "dial": "+63544777000",
+              "type": "landline",
+              "hours": "office_hours",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Camarines Sur Provincial Capitol main line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://camarinessur.gov.ph/"
+            },
+            {
+              "display": "(054) 881-2888",
+              "dial": "+63548812888",
+              "type": "landline",
+              "hours": "office_hours",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Camarines Sur Provincial Capitol main line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://camarinessur.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0501701000": {
       "psgc": "0501701000",
@@ -179,7 +240,67 @@
       "name": "City of Naga",
       "type": "city",
       "slug": "city-of-naga--camarines-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0501724-naga-cdrrmo",
+          "agency": "Naga City Central Command Center & CDRRMO",
+          "category": "drrmo",
+          "coverage_note": "City-wide 24/7 emergency dispatch and disaster response for Naga City.",
+          "numbers": [
+            {
+              "display": "(054) 472-3000",
+              "dial": "+63544723000",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Central Command Center hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://naga.gov.ph/"
+            },
+            {
+              "display": "(054) 871-2050",
+              "dial": "+63548712050",
+              "type": "landline",
+              "carrier": "pldt",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Local 3000 (ComCen) / Local 3060 (CDRRMO)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://naga.gov.ph/"
+            },
+            {
+              "display": "(054) 205-2980",
+              "dial": "+63542052980",
+              "type": "landline",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Local 3060 (CDRRMO)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://naga.gov.ph/"
+            },
+            {
+              "display": "0963-220-9700",
+              "dial": "+639632209700",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://naga.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0501725000": {
       "psgc": "0501725000",

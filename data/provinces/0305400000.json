@@ -11,14 +11,69 @@
       "name": "Pampanga",
       "type": "province",
       "slug": "pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-03054-pampanga-pdrrmo",
+          "agency": "Pampanga Provincial DRRMO (PDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Province-wide disaster response and emergency operations for Pampanga.",
+          "numbers": [
+            {
+              "display": "(045) 455-0278",
+              "dial": "+63454550278",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://region3.dilg.gov.ph/"
+            },
+            {
+              "display": "0961-645-8886",
+              "dial": "+639616458886",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://region3.dilg.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0305402000": {
       "psgc": "0305402000",
       "name": "Apalit",
       "type": "municipality",
       "slug": "apalit--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305402-apalit-mdrrmo",
+          "agency": "Apalit Municipal DRRMO (MDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Municipal disaster response for Apalit, Pampanga.",
+          "numbers": [
+            {
+              "display": "0998-180-9077",
+              "dial": "+639981809077",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://region3.dilg.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0305403000": {
       "psgc": "0305403000",
@@ -32,7 +87,29 @@
       "name": "Bacolor",
       "type": "municipality",
       "slug": "bacolor--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305404-bacolor-mdrrmo",
+          "agency": "Bacolor Municipal DRRMO (MDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Municipal disaster response for Bacolor, Pampanga.",
+          "numbers": [
+            {
+              "display": "0966-136-5586",
+              "dial": "+639661365586",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://region3.dilg.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0305405000": {
       "psgc": "0305405000",
@@ -46,7 +123,29 @@
       "name": "Floridablanca",
       "type": "municipality",
       "slug": "floridablanca--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305406-floridablanca-mdrrmo",
+          "agency": "Floridablanca Municipal DRRMO (MDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Municipal disaster response for Floridablanca, Pampanga.",
+          "numbers": [
+            {
+              "display": "0962-126-6282",
+              "dial": "+639621266282",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://region3.dilg.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0305407000": {
       "psgc": "0305407000",
@@ -60,7 +159,29 @@
       "name": "Lubao",
       "type": "municipality",
       "slug": "lubao--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305408-lubao-mdrrmo",
+          "agency": "Lubao Municipal DRRMO (MDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Municipal disaster response for Lubao, Pampanga.",
+          "numbers": [
+            {
+              "display": "0933-825-0590",
+              "dial": "+639338250590",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://region3.dilg.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0305409000": {
       "psgc": "0305409000",
@@ -116,7 +237,38 @@
       "name": "City of San Fernando",
       "type": "city",
       "slug": "city-of-san-fernando--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305416-san-fernando-cdrrmo",
+          "agency": "City of San Fernando DRRMO (CDRRMO / SAFRU)",
+          "category": "drrmo",
+          "coverage_note": "City rescue and disaster response for City of San Fernando (provincial capital).",
+          "numbers": [
+            {
+              "display": "(045) 649-6076",
+              "dial": "+63456496076",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofsanfernando.gov.ph/"
+            },
+            {
+              "display": "(045) 961-4357",
+              "dial": "+63459614357",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofsanfernando.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0305417000": {
       "psgc": "0305417000",
@@ -166,7 +318,89 @@
       "type": "huc",
       "slug": "city-of-angeles--pampanga",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-03301-angeles-cdrrmo",
+          "agency": "Angeles City DRRMO (ACDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "City-wide 24/7 disaster response and rescue for Angeles City.",
+          "numbers": [
+            {
+              "display": "0917-851-9581",
+              "dial": "+639178519581",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://e.gov.ph/"
+            },
+            {
+              "display": "0998-842-7746",
+              "dial": "+639988427746",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://e.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-03301-angeles-pnp",
+          "agency": "Angeles City Police Office (PNP)",
+          "category": "police",
+          "coverage_note": "City police tactical operations center for Angeles City.",
+          "numbers": [
+            {
+              "display": "0908-377-0144",
+              "dial": "+639083770144",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
+            },
+            {
+              "display": "0977-742-8000",
+              "dial": "+639777428000",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
+            },
+            {
+              "display": "0998-598-5524",
+              "dial": "+639985985524",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

@@ -28,6 +28,29 @@
               ],
               "verified_at": "2026-12-11",
               "source_url": "http://albay.gov.ph/"
+            },
+            {
+              "display": "(052) 480-5222",
+              "dial": "+63524805222",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "APSEMO 24/7 operations hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://dilg.gov.ph/"
+            },
+            {
+              "display": "(052) 742-0149",
+              "dial": "+63527420149",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://dilg.gov.ph/"
             }
           ]
         }
@@ -73,7 +96,27 @@
       "name": "City of Legazpi",
       "type": "city",
       "slug": "city-of-legazpi--albay",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0500506-legazpi-cdrrmo",
+          "agency": "Legazpi City DRRMO (CDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "City disaster response and emergency operations for Legazpi City (provincial capital).",
+          "numbers": [
+            {
+              "display": "(052) 431-0330",
+              "dial": "+63524310330",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://legazpi.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0500507000": {
       "psgc": "0500507000",

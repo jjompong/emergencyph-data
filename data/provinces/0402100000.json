@@ -32,7 +32,89 @@
       "name": "City of Bacoor",
       "type": "city",
       "slug": "city-of-bacoor--cavite",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0402103-bacoor-bdrrmo",
+          "agency": "Bacoor DRRMO (BDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "City disaster response and rescue for City of Bacoor.",
+          "numbers": [
+            {
+              "display": "(046) 417-0727",
+              "dial": "+63464170727",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://bacoor.gov.ph/"
+            },
+            {
+              "display": "(046) 477-1041",
+              "dial": "+63464771041",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "BDRRMO staff line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://bacoor.gov.ph/"
+            },
+            {
+              "display": "(046) 477-1100",
+              "dial": "+63464771100",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "BDRRMO office line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://bacoor.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0402103-bacoor-bfp",
+          "agency": "Bacoor City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "City fire response for City of Bacoor.",
+          "numbers": [
+            {
+              "display": "(046) 417-6060",
+              "dial": "+63464176060",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://bacoor.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0402103-bacoor-pnp",
+          "agency": "Bacoor City Police Station (PNP)",
+          "category": "police",
+          "coverage_note": "City police response for City of Bacoor.",
+          "numbers": [
+            {
+              "display": "(046) 417-6366",
+              "dial": "+63464176366",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://bacoor.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0402104000": {
       "psgc": "0402104000",
@@ -46,7 +128,164 @@
       "name": "City of Cavite",
       "type": "city",
       "slug": "city-of-cavite--cavite",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0402105-cavite-city-cdrrmo",
+          "agency": "Cavite City DRRMO (CDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "City disaster response and rescue for Cavite City.",
+          "numbers": [
+            {
+              "display": "(046) 484-9600",
+              "dial": "+63464849600",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cavitecity.gov.ph/"
+            },
+            {
+              "display": "(046) 852-2967",
+              "dial": "+63468522967",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cavitecity.gov.ph/"
+            },
+            {
+              "display": "0948-515-0632",
+              "dial": "+639485150632",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cavitecity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0402105-cavite-city-bfp",
+          "agency": "Cavite City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "City fire response for Cavite City.",
+          "numbers": [
+            {
+              "display": "(046) 431-0308",
+              "dial": "+63464310308",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cavitecity.gov.ph/"
+            },
+            {
+              "display": "(046) 484-2899",
+              "dial": "+63464842899",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cavitecity.gov.ph/"
+            },
+            {
+              "display": "0908-950-8557",
+              "dial": "+639089508557",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cavitecity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0402105-cavite-city-pnp",
+          "agency": "Cavite City Police Station (PNP)",
+          "category": "police",
+          "coverage_note": "City police response for Cavite City.",
+          "numbers": [
+            {
+              "display": "(046) 431-2292",
+              "dial": "+63464312292",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cavitecity.gov.ph/"
+            },
+            {
+              "display": "0906-360-6656",
+              "dial": "+639063606656",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cavitecity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0402105-cavite-city-cho",
+          "agency": "Cavite City Health Office (CHO)",
+          "category": "medical",
+          "coverage_note": "City health and medical support for Cavite City.",
+          "numbers": [
+            {
+              "display": "(046) 431-0752",
+              "dial": "+63464310752",
+              "type": "landline",
+              "hours": "office_hours",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cavitecity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0402105-cavite-city-redcross",
+          "agency": "Philippine Red Cross - Cavite City Chapter",
+          "category": "medical",
+          "coverage_note": "Emergency medical and rescue support in Cavite City.",
+          "numbers": [
+            {
+              "display": "(046) 431-0562",
+              "dial": "+63464310562",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cavitecity.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0402106000": {
       "psgc": "0402106000",
@@ -74,7 +313,49 @@
       "name": "City of Imus",
       "type": "city",
       "slug": "city-of-imus--cavite",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0402109-imus-cdrrmo",
+          "agency": "City of Imus 24/7 Emergency Hotline",
+          "category": "drrmo",
+          "coverage_note": "City-wide 24/7 emergency response for City of Imus.",
+          "numbers": [
+            {
+              "display": "(046) 888-9911",
+              "dial": "+63468889911",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofimus.gov.ph/"
+            },
+            {
+              "display": "(046) 888-9910",
+              "dial": "+63468889910",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofimus.gov.ph/"
+            },
+            {
+              "display": "(046) 888-9912",
+              "dial": "+63468889912",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofimus.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0402110000": {
       "psgc": "0402110000",
@@ -165,7 +446,28 @@
       "name": "City of Trece Martires",
       "type": "city",
       "slug": "city-of-trece-martires--cavite",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0402122-trece-martires-city-hall",
+          "agency": "Trece Martires City Government Main Hotline",
+          "category": "drrmo",
+          "coverage_note": "City Government operator / main hotline for Trece Martires City (provincial capital).",
+          "numbers": [
+            {
+              "display": "(046) 419-1313",
+              "dial": "+63464191313",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "City Government operator / main hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://trecemartirescity.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0402123000": {
       "psgc": "0402123000",

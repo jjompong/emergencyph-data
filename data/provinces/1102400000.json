@@ -11,7 +11,88 @@
       "name": "Davao del Sur",
       "type": "province",
       "slug": "davao-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-11024-davaodelsur-pdrrmo",
+          "agency": "Davao del Sur Provincial DRRMO (PDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Province-wide disaster risk reduction and emergency response in Davao del Sur.",
+          "numbers": [
+            {
+              "display": "(082) 553-9620",
+              "dial": "+63825539620",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://davaodelsur.gov.ph/directory"
+            },
+            {
+              "display": "0918-450-7413",
+              "dial": "+639184507413",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "unknown",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://davaodelsur.gov.ph/directory"
+            }
+          ]
+        },
+        {
+          "id": "pnp-11024-davaodelsur-ppo",
+          "agency": "Davao del Sur Police Provincial Office (DSPPO)",
+          "category": "police",
+          "coverage_note": "Province-wide police tactical operations center for Davao del Sur.",
+          "numbers": [
+            {
+              "display": "(082) 233-2173",
+              "dial": "+63822332173",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0998-578-5221",
+              "dial": "+639985785221",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0998-967-4146",
+              "dial": "+639989674146",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "unknown",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Office of the Provincial Director",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        }
+      ]
     },
     "1102401000": {
       "psgc": "1102401000",
@@ -144,6 +225,227 @@
               ],
               "verified_at": "2026-12-11",
               "source_url": "https://www.davaocity.gov.ph/"
+            },
+            {
+              "display": "(082) 295-2387",
+              "dial": "+63822952387",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "CDRRMO Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://davaocity.gov.ph/disaster-risk-reduction-and-management-office/"
+            },
+            {
+              "display": "(082) 224-2535",
+              "dial": "+63822242535",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "CDRRMO Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://davaocity.gov.ph/disaster-risk-reduction-and-management-office/"
+            },
+            {
+              "display": "(082) 285-8984",
+              "dial": "+63822858984",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "CDRRMO Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://davaocity.gov.ph/disaster-risk-reduction-and-management-office/"
+            },
+            {
+              "display": "0906-367-4671",
+              "dial": "+639063674671",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "CDRRMO Operation Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://onlineservices.davaocity.gov.ph/"
+            },
+            {
+              "display": "0939-340-5675",
+              "dial": "+639393405675",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "CDRRMO Operation Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://onlineservices.davaocity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "bfp-11307-davao",
+          "agency": "Bureau of Fire Protection (BFP) — Davao City Fire District",
+          "category": "fire",
+          "coverage_note": "Fire emergency dispatch and rescue for Davao City.",
+          "numbers": [
+            {
+              "display": "(082) 221-6658",
+              "dial": "+63822216658",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://onlineservices.davaocity.gov.ph/"
+            },
+            {
+              "display": "(082) 221-3989",
+              "dial": "+63822213989",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Telefax",
+              "verified_at": "2026-12-11",
+              "source_url": "https://onlineservices.davaocity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "pnp-11307-davao-cpo",
+          "agency": "Davao City Police Office (DCPO)",
+          "category": "police",
+          "coverage_note": "Davao City 24/7 police tactical operations center.",
+          "numbers": [
+            {
+              "display": "(082) 224-1313",
+              "dial": "+63822241313",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0916-659-2576",
+              "dial": "+639166592576",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0917-722-9640",
+              "dial": "+639177229640",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "prc-11307-davao-chapter",
+          "agency": "Philippine Red Cross — Davao City Chapter",
+          "category": "medical",
+          "coverage_note": "Blood services and humanitarian emergency response in Davao City.",
+          "numbers": [
+            {
+              "display": "(082) 227-3949",
+              "dial": "+63822273949",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
+            },
+            {
+              "display": "(082) 227-6650",
+              "dial": "+63822276650",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
+            }
+          ]
+        },
+        {
+          "id": "doh-11307-spmc-ipbm",
+          "agency": "DOH / SPMC-IPBM Mental Health Crisis Hotline",
+          "category": "crisis",
+          "coverage_note": "Southern Philippines Medical Center mental health crisis support.",
+          "numbers": [
+            {
+              "display": "(082) 227-1513",
+              "dial": "+63822271513",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Daily 8:00 AM–10:00 PM",
+              "verified_at": "2026-12-11",
+              "source_url": "https://ro11.doh.gov.ph/agarang-kalinga-sa-panahon-ng-krisis-doh-spmc-ipbm-hotline-kaagapay-para-sa-mental-health/"
+            },
+            {
+              "display": "0947-388-5431",
+              "dial": "+639473885431",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "unknown",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Daily 8:00 AM–10:00 PM",
+              "verified_at": "2026-12-11",
+              "source_url": "https://ro11.doh.gov.ph/agarang-kalinga-sa-panahon-ng-krisis-doh-spmc-ipbm-hotline-kaagapay-para-sa-mental-health/"
+            },
+            {
+              "display": "0945-292-2333",
+              "dial": "+639452922333",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "unknown",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Daily 8:00 AM–10:00 PM",
+              "verified_at": "2026-12-11",
+              "source_url": "https://ro11.doh.gov.ph/agarang-kalinga-sa-panahon-ng-krisis-doh-spmc-ipbm-hotline-kaagapay-para-sa-mental-health/"
             }
           ]
         }

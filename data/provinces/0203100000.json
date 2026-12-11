@@ -11,7 +11,84 @@
       "name": "Isabela",
       "type": "province",
       "slug": "isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-02031-isabela-pdrrmo",
+          "agency": "Isabela Provincial DRRMO (PDRRMO) & DART Rescue 831",
+          "category": "drrmo",
+          "coverage_note": "Province-wide disaster response and DART Rescue 831 operations for Isabela.",
+          "numbers": [
+            {
+              "display": "(078) 323-0416",
+              "dial": "+63783230416",
+              "type": "landline",
+              "carrier": "pldt",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://provinceofisabela.gov.ph/"
+            },
+            {
+              "display": "0977-783-7341",
+              "dial": "+639777837341",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "office_hours",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "PDRRMO Admin Office hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://provinceofisabela.gov.ph/"
+            },
+            {
+              "display": "0915-819-3187",
+              "dial": "+639158193187",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "DART Rescue 831 Globe hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://provinceofisabela.gov.ph/"
+            },
+            {
+              "display": "0917-852-6698",
+              "dial": "+639178526698",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "DART Rescue 831 alternate hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://provinceofisabela.gov.ph/"
+            },
+            {
+              "display": "0921-585-2341",
+              "dial": "+639215852341",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "DART Rescue 831 Smart hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://provinceofisabela.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0203101000": {
       "psgc": "0203101000",
@@ -67,7 +144,74 @@
       "name": "City of Cauayan",
       "type": "city",
       "slug": "city-of-cauayan--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203108-cauayan-rescue-922",
+          "agency": "Cauayan City CDRRMO (Rescue 922)",
+          "category": "drrmo",
+          "coverage_note": "City rescue and disaster response for Cauayan City.",
+          "numbers": [
+            {
+              "display": "0917-127-8785",
+              "dial": "+639171278785",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofcauayan.gov.ph/"
+            },
+            {
+              "display": "0999-727-5090",
+              "dial": "+639997275090",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofcauayan.gov.ph/"
+            },
+            {
+              "display": "0923-676-5094",
+              "dial": "+639236765094",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofcauayan.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203108-cauayan-pnp",
+          "agency": "Cauayan City Police Station (PNP)",
+          "category": "police",
+          "coverage_note": "City police response for Cauayan City.",
+          "numbers": [
+            {
+              "display": "(078) 652-2224",
+              "dial": "+63786522224",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofcauayan.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0203109000": {
       "psgc": "0203109000",
@@ -109,7 +253,53 @@
       "name": "City of Ilagan",
       "type": "city",
       "slug": "city-of-ilagan--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203114-ilagan-rescue-1124",
+          "agency": "City of Ilagan CDRRMO (Rescue 1124)",
+          "category": "drrmo",
+          "coverage_note": "City rescue and disaster response for City of Ilagan (provincial capital).",
+          "numbers": [
+            {
+              "display": "(078) 624-0203",
+              "dial": "+63786240203",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofilagan.gov.ph/"
+            },
+            {
+              "display": "0915-234-1124",
+              "dial": "+639152341124",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofilagan.gov.ph/"
+            },
+            {
+              "display": "0919-844-3346",
+              "dial": "+639198443346",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://cityofilagan.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0203115000": {
       "psgc": "0203115000",

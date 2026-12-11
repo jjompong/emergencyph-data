@@ -11,7 +11,68 @@
       "name": "Cebu",
       "type": "province",
       "slug": "cebu",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "pnp-07022-cebu-ppo",
+          "agency": "Cebu Police Provincial Office (CPPO)",
+          "category": "police",
+          "coverage_note": "Province-wide police tactical operations center for Cebu.",
+          "numbers": [
+            {
+              "display": "(032) 256-0117",
+              "dial": "+63322560117",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "(032) 256-0116",
+              "dial": "+63322560116",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Office of the Provincial Director",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0926-715-0468",
+              "dial": "+639267150468",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0998-598-6332",
+              "dial": "+639985986332",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        }
+      ]
     },
     "0702201000": {
       "psgc": "0702201000",
@@ -400,6 +461,74 @@
               "source_url": "https://www.cebucity.gov.ph/"
             }
           ]
+        },
+        {
+          "id": "pnp-07306-cebu-cpo",
+          "agency": "Cebu City Police Office (CCPO)",
+          "category": "police",
+          "coverage_note": "Cebu City 24/7 police tactical operations center.",
+          "numbers": [
+            {
+              "display": "(032) 328-8681",
+              "dial": "+63323288681",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0998-598-6273",
+              "dial": "+639985986273",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0916-443-9961",
+              "dial": "+639164439961",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "prc-07306-cebu-chapter",
+          "agency": "Philippine Red Cross — Cebu Chapter",
+          "category": "medical",
+          "coverage_note": "Blood services and humanitarian emergency response in Cebu.",
+          "numbers": [
+            {
+              "display": "(032) 253-4611",
+              "dial": "+63322534611",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Cebu Chapter / Regional Blood Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
+            }
+          ]
         }
       ]
     },
@@ -417,7 +546,188 @@
       "type": "huc",
       "slug": "city-of-mandaue--cebu",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-07313-mandaue-cdrrmo",
+          "agency": "Mandaue City Command Center / CDRRMO",
+          "category": "drrmo",
+          "coverage_note": "Mandaue City 24/7 disaster response and emergency dispatch.",
+          "numbers": [
+            {
+              "display": "(032) 383-1658",
+              "dial": "+63323831658",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.mandauecity.gov.ph/?page_id=2780"
+            },
+            {
+              "display": "0917-111-6633",
+              "dial": "+639171116633",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Local 1000",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.mandauecity.gov.ph/?page_id=2780"
+            },
+            {
+              "display": "(032) 230-4500",
+              "dial": "+63322304500",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "City Hall connecting all offices",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.mandauecity.gov.ph/?page_id=2780"
+            }
+          ]
+        },
+        {
+          "id": "bfp-07313-mandaue",
+          "agency": "Bureau of Fire Protection (BFP) — Mandaue City",
+          "category": "fire",
+          "coverage_note": "Fire emergency dispatch in Mandaue City.",
+          "numbers": [
+            {
+              "display": "(032) 344-4747",
+              "dial": "+63323444747",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.mandauecity.gov.ph/?page_id=2780"
+            },
+            {
+              "display": "(032) 344-3364",
+              "dial": "+63323443364",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Also connects to Mandaue City Police Office",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.mandauecity.gov.ph/?page_id=2780"
+            }
+          ]
+        },
+        {
+          "id": "pnp-07313-mandaue-cpo",
+          "agency": "Mandaue City Police Office (MCPO)",
+          "category": "police",
+          "coverage_note": "Mandaue City 24/7 police tactical operations center.",
+          "numbers": [
+            {
+              "display": "(032) 420-3401",
+              "dial": "+63324203401",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0928-890-7047",
+              "dial": "+639288907047",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.mandauecity.gov.ph/?page_id=2780"
+            },
+            {
+              "display": "0917-590-9396",
+              "dial": "+639175909396",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "med-07313-eruf",
+          "agency": "Emergency Rescue Unit Foundation (ERUF) — Metro Cebu",
+          "category": "medical",
+          "coverage_note": "Emergency medical ambulance and paramedic rescue.",
+          "numbers": [
+            {
+              "display": "(032) 233-9300",
+              "dial": "+63322339300",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.mandauecity.gov.ph/?page_id=2780"
+            }
+          ]
+        },
+        {
+          "id": "prc-07313-red-cross",
+          "agency": "Philippine Red Cross — Mandaue Emergency Listing",
+          "category": "medical",
+          "coverage_note": "Red Cross assistance listed by Mandaue City Government.",
+          "numbers": [
+            {
+              "display": "(032) 253-9793",
+              "dial": "+63322539793",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.mandauecity.gov.ph/?page_id=2780"
+            }
+          ]
+        },
+        {
+          "id": "med-07313-eversley-childs",
+          "agency": "Eversley Childs Sanitarium & General Hospital",
+          "category": "medical",
+          "coverage_note": "DOH public hospital in Mandaue City.",
+          "numbers": [
+            {
+              "display": "(032) 346-2468",
+              "dial": "+63323462468",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.mandauecity.gov.ph/?page_id=2780"
+            }
+          ]
+        }
+      ]
     }
   }
 }
