@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0205700000",
+  "provinceName": "Quirino",
+  "regionPsgc": "0200000000",
+  "regionName": "Region II (Cagayan Valley)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0205700000": {
+      "psgc": "0205700000",
+      "name": "Quirino",
+      "type": "province",
+      "slug": "quirino",
+      "contacts": []
+    },
+    "0205701000": {
+      "psgc": "0205701000",
+      "name": "Aglipay",
+      "type": "municipality",
+      "slug": "aglipay--quirino",
+      "contacts": []
+    },
+    "0205702000": {
+      "psgc": "0205702000",
+      "name": "Cabarroguis",
+      "type": "municipality",
+      "slug": "cabarroguis--quirino",
+      "contacts": []
+    },
+    "0205703000": {
+      "psgc": "0205703000",
+      "name": "Diffun",
+      "type": "municipality",
+      "slug": "diffun--quirino",
+      "contacts": []
+    },
+    "0205704000": {
+      "psgc": "0205704000",
+      "name": "Maddela",
+      "type": "municipality",
+      "slug": "maddela--quirino",
+      "contacts": []
+    },
+    "0205705000": {
+      "psgc": "0205705000",
+      "name": "Saguday",
+      "type": "municipality",
+      "slug": "saguday--quirino",
+      "contacts": []
+    },
+    "0205706000": {
+      "psgc": "0205706000",
+      "name": "Nagtipunan",
+      "type": "municipality",
+      "slug": "nagtipunan--quirino",
+      "contacts": []
+    }
+  }
+}

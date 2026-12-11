@@ -1,0 +1,153 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1102400000",
+  "provinceName": "Davao del Sur",
+  "regionPsgc": "1100000000",
+  "regionName": "Region XI (Davao Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1102400000": {
+      "psgc": "1102400000",
+      "name": "Davao del Sur",
+      "type": "province",
+      "slug": "davao-del-sur",
+      "contacts": []
+    },
+    "1102401000": {
+      "psgc": "1102401000",
+      "name": "Bansalan",
+      "type": "municipality",
+      "slug": "bansalan--davao-del-sur",
+      "contacts": []
+    },
+    "1102403000": {
+      "psgc": "1102403000",
+      "name": "City of Digos",
+      "type": "city",
+      "slug": "city-of-digos--davao-del-sur",
+      "contacts": []
+    },
+    "1102404000": {
+      "psgc": "1102404000",
+      "name": "Hagonoy",
+      "type": "municipality",
+      "slug": "hagonoy--davao-del-sur",
+      "contacts": []
+    },
+    "1102406000": {
+      "psgc": "1102406000",
+      "name": "Kiblawan",
+      "type": "municipality",
+      "slug": "kiblawan--davao-del-sur",
+      "contacts": []
+    },
+    "1102407000": {
+      "psgc": "1102407000",
+      "name": "Magsaysay",
+      "type": "municipality",
+      "slug": "magsaysay--davao-del-sur",
+      "contacts": []
+    },
+    "1102408000": {
+      "psgc": "1102408000",
+      "name": "Malalag",
+      "type": "municipality",
+      "slug": "malalag--davao-del-sur",
+      "contacts": []
+    },
+    "1102410000": {
+      "psgc": "1102410000",
+      "name": "Matanao",
+      "type": "municipality",
+      "slug": "matanao--davao-del-sur",
+      "contacts": []
+    },
+    "1102411000": {
+      "psgc": "1102411000",
+      "name": "Padada",
+      "type": "municipality",
+      "slug": "padada--davao-del-sur",
+      "contacts": []
+    },
+    "1102412000": {
+      "psgc": "1102412000",
+      "name": "Santa Cruz",
+      "type": "municipality",
+      "slug": "santa-cruz--davao-del-sur",
+      "contacts": []
+    },
+    "1102414000": {
+      "psgc": "1102414000",
+      "name": "Sulop",
+      "type": "municipality",
+      "slug": "sulop--davao-del-sur",
+      "contacts": []
+    },
+    "1130700000": {
+      "psgc": "1130700000",
+      "name": "City of Davao",
+      "type": "huc",
+      "slug": "city-of-davao--davao-del-sur",
+      "skipProvinceFallback": true,
+      "contacts": [
+        {
+          "id": "lgu-11307-davao-central-911",
+          "agency": "Davao City Central 911 / CDRRMO",
+          "category": "drrmo",
+          "coverage_note": "Integrated emergency medical, fire, police, and rescue dispatch for Davao City.",
+          "numbers": [
+            {
+              "display": "911",
+              "dial": "911",
+              "type": "short_code",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Davao City Central 911",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.davaocity.gov.ph/"
+            },
+            {
+              "display": "(082) 296-1433",
+              "dial": "+63822961433",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.davaocity.gov.ph/"
+            },
+            {
+              "display": "0927-604-5797",
+              "dial": "+639276045797",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.davaocity.gov.ph/"
+            },
+            {
+              "display": "0919-071-1111",
+              "dial": "+639190711111",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.davaocity.gov.ph/"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

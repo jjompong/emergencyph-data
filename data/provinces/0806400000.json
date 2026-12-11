@@ -1,0 +1,150 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0806400000",
+  "provinceName": "Southern Leyte",
+  "regionPsgc": "0800000000",
+  "regionName": "Region VIII (Eastern Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0806400000": {
+      "psgc": "0806400000",
+      "name": "Southern Leyte",
+      "type": "province",
+      "slug": "southern-leyte",
+      "contacts": []
+    },
+    "0806401000": {
+      "psgc": "0806401000",
+      "name": "Anahawan",
+      "type": "municipality",
+      "slug": "anahawan--southern-leyte",
+      "contacts": []
+    },
+    "0806402000": {
+      "psgc": "0806402000",
+      "name": "Bontoc",
+      "type": "municipality",
+      "slug": "bontoc--southern-leyte",
+      "contacts": []
+    },
+    "0806403000": {
+      "psgc": "0806403000",
+      "name": "Hinunangan",
+      "type": "municipality",
+      "slug": "hinunangan--southern-leyte",
+      "contacts": []
+    },
+    "0806404000": {
+      "psgc": "0806404000",
+      "name": "Hinundayan",
+      "type": "municipality",
+      "slug": "hinundayan--southern-leyte",
+      "contacts": []
+    },
+    "0806405000": {
+      "psgc": "0806405000",
+      "name": "Libagon",
+      "type": "municipality",
+      "slug": "libagon--southern-leyte",
+      "contacts": []
+    },
+    "0806406000": {
+      "psgc": "0806406000",
+      "name": "Liloan",
+      "type": "municipality",
+      "slug": "liloan--southern-leyte",
+      "contacts": []
+    },
+    "0806407000": {
+      "psgc": "0806407000",
+      "name": "City of Maasin",
+      "type": "city",
+      "slug": "city-of-maasin--southern-leyte",
+      "contacts": []
+    },
+    "0806408000": {
+      "psgc": "0806408000",
+      "name": "Macrohon",
+      "type": "municipality",
+      "slug": "macrohon--southern-leyte",
+      "contacts": []
+    },
+    "0806409000": {
+      "psgc": "0806409000",
+      "name": "Malitbog",
+      "type": "municipality",
+      "slug": "malitbog--southern-leyte",
+      "contacts": []
+    },
+    "0806410000": {
+      "psgc": "0806410000",
+      "name": "Padre Burgos",
+      "type": "municipality",
+      "slug": "padre-burgos--southern-leyte",
+      "contacts": []
+    },
+    "0806411000": {
+      "psgc": "0806411000",
+      "name": "Pintuyan",
+      "type": "municipality",
+      "slug": "pintuyan--southern-leyte",
+      "contacts": []
+    },
+    "0806412000": {
+      "psgc": "0806412000",
+      "name": "Saint Bernard",
+      "type": "municipality",
+      "slug": "saint-bernard--southern-leyte",
+      "contacts": []
+    },
+    "0806413000": {
+      "psgc": "0806413000",
+      "name": "San Francisco",
+      "type": "municipality",
+      "slug": "san-francisco--southern-leyte",
+      "contacts": []
+    },
+    "0806414000": {
+      "psgc": "0806414000",
+      "name": "San Juan",
+      "type": "municipality",
+      "slug": "san-juan--southern-leyte",
+      "contacts": []
+    },
+    "0806415000": {
+      "psgc": "0806415000",
+      "name": "San Ricardo",
+      "type": "municipality",
+      "slug": "san-ricardo--southern-leyte",
+      "contacts": []
+    },
+    "0806416000": {
+      "psgc": "0806416000",
+      "name": "Silago",
+      "type": "municipality",
+      "slug": "silago--southern-leyte",
+      "contacts": []
+    },
+    "0806417000": {
+      "psgc": "0806417000",
+      "name": "Sogod",
+      "type": "municipality",
+      "slug": "sogod--southern-leyte",
+      "contacts": []
+    },
+    "0806418000": {
+      "psgc": "0806418000",
+      "name": "Tomas Oppus",
+      "type": "municipality",
+      "slug": "tomas-oppus--southern-leyte",
+      "contacts": []
+    },
+    "0806419000": {
+      "psgc": "0806419000",
+      "name": "Limasawa",
+      "type": "municipality",
+      "slug": "limasawa--southern-leyte",
+      "contacts": []
+    }
+  }
+}

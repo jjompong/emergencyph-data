@@ -1,0 +1,116 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0307100000",
+  "provinceName": "Zambales",
+  "regionPsgc": "0300000000",
+  "regionName": "Region III (Central Luzon)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0307100000": {
+      "psgc": "0307100000",
+      "name": "Zambales",
+      "type": "province",
+      "slug": "zambales",
+      "contacts": []
+    },
+    "0307101000": {
+      "psgc": "0307101000",
+      "name": "Botolan",
+      "type": "municipality",
+      "slug": "botolan--zambales",
+      "contacts": []
+    },
+    "0307102000": {
+      "psgc": "0307102000",
+      "name": "Cabangan",
+      "type": "municipality",
+      "slug": "cabangan--zambales",
+      "contacts": []
+    },
+    "0307103000": {
+      "psgc": "0307103000",
+      "name": "Candelaria",
+      "type": "municipality",
+      "slug": "candelaria--zambales",
+      "contacts": []
+    },
+    "0307104000": {
+      "psgc": "0307104000",
+      "name": "Castillejos",
+      "type": "municipality",
+      "slug": "castillejos--zambales",
+      "contacts": []
+    },
+    "0307105000": {
+      "psgc": "0307105000",
+      "name": "Iba",
+      "type": "municipality",
+      "slug": "iba--zambales",
+      "contacts": []
+    },
+    "0307106000": {
+      "psgc": "0307106000",
+      "name": "Masinloc",
+      "type": "municipality",
+      "slug": "masinloc--zambales",
+      "contacts": []
+    },
+    "0307108000": {
+      "psgc": "0307108000",
+      "name": "Palauig",
+      "type": "municipality",
+      "slug": "palauig--zambales",
+      "contacts": []
+    },
+    "0307109000": {
+      "psgc": "0307109000",
+      "name": "San Antonio",
+      "type": "municipality",
+      "slug": "san-antonio--zambales",
+      "contacts": []
+    },
+    "0307110000": {
+      "psgc": "0307110000",
+      "name": "San Felipe",
+      "type": "municipality",
+      "slug": "san-felipe--zambales",
+      "contacts": []
+    },
+    "0307111000": {
+      "psgc": "0307111000",
+      "name": "San Marcelino",
+      "type": "municipality",
+      "slug": "san-marcelino--zambales",
+      "contacts": []
+    },
+    "0307112000": {
+      "psgc": "0307112000",
+      "name": "San Narciso",
+      "type": "municipality",
+      "slug": "san-narciso--zambales",
+      "contacts": []
+    },
+    "0307113000": {
+      "psgc": "0307113000",
+      "name": "Santa Cruz",
+      "type": "municipality",
+      "slug": "santa-cruz--zambales",
+      "contacts": []
+    },
+    "0307114000": {
+      "psgc": "0307114000",
+      "name": "Subic",
+      "type": "municipality",
+      "slug": "subic--zambales",
+      "contacts": []
+    },
+    "0331400000": {
+      "psgc": "0331400000",
+      "name": "City of Olongapo",
+      "type": "huc",
+      "slug": "city-of-olongapo--zambales",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

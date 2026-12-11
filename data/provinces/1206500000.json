@@ -1,0 +1,101 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1206500000",
+  "provinceName": "Sultan Kudarat",
+  "regionPsgc": "1200000000",
+  "regionName": "Region XII (SOCCSKSARGEN)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1206500000": {
+      "psgc": "1206500000",
+      "name": "Sultan Kudarat",
+      "type": "province",
+      "slug": "sultan-kudarat",
+      "contacts": []
+    },
+    "1206501000": {
+      "psgc": "1206501000",
+      "name": "Bagumbayan",
+      "type": "municipality",
+      "slug": "bagumbayan--sultan-kudarat",
+      "contacts": []
+    },
+    "1206502000": {
+      "psgc": "1206502000",
+      "name": "Columbio",
+      "type": "municipality",
+      "slug": "columbio--sultan-kudarat",
+      "contacts": []
+    },
+    "1206503000": {
+      "psgc": "1206503000",
+      "name": "Esperanza",
+      "type": "municipality",
+      "slug": "esperanza--sultan-kudarat",
+      "contacts": []
+    },
+    "1206504000": {
+      "psgc": "1206504000",
+      "name": "Isulan",
+      "type": "municipality",
+      "slug": "isulan--sultan-kudarat",
+      "contacts": []
+    },
+    "1206505000": {
+      "psgc": "1206505000",
+      "name": "Kalamansig",
+      "type": "municipality",
+      "slug": "kalamansig--sultan-kudarat",
+      "contacts": []
+    },
+    "1206506000": {
+      "psgc": "1206506000",
+      "name": "Lebak",
+      "type": "municipality",
+      "slug": "lebak--sultan-kudarat",
+      "contacts": []
+    },
+    "1206507000": {
+      "psgc": "1206507000",
+      "name": "Lutayan",
+      "type": "municipality",
+      "slug": "lutayan--sultan-kudarat",
+      "contacts": []
+    },
+    "1206508000": {
+      "psgc": "1206508000",
+      "name": "Lambayong",
+      "type": "municipality",
+      "slug": "lambayong--sultan-kudarat",
+      "contacts": []
+    },
+    "1206509000": {
+      "psgc": "1206509000",
+      "name": "Palimbang",
+      "type": "municipality",
+      "slug": "palimbang--sultan-kudarat",
+      "contacts": []
+    },
+    "1206510000": {
+      "psgc": "1206510000",
+      "name": "President Quirino",
+      "type": "municipality",
+      "slug": "president-quirino--sultan-kudarat",
+      "contacts": []
+    },
+    "1206511000": {
+      "psgc": "1206511000",
+      "name": "City of Tacurong",
+      "type": "city",
+      "slug": "city-of-tacurong--sultan-kudarat",
+      "contacts": []
+    },
+    "1206512000": {
+      "psgc": "1206512000",
+      "name": "Sen. Ninoy Aquino",
+      "type": "municipality",
+      "slug": "sen-ninoy-aquino--sultan-kudarat",
+      "contacts": []
+    }
+  }
+}

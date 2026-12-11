@@ -1,0 +1,131 @@
+{
+  "$schema": "../schemas/hotlines.schema.json",
+  "updated_at": "2026-12-11",
+  "regions": {
+    "1000000000": {
+      "psgc": "1000000000",
+      "name": "Region X (Northern Mindanao)",
+      "contacts": []
+    },
+    "1100000000": {
+      "psgc": "1100000000",
+      "name": "Region XI (Davao Region)",
+      "contacts": []
+    },
+    "1200000000": {
+      "psgc": "1200000000",
+      "name": "Region XII (SOCCSKSARGEN)",
+      "contacts": []
+    },
+    "1300000000": {
+      "psgc": "1300000000",
+      "name": "National Capital Region (NCR)",
+      "contacts": [
+        {
+          "id": "reg-1300-mmda",
+          "agency": "Metropolitan Manila Development Authority (MMDA)",
+          "category": "drrmo",
+          "coverage_note": "Metro Manila traffic, flood control, and regional emergency coordination.",
+          "numbers": [
+            {
+              "display": "136",
+              "dial": "136",
+              "type": "short_code",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "MMDA Metrobase 24/7 hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mmda.gov.ph/"
+            },
+            {
+              "display": "(02) 8898-4200",
+              "dial": "+63288984200",
+              "type": "landline",
+              "carrier": "pldt",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "MMDA trunk line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mmda.gov.ph/"
+            }
+          ]
+        }
+      ],
+      "updated_at": "2026-12-11"
+    },
+    "1400000000": {
+      "psgc": "1400000000",
+      "name": "Cordillera Administrative Region (CAR)",
+      "contacts": []
+    },
+    "1600000000": {
+      "psgc": "1600000000",
+      "name": "Region XIII (Caraga)",
+      "contacts": []
+    },
+    "1700000000": {
+      "psgc": "1700000000",
+      "name": "MIMAROPA Region",
+      "contacts": []
+    },
+    "1800000000": {
+      "psgc": "1800000000",
+      "name": "Negros Island Region (NIR)",
+      "contacts": []
+    },
+    "1900000000": {
+      "psgc": "1900000000",
+      "name": "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)",
+      "contacts": []
+    },
+    "0100000000": {
+      "psgc": "0100000000",
+      "name": "Region I (Ilocos Region)",
+      "contacts": []
+    },
+    "0200000000": {
+      "psgc": "0200000000",
+      "name": "Region II (Cagayan Valley)",
+      "contacts": []
+    },
+    "0300000000": {
+      "psgc": "0300000000",
+      "name": "Region III (Central Luzon)",
+      "contacts": []
+    },
+    "0400000000": {
+      "psgc": "0400000000",
+      "name": "Region IV-A (CALABARZON)",
+      "contacts": []
+    },
+    "0500000000": {
+      "psgc": "0500000000",
+      "name": "Region V (Bicol Region)",
+      "contacts": []
+    },
+    "0600000000": {
+      "psgc": "0600000000",
+      "name": "Region VI (Western Visayas)",
+      "contacts": []
+    },
+    "0700000000": {
+      "psgc": "0700000000",
+      "name": "Region VII (Central Visayas)",
+      "contacts": []
+    },
+    "0800000000": {
+      "psgc": "0800000000",
+      "name": "Region VIII (Eastern Visayas)",
+      "contacts": []
+    },
+    "0900000000": {
+      "psgc": "0900000000",
+      "name": "Region IX (Zamboanga Peninsula)",
+      "contacts": []
+    }
+  }
+}

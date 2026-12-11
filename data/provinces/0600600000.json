@@ -1,0 +1,143 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0600600000",
+  "provinceName": "Antique",
+  "regionPsgc": "0600000000",
+  "regionName": "Region VI (Western Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0600600000": {
+      "psgc": "0600600000",
+      "name": "Antique",
+      "type": "province",
+      "slug": "antique",
+      "contacts": []
+    },
+    "0600601000": {
+      "psgc": "0600601000",
+      "name": "Anini-Y",
+      "type": "municipality",
+      "slug": "anini-y--antique",
+      "contacts": []
+    },
+    "0600602000": {
+      "psgc": "0600602000",
+      "name": "Barbaza",
+      "type": "municipality",
+      "slug": "barbaza--antique",
+      "contacts": []
+    },
+    "0600603000": {
+      "psgc": "0600603000",
+      "name": "Belison",
+      "type": "municipality",
+      "slug": "belison--antique",
+      "contacts": []
+    },
+    "0600604000": {
+      "psgc": "0600604000",
+      "name": "Bugasong",
+      "type": "municipality",
+      "slug": "bugasong--antique",
+      "contacts": []
+    },
+    "0600605000": {
+      "psgc": "0600605000",
+      "name": "Caluya",
+      "type": "municipality",
+      "slug": "caluya--antique",
+      "contacts": []
+    },
+    "0600606000": {
+      "psgc": "0600606000",
+      "name": "Culasi",
+      "type": "municipality",
+      "slug": "culasi--antique",
+      "contacts": []
+    },
+    "0600607000": {
+      "psgc": "0600607000",
+      "name": "Tobias Fornier",
+      "type": "municipality",
+      "slug": "tobias-fornier--antique",
+      "contacts": []
+    },
+    "0600608000": {
+      "psgc": "0600608000",
+      "name": "Hamtic",
+      "type": "municipality",
+      "slug": "hamtic--antique",
+      "contacts": []
+    },
+    "0600609000": {
+      "psgc": "0600609000",
+      "name": "Laua-An",
+      "type": "municipality",
+      "slug": "laua-an--antique",
+      "contacts": []
+    },
+    "0600610000": {
+      "psgc": "0600610000",
+      "name": "Libertad",
+      "type": "municipality",
+      "slug": "libertad--antique",
+      "contacts": []
+    },
+    "0600611000": {
+      "psgc": "0600611000",
+      "name": "Pandan",
+      "type": "municipality",
+      "slug": "pandan--antique",
+      "contacts": []
+    },
+    "0600612000": {
+      "psgc": "0600612000",
+      "name": "Patnongon",
+      "type": "municipality",
+      "slug": "patnongon--antique",
+      "contacts": []
+    },
+    "0600613000": {
+      "psgc": "0600613000",
+      "name": "San Jose",
+      "type": "municipality",
+      "slug": "san-jose--antique",
+      "contacts": []
+    },
+    "0600614000": {
+      "psgc": "0600614000",
+      "name": "San Remigio",
+      "type": "municipality",
+      "slug": "san-remigio--antique",
+      "contacts": []
+    },
+    "0600615000": {
+      "psgc": "0600615000",
+      "name": "Sebaste",
+      "type": "municipality",
+      "slug": "sebaste--antique",
+      "contacts": []
+    },
+    "0600616000": {
+      "psgc": "0600616000",
+      "name": "Sibalom",
+      "type": "municipality",
+      "slug": "sibalom--antique",
+      "contacts": []
+    },
+    "0600617000": {
+      "psgc": "0600617000",
+      "name": "Tibiao",
+      "type": "municipality",
+      "slug": "tibiao--antique",
+      "contacts": []
+    },
+    "0600618000": {
+      "psgc": "0600618000",
+      "name": "Valderrama",
+      "type": "municipality",
+      "slug": "valderrama--antique",
+      "contacts": []
+    }
+  }
+}

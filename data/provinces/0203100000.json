@@ -1,0 +1,276 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0203100000",
+  "provinceName": "Isabela",
+  "regionPsgc": "0200000000",
+  "regionName": "Region II (Cagayan Valley)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0203100000": {
+      "psgc": "0203100000",
+      "name": "Isabela",
+      "type": "province",
+      "slug": "isabela",
+      "contacts": []
+    },
+    "0203101000": {
+      "psgc": "0203101000",
+      "name": "Alicia",
+      "type": "municipality",
+      "slug": "alicia--isabela",
+      "contacts": []
+    },
+    "0203102000": {
+      "psgc": "0203102000",
+      "name": "Angadanan",
+      "type": "municipality",
+      "slug": "angadanan--isabela",
+      "contacts": []
+    },
+    "0203103000": {
+      "psgc": "0203103000",
+      "name": "Aurora",
+      "type": "municipality",
+      "slug": "aurora--isabela",
+      "contacts": []
+    },
+    "0203104000": {
+      "psgc": "0203104000",
+      "name": "Benito Soliven",
+      "type": "municipality",
+      "slug": "benito-soliven--isabela",
+      "contacts": []
+    },
+    "0203105000": {
+      "psgc": "0203105000",
+      "name": "Burgos",
+      "type": "municipality",
+      "slug": "burgos--isabela",
+      "contacts": []
+    },
+    "0203106000": {
+      "psgc": "0203106000",
+      "name": "Cabagan",
+      "type": "municipality",
+      "slug": "cabagan--isabela",
+      "contacts": []
+    },
+    "0203107000": {
+      "psgc": "0203107000",
+      "name": "Cabatuan",
+      "type": "municipality",
+      "slug": "cabatuan--isabela",
+      "contacts": []
+    },
+    "0203108000": {
+      "psgc": "0203108000",
+      "name": "City of Cauayan",
+      "type": "city",
+      "slug": "city-of-cauayan--isabela",
+      "contacts": []
+    },
+    "0203109000": {
+      "psgc": "0203109000",
+      "name": "Cordon",
+      "type": "municipality",
+      "slug": "cordon--isabela",
+      "contacts": []
+    },
+    "0203110000": {
+      "psgc": "0203110000",
+      "name": "Dinapigue",
+      "type": "municipality",
+      "slug": "dinapigue--isabela",
+      "contacts": []
+    },
+    "0203111000": {
+      "psgc": "0203111000",
+      "name": "Divilacan",
+      "type": "municipality",
+      "slug": "divilacan--isabela",
+      "contacts": []
+    },
+    "0203112000": {
+      "psgc": "0203112000",
+      "name": "Echague",
+      "type": "municipality",
+      "slug": "echague--isabela",
+      "contacts": []
+    },
+    "0203113000": {
+      "psgc": "0203113000",
+      "name": "Gamu",
+      "type": "municipality",
+      "slug": "gamu--isabela",
+      "contacts": []
+    },
+    "0203114000": {
+      "psgc": "0203114000",
+      "name": "City of Ilagan",
+      "type": "city",
+      "slug": "city-of-ilagan--isabela",
+      "contacts": []
+    },
+    "0203115000": {
+      "psgc": "0203115000",
+      "name": "Jones",
+      "type": "municipality",
+      "slug": "jones--isabela",
+      "contacts": []
+    },
+    "0203116000": {
+      "psgc": "0203116000",
+      "name": "Luna",
+      "type": "municipality",
+      "slug": "luna--isabela",
+      "contacts": []
+    },
+    "0203117000": {
+      "psgc": "0203117000",
+      "name": "Maconacon",
+      "type": "municipality",
+      "slug": "maconacon--isabela",
+      "contacts": []
+    },
+    "0203118000": {
+      "psgc": "0203118000",
+      "name": "Delfin Albano",
+      "type": "municipality",
+      "slug": "delfin-albano--isabela",
+      "contacts": []
+    },
+    "0203119000": {
+      "psgc": "0203119000",
+      "name": "Mallig",
+      "type": "municipality",
+      "slug": "mallig--isabela",
+      "contacts": []
+    },
+    "0203120000": {
+      "psgc": "0203120000",
+      "name": "Naguilian",
+      "type": "municipality",
+      "slug": "naguilian--isabela",
+      "contacts": []
+    },
+    "0203121000": {
+      "psgc": "0203121000",
+      "name": "Palanan",
+      "type": "municipality",
+      "slug": "palanan--isabela",
+      "contacts": []
+    },
+    "0203122000": {
+      "psgc": "0203122000",
+      "name": "Quezon",
+      "type": "municipality",
+      "slug": "quezon--isabela",
+      "contacts": []
+    },
+    "0203123000": {
+      "psgc": "0203123000",
+      "name": "Quirino",
+      "type": "municipality",
+      "slug": "quirino--isabela",
+      "contacts": []
+    },
+    "0203124000": {
+      "psgc": "0203124000",
+      "name": "Ramon",
+      "type": "municipality",
+      "slug": "ramon--isabela",
+      "contacts": []
+    },
+    "0203125000": {
+      "psgc": "0203125000",
+      "name": "Reina Mercedes",
+      "type": "municipality",
+      "slug": "reina-mercedes--isabela",
+      "contacts": []
+    },
+    "0203126000": {
+      "psgc": "0203126000",
+      "name": "Roxas",
+      "type": "municipality",
+      "slug": "roxas--isabela",
+      "contacts": []
+    },
+    "0203127000": {
+      "psgc": "0203127000",
+      "name": "San Agustin",
+      "type": "municipality",
+      "slug": "san-agustin--isabela",
+      "contacts": []
+    },
+    "0203128000": {
+      "psgc": "0203128000",
+      "name": "San Guillermo",
+      "type": "municipality",
+      "slug": "san-guillermo--isabela",
+      "contacts": []
+    },
+    "0203129000": {
+      "psgc": "0203129000",
+      "name": "San Isidro",
+      "type": "municipality",
+      "slug": "san-isidro--isabela",
+      "contacts": []
+    },
+    "0203130000": {
+      "psgc": "0203130000",
+      "name": "San Manuel",
+      "type": "municipality",
+      "slug": "san-manuel--isabela",
+      "contacts": []
+    },
+    "0203131000": {
+      "psgc": "0203131000",
+      "name": "San Mariano",
+      "type": "municipality",
+      "slug": "san-mariano--isabela",
+      "contacts": []
+    },
+    "0203132000": {
+      "psgc": "0203132000",
+      "name": "San Mateo",
+      "type": "municipality",
+      "slug": "san-mateo--isabela",
+      "contacts": []
+    },
+    "0203133000": {
+      "psgc": "0203133000",
+      "name": "San Pablo",
+      "type": "municipality",
+      "slug": "san-pablo--isabela",
+      "contacts": []
+    },
+    "0203134000": {
+      "psgc": "0203134000",
+      "name": "Santa Maria",
+      "type": "municipality",
+      "slug": "santa-maria--isabela",
+      "contacts": []
+    },
+    "0203135000": {
+      "psgc": "0203135000",
+      "name": "City of Santiago",
+      "type": "city",
+      "slug": "city-of-santiago--isabela",
+      "contacts": []
+    },
+    "0203136000": {
+      "psgc": "0203136000",
+      "name": "Santo Tomas",
+      "type": "municipality",
+      "slug": "santo-tomas--isabela",
+      "contacts": []
+    },
+    "0203137000": {
+      "psgc": "0203137000",
+      "name": "Tumauini",
+      "type": "municipality",
+      "slug": "tumauini--isabela",
+      "contacts": []
+    }
+  }
+}

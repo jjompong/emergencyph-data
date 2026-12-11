@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1704000000",
+  "provinceName": "Marinduque",
+  "regionPsgc": "1700000000",
+  "regionName": "MIMAROPA Region",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1704000000": {
+      "psgc": "1704000000",
+      "name": "Marinduque",
+      "type": "province",
+      "slug": "marinduque",
+      "contacts": []
+    },
+    "1704001000": {
+      "psgc": "1704001000",
+      "name": "Boac",
+      "type": "municipality",
+      "slug": "boac--marinduque",
+      "contacts": []
+    },
+    "1704002000": {
+      "psgc": "1704002000",
+      "name": "Buenavista",
+      "type": "municipality",
+      "slug": "buenavista--marinduque",
+      "contacts": []
+    },
+    "1704003000": {
+      "psgc": "1704003000",
+      "name": "Gasan",
+      "type": "municipality",
+      "slug": "gasan--marinduque",
+      "contacts": []
+    },
+    "1704004000": {
+      "psgc": "1704004000",
+      "name": "Mogpog",
+      "type": "municipality",
+      "slug": "mogpog--marinduque",
+      "contacts": []
+    },
+    "1704005000": {
+      "psgc": "1704005000",
+      "name": "Santa Cruz",
+      "type": "municipality",
+      "slug": "santa-cruz--marinduque",
+      "contacts": []
+    },
+    "1704006000": {
+      "psgc": "1704006000",
+      "name": "Torrijos",
+      "type": "municipality",
+      "slug": "torrijos--marinduque",
+      "contacts": []
+    }
+  }
+}

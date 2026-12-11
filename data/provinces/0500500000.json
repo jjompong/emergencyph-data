@@ -1,0 +1,163 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0500500000",
+  "provinceName": "Albay",
+  "regionPsgc": "0500000000",
+  "regionName": "Region V (Bicol Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0500500000": {
+      "psgc": "0500500000",
+      "name": "Albay",
+      "type": "province",
+      "slug": "albay",
+      "contacts": [
+        {
+          "id": "prov-05005-apsemo",
+          "agency": "Albay Public Safety and Emergency Management Office (APSEMO)",
+          "category": "drrmo",
+          "coverage_note": "Province-wide disaster preparedness and emergency operations center for Albay.",
+          "numbers": [
+            {
+              "display": "(052) 480-3772",
+              "dial": "+63524803772",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "http://albay.gov.ph/"
+            }
+          ]
+        }
+      ]
+    },
+    "0500501000": {
+      "psgc": "0500501000",
+      "name": "Bacacay",
+      "type": "municipality",
+      "slug": "bacacay--albay",
+      "contacts": []
+    },
+    "0500502000": {
+      "psgc": "0500502000",
+      "name": "Camalig",
+      "type": "municipality",
+      "slug": "camalig--albay",
+      "contacts": []
+    },
+    "0500503000": {
+      "psgc": "0500503000",
+      "name": "Daraga",
+      "type": "municipality",
+      "slug": "daraga--albay",
+      "contacts": []
+    },
+    "0500504000": {
+      "psgc": "0500504000",
+      "name": "Guinobatan",
+      "type": "municipality",
+      "slug": "guinobatan--albay",
+      "contacts": []
+    },
+    "0500505000": {
+      "psgc": "0500505000",
+      "name": "Jovellar",
+      "type": "municipality",
+      "slug": "jovellar--albay",
+      "contacts": []
+    },
+    "0500506000": {
+      "psgc": "0500506000",
+      "name": "City of Legazpi",
+      "type": "city",
+      "slug": "city-of-legazpi--albay",
+      "contacts": []
+    },
+    "0500507000": {
+      "psgc": "0500507000",
+      "name": "Libon",
+      "type": "municipality",
+      "slug": "libon--albay",
+      "contacts": []
+    },
+    "0500508000": {
+      "psgc": "0500508000",
+      "name": "City of Ligao",
+      "type": "city",
+      "slug": "city-of-ligao--albay",
+      "contacts": []
+    },
+    "0500509000": {
+      "psgc": "0500509000",
+      "name": "Malilipot",
+      "type": "municipality",
+      "slug": "malilipot--albay",
+      "contacts": []
+    },
+    "0500510000": {
+      "psgc": "0500510000",
+      "name": "Malinao",
+      "type": "municipality",
+      "slug": "malinao--albay",
+      "contacts": []
+    },
+    "0500511000": {
+      "psgc": "0500511000",
+      "name": "Manito",
+      "type": "municipality",
+      "slug": "manito--albay",
+      "contacts": []
+    },
+    "0500512000": {
+      "psgc": "0500512000",
+      "name": "Oas",
+      "type": "municipality",
+      "slug": "oas--albay",
+      "contacts": []
+    },
+    "0500513000": {
+      "psgc": "0500513000",
+      "name": "Pio Duran",
+      "type": "municipality",
+      "slug": "pio-duran--albay",
+      "contacts": []
+    },
+    "0500514000": {
+      "psgc": "0500514000",
+      "name": "Polangui",
+      "type": "municipality",
+      "slug": "polangui--albay",
+      "contacts": []
+    },
+    "0500515000": {
+      "psgc": "0500515000",
+      "name": "Rapu-Rapu",
+      "type": "municipality",
+      "slug": "rapu-rapu--albay",
+      "contacts": []
+    },
+    "0500516000": {
+      "psgc": "0500516000",
+      "name": "Santo Domingo",
+      "type": "municipality",
+      "slug": "santo-domingo--albay",
+      "contacts": []
+    },
+    "0500517000": {
+      "psgc": "0500517000",
+      "name": "City of Tabaco",
+      "type": "city",
+      "slug": "city-of-tabaco--albay",
+      "contacts": []
+    },
+    "0500518000": {
+      "psgc": "0500518000",
+      "name": "Tiwi",
+      "type": "municipality",
+      "slug": "tiwi--albay",
+      "contacts": []
+    }
+  }
+}

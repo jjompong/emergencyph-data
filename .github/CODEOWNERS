@@ -1,0 +1,11 @@
+# Core schema, validation, and build tooling require maintainer review
+/schemas/ @paul-gonia
+/scripts/ @paul-gonia
+/.github/ @paul-gonia
+/package.json @paul-gonia
+
+# High-impact national, regional, NCR, and canonical spine files
+/data/locations.psgc.json @paul-gonia
+/data/national.json @paul-gonia
+/data/regions.json @paul-gonia
+/data/ncr.json @paul-gonia

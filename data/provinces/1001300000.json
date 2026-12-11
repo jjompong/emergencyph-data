@@ -1,0 +1,171 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1001300000",
+  "provinceName": "Bukidnon",
+  "regionPsgc": "1000000000",
+  "regionName": "Region X (Northern Mindanao)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1001300000": {
+      "psgc": "1001300000",
+      "name": "Bukidnon",
+      "type": "province",
+      "slug": "bukidnon",
+      "contacts": []
+    },
+    "1001301000": {
+      "psgc": "1001301000",
+      "name": "Baungon",
+      "type": "municipality",
+      "slug": "baungon--bukidnon",
+      "contacts": []
+    },
+    "1001302000": {
+      "psgc": "1001302000",
+      "name": "Damulog",
+      "type": "municipality",
+      "slug": "damulog--bukidnon",
+      "contacts": []
+    },
+    "1001303000": {
+      "psgc": "1001303000",
+      "name": "Dangcagan",
+      "type": "municipality",
+      "slug": "dangcagan--bukidnon",
+      "contacts": []
+    },
+    "1001304000": {
+      "psgc": "1001304000",
+      "name": "Don Carlos",
+      "type": "municipality",
+      "slug": "don-carlos--bukidnon",
+      "contacts": []
+    },
+    "1001305000": {
+      "psgc": "1001305000",
+      "name": "Impasug-ong",
+      "type": "municipality",
+      "slug": "impasug-ong--bukidnon",
+      "contacts": []
+    },
+    "1001306000": {
+      "psgc": "1001306000",
+      "name": "Kadingilan",
+      "type": "municipality",
+      "slug": "kadingilan--bukidnon",
+      "contacts": []
+    },
+    "1001307000": {
+      "psgc": "1001307000",
+      "name": "Kalilangan",
+      "type": "municipality",
+      "slug": "kalilangan--bukidnon",
+      "contacts": []
+    },
+    "1001308000": {
+      "psgc": "1001308000",
+      "name": "Kibawe",
+      "type": "municipality",
+      "slug": "kibawe--bukidnon",
+      "contacts": []
+    },
+    "1001309000": {
+      "psgc": "1001309000",
+      "name": "Kitaotao",
+      "type": "municipality",
+      "slug": "kitaotao--bukidnon",
+      "contacts": []
+    },
+    "1001310000": {
+      "psgc": "1001310000",
+      "name": "Lantapan",
+      "type": "municipality",
+      "slug": "lantapan--bukidnon",
+      "contacts": []
+    },
+    "1001311000": {
+      "psgc": "1001311000",
+      "name": "Libona",
+      "type": "municipality",
+      "slug": "libona--bukidnon",
+      "contacts": []
+    },
+    "1001312000": {
+      "psgc": "1001312000",
+      "name": "City of Malaybalay",
+      "type": "city",
+      "slug": "city-of-malaybalay--bukidnon",
+      "contacts": []
+    },
+    "1001313000": {
+      "psgc": "1001313000",
+      "name": "Malitbog",
+      "type": "municipality",
+      "slug": "malitbog--bukidnon",
+      "contacts": []
+    },
+    "1001314000": {
+      "psgc": "1001314000",
+      "name": "Manolo Fortich",
+      "type": "municipality",
+      "slug": "manolo-fortich--bukidnon",
+      "contacts": []
+    },
+    "1001315000": {
+      "psgc": "1001315000",
+      "name": "Maramag",
+      "type": "municipality",
+      "slug": "maramag--bukidnon",
+      "contacts": []
+    },
+    "1001316000": {
+      "psgc": "1001316000",
+      "name": "Pangantucan",
+      "type": "municipality",
+      "slug": "pangantucan--bukidnon",
+      "contacts": []
+    },
+    "1001317000": {
+      "psgc": "1001317000",
+      "name": "Quezon",
+      "type": "municipality",
+      "slug": "quezon--bukidnon",
+      "contacts": []
+    },
+    "1001318000": {
+      "psgc": "1001318000",
+      "name": "San Fernando",
+      "type": "municipality",
+      "slug": "san-fernando--bukidnon",
+      "contacts": []
+    },
+    "1001319000": {
+      "psgc": "1001319000",
+      "name": "Sumilao",
+      "type": "municipality",
+      "slug": "sumilao--bukidnon",
+      "contacts": []
+    },
+    "1001320000": {
+      "psgc": "1001320000",
+      "name": "Talakag",
+      "type": "municipality",
+      "slug": "talakag--bukidnon",
+      "contacts": []
+    },
+    "1001321000": {
+      "psgc": "1001321000",
+      "name": "City of Valencia",
+      "type": "city",
+      "slug": "city-of-valencia--bukidnon",
+      "contacts": []
+    },
+    "1001322000": {
+      "psgc": "1001322000",
+      "name": "Cabanglasan",
+      "type": "municipality",
+      "slug": "cabanglasan--bukidnon",
+      "contacts": []
+    }
+  }
+}

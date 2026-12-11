@@ -1,0 +1,87 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1404400000",
+  "provinceName": "Mountain Province",
+  "regionPsgc": "1400000000",
+  "regionName": "Cordillera Administrative Region (CAR)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1404400000": {
+      "psgc": "1404400000",
+      "name": "Mountain Province",
+      "type": "province",
+      "slug": "mountain-province",
+      "contacts": []
+    },
+    "1404401000": {
+      "psgc": "1404401000",
+      "name": "Barlig",
+      "type": "municipality",
+      "slug": "barlig--mountain-province",
+      "contacts": []
+    },
+    "1404402000": {
+      "psgc": "1404402000",
+      "name": "Bauko",
+      "type": "municipality",
+      "slug": "bauko--mountain-province",
+      "contacts": []
+    },
+    "1404403000": {
+      "psgc": "1404403000",
+      "name": "Besao",
+      "type": "municipality",
+      "slug": "besao--mountain-province",
+      "contacts": []
+    },
+    "1404404000": {
+      "psgc": "1404404000",
+      "name": "Bontoc",
+      "type": "municipality",
+      "slug": "bontoc--mountain-province",
+      "contacts": []
+    },
+    "1404405000": {
+      "psgc": "1404405000",
+      "name": "Natonin",
+      "type": "municipality",
+      "slug": "natonin--mountain-province",
+      "contacts": []
+    },
+    "1404406000": {
+      "psgc": "1404406000",
+      "name": "Paracelis",
+      "type": "municipality",
+      "slug": "paracelis--mountain-province",
+      "contacts": []
+    },
+    "1404407000": {
+      "psgc": "1404407000",
+      "name": "Sabangan",
+      "type": "municipality",
+      "slug": "sabangan--mountain-province",
+      "contacts": []
+    },
+    "1404408000": {
+      "psgc": "1404408000",
+      "name": "Sadanga",
+      "type": "municipality",
+      "slug": "sadanga--mountain-province",
+      "contacts": []
+    },
+    "1404409000": {
+      "psgc": "1404409000",
+      "name": "Sagada",
+      "type": "municipality",
+      "slug": "sagada--mountain-province",
+      "contacts": []
+    },
+    "1404410000": {
+      "psgc": "1404410000",
+      "name": "Tadian",
+      "type": "municipality",
+      "slug": "tadian--mountain-province",
+      "contacts": []
+    }
+  }
+}

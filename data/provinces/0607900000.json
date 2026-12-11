@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0607900000",
+  "provinceName": "Guimaras",
+  "regionPsgc": "0600000000",
+  "regionName": "Region VI (Western Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0607900000": {
+      "psgc": "0607900000",
+      "name": "Guimaras",
+      "type": "province",
+      "slug": "guimaras",
+      "contacts": []
+    },
+    "0607901000": {
+      "psgc": "0607901000",
+      "name": "Buenavista",
+      "type": "municipality",
+      "slug": "buenavista--guimaras",
+      "contacts": []
+    },
+    "0607902000": {
+      "psgc": "0607902000",
+      "name": "Jordan",
+      "type": "municipality",
+      "slug": "jordan--guimaras",
+      "contacts": []
+    },
+    "0607903000": {
+      "psgc": "0607903000",
+      "name": "Nueva Valencia",
+      "type": "municipality",
+      "slug": "nueva-valencia--guimaras",
+      "contacts": []
+    },
+    "0607904000": {
+      "psgc": "0607904000",
+      "name": "San Lorenzo",
+      "type": "municipality",
+      "slug": "san-lorenzo--guimaras",
+      "contacts": []
+    },
+    "0607905000": {
+      "psgc": "0607905000",
+      "name": "Sibunag",
+      "type": "municipality",
+      "slug": "sibunag--guimaras",
+      "contacts": []
+    }
+  }
+}

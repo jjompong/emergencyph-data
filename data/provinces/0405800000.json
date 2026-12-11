@@ -1,0 +1,149 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0405800000",
+  "provinceName": "Rizal",
+  "regionPsgc": "0400000000",
+  "regionName": "Region IV-A (CALABARZON)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0405800000": {
+      "psgc": "0405800000",
+      "name": "Rizal",
+      "type": "province",
+      "slug": "rizal",
+      "contacts": [
+        {
+          "id": "prov-04058-rizal-pdrrmo",
+          "agency": "Rizal Provincial DRRMO (PDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Province-wide disaster response and emergency operations for Rizal.",
+          "numbers": [
+            {
+              "display": "(02) 8571-4375",
+              "dial": "+63285714375",
+              "type": "landline",
+              "carrier": "pldt",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://rizalprovince.ph/"
+            },
+            {
+              "display": "0961-869-5888",
+              "dial": "+639618695888",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://rizalprovince.ph/"
+            }
+          ]
+        }
+      ]
+    },
+    "0405801000": {
+      "psgc": "0405801000",
+      "name": "Angono",
+      "type": "municipality",
+      "slug": "angono--rizal",
+      "contacts": []
+    },
+    "0405802000": {
+      "psgc": "0405802000",
+      "name": "City of Antipolo",
+      "type": "city",
+      "slug": "city-of-antipolo--rizal",
+      "contacts": []
+    },
+    "0405803000": {
+      "psgc": "0405803000",
+      "name": "Baras",
+      "type": "municipality",
+      "slug": "baras--rizal",
+      "contacts": []
+    },
+    "0405804000": {
+      "psgc": "0405804000",
+      "name": "Binangonan",
+      "type": "municipality",
+      "slug": "binangonan--rizal",
+      "contacts": []
+    },
+    "0405805000": {
+      "psgc": "0405805000",
+      "name": "Cainta",
+      "type": "municipality",
+      "slug": "cainta--rizal",
+      "contacts": []
+    },
+    "0405806000": {
+      "psgc": "0405806000",
+      "name": "Cardona",
+      "type": "municipality",
+      "slug": "cardona--rizal",
+      "contacts": []
+    },
+    "0405807000": {
+      "psgc": "0405807000",
+      "name": "Jala-Jala",
+      "type": "municipality",
+      "slug": "jala-jala--rizal",
+      "contacts": []
+    },
+    "0405808000": {
+      "psgc": "0405808000",
+      "name": "Rodriguez",
+      "type": "municipality",
+      "slug": "rodriguez--rizal",
+      "contacts": []
+    },
+    "0405809000": {
+      "psgc": "0405809000",
+      "name": "Morong",
+      "type": "municipality",
+      "slug": "morong--rizal",
+      "contacts": []
+    },
+    "0405810000": {
+      "psgc": "0405810000",
+      "name": "Pililla",
+      "type": "municipality",
+      "slug": "pililla--rizal",
+      "contacts": []
+    },
+    "0405811000": {
+      "psgc": "0405811000",
+      "name": "San Mateo",
+      "type": "municipality",
+      "slug": "san-mateo--rizal",
+      "contacts": []
+    },
+    "0405812000": {
+      "psgc": "0405812000",
+      "name": "Tanay",
+      "type": "municipality",
+      "slug": "tanay--rizal",
+      "contacts": []
+    },
+    "0405813000": {
+      "psgc": "0405813000",
+      "name": "Taytay",
+      "type": "municipality",
+      "slug": "taytay--rizal",
+      "contacts": []
+    },
+    "0405814000": {
+      "psgc": "0405814000",
+      "name": "Teresa",
+      "type": "municipality",
+      "slug": "teresa--rizal",
+      "contacts": []
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1907000000",
+  "provinceName": "Tawi-Tawi",
+  "regionPsgc": "1900000000",
+  "regionName": "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1907000000": {
+      "psgc": "1907000000",
+      "name": "Tawi-Tawi",
+      "type": "province",
+      "slug": "tawi-tawi",
+      "contacts": []
+    },
+    "1907001000": {
+      "psgc": "1907001000",
+      "name": "Panglima Sugala",
+      "type": "municipality",
+      "slug": "panglima-sugala--tawi-tawi",
+      "contacts": []
+    },
+    "1907002000": {
+      "psgc": "1907002000",
+      "name": "Bongao",
+      "type": "municipality",
+      "slug": "bongao--tawi-tawi",
+      "contacts": []
+    },
+    "1907003000": {
+      "psgc": "1907003000",
+      "name": "Mapun",
+      "type": "municipality",
+      "slug": "mapun--tawi-tawi",
+      "contacts": []
+    },
+    "1907004000": {
+      "psgc": "1907004000",
+      "name": "Simunul",
+      "type": "municipality",
+      "slug": "simunul--tawi-tawi",
+      "contacts": []
+    },
+    "1907005000": {
+      "psgc": "1907005000",
+      "name": "Sitangkai",
+      "type": "municipality",
+      "slug": "sitangkai--tawi-tawi",
+      "contacts": []
+    },
+    "1907006000": {
+      "psgc": "1907006000",
+      "name": "South Ubian",
+      "type": "municipality",
+      "slug": "south-ubian--tawi-tawi",
+      "contacts": []
+    },
+    "1907007000": {
+      "psgc": "1907007000",
+      "name": "Tandubas",
+      "type": "municipality",
+      "slug": "tandubas--tawi-tawi",
+      "contacts": []
+    },
+    "1907008000": {
+      "psgc": "1907008000",
+      "name": "Turtle Islands",
+      "type": "municipality",
+      "slug": "turtle-islands--tawi-tawi",
+      "contacts": []
+    },
+    "1907009000": {
+      "psgc": "1907009000",
+      "name": "Languyan",
+      "type": "municipality",
+      "slug": "languyan--tawi-tawi",
+      "contacts": []
+    },
+    "1907010000": {
+      "psgc": "1907010000",
+      "name": "Sapa-Sapa",
+      "type": "municipality",
+      "slug": "sapa-sapa--tawi-tawi",
+      "contacts": []
+    },
+    "1907011000": {
+      "psgc": "1907011000",
+      "name": "Sibutu",
+      "type": "municipality",
+      "slug": "sibutu--tawi-tawi",
+      "contacts": []
+    }
+  }
+}

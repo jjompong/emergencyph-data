@@ -1,0 +1,242 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1804500000",
+  "provinceName": "Negros Occidental",
+  "regionPsgc": "1800000000",
+  "regionName": "Negros Island Region (NIR)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1804500000": {
+      "psgc": "1804500000",
+      "name": "Negros Occidental",
+      "type": "province",
+      "slug": "negros-occidental",
+      "contacts": []
+    },
+    "1804502000": {
+      "psgc": "1804502000",
+      "name": "City of Bago",
+      "type": "city",
+      "slug": "city-of-bago--negros-occidental",
+      "contacts": []
+    },
+    "1804503000": {
+      "psgc": "1804503000",
+      "name": "Binalbagan",
+      "type": "municipality",
+      "slug": "binalbagan--negros-occidental",
+      "contacts": []
+    },
+    "1804504000": {
+      "psgc": "1804504000",
+      "name": "City of Cadiz",
+      "type": "city",
+      "slug": "city-of-cadiz--negros-occidental",
+      "contacts": []
+    },
+    "1804505000": {
+      "psgc": "1804505000",
+      "name": "Calatrava",
+      "type": "municipality",
+      "slug": "calatrava--negros-occidental",
+      "contacts": []
+    },
+    "1804506000": {
+      "psgc": "1804506000",
+      "name": "Candoni",
+      "type": "municipality",
+      "slug": "candoni--negros-occidental",
+      "contacts": []
+    },
+    "1804507000": {
+      "psgc": "1804507000",
+      "name": "Cauayan",
+      "type": "municipality",
+      "slug": "cauayan--negros-occidental",
+      "contacts": []
+    },
+    "1804508000": {
+      "psgc": "1804508000",
+      "name": "Enrique B. Magalona",
+      "type": "municipality",
+      "slug": "enrique-b-magalona--negros-occidental",
+      "contacts": []
+    },
+    "1804509000": {
+      "psgc": "1804509000",
+      "name": "City of Escalante",
+      "type": "city",
+      "slug": "city-of-escalante--negros-occidental",
+      "contacts": []
+    },
+    "1804510000": {
+      "psgc": "1804510000",
+      "name": "City of Himamaylan",
+      "type": "city",
+      "slug": "city-of-himamaylan--negros-occidental",
+      "contacts": []
+    },
+    "1804511000": {
+      "psgc": "1804511000",
+      "name": "Hinigaran",
+      "type": "municipality",
+      "slug": "hinigaran--negros-occidental",
+      "contacts": []
+    },
+    "1804512000": {
+      "psgc": "1804512000",
+      "name": "Hinoba-an",
+      "type": "municipality",
+      "slug": "hinoba-an--negros-occidental",
+      "contacts": []
+    },
+    "1804513000": {
+      "psgc": "1804513000",
+      "name": "Ilog",
+      "type": "municipality",
+      "slug": "ilog--negros-occidental",
+      "contacts": []
+    },
+    "1804514000": {
+      "psgc": "1804514000",
+      "name": "Isabela",
+      "type": "municipality",
+      "slug": "isabela--negros-occidental",
+      "contacts": []
+    },
+    "1804515000": {
+      "psgc": "1804515000",
+      "name": "City of Kabankalan",
+      "type": "city",
+      "slug": "city-of-kabankalan--negros-occidental",
+      "contacts": []
+    },
+    "1804516000": {
+      "psgc": "1804516000",
+      "name": "City of La Carlota",
+      "type": "city",
+      "slug": "city-of-la-carlota--negros-occidental",
+      "contacts": []
+    },
+    "1804517000": {
+      "psgc": "1804517000",
+      "name": "La Castellana",
+      "type": "municipality",
+      "slug": "la-castellana--negros-occidental",
+      "contacts": []
+    },
+    "1804518000": {
+      "psgc": "1804518000",
+      "name": "Manapla",
+      "type": "municipality",
+      "slug": "manapla--negros-occidental",
+      "contacts": []
+    },
+    "1804519000": {
+      "psgc": "1804519000",
+      "name": "Moises Padilla",
+      "type": "municipality",
+      "slug": "moises-padilla--negros-occidental",
+      "contacts": []
+    },
+    "1804520000": {
+      "psgc": "1804520000",
+      "name": "Murcia",
+      "type": "municipality",
+      "slug": "murcia--negros-occidental",
+      "contacts": []
+    },
+    "1804521000": {
+      "psgc": "1804521000",
+      "name": "Pontevedra",
+      "type": "municipality",
+      "slug": "pontevedra--negros-occidental",
+      "contacts": []
+    },
+    "1804522000": {
+      "psgc": "1804522000",
+      "name": "Pulupandan",
+      "type": "municipality",
+      "slug": "pulupandan--negros-occidental",
+      "contacts": []
+    },
+    "1804523000": {
+      "psgc": "1804523000",
+      "name": "City of Sagay",
+      "type": "city",
+      "slug": "city-of-sagay--negros-occidental",
+      "contacts": []
+    },
+    "1804524000": {
+      "psgc": "1804524000",
+      "name": "City of San Carlos",
+      "type": "city",
+      "slug": "city-of-san-carlos--negros-occidental",
+      "contacts": []
+    },
+    "1804525000": {
+      "psgc": "1804525000",
+      "name": "San Enrique",
+      "type": "municipality",
+      "slug": "san-enrique--negros-occidental",
+      "contacts": []
+    },
+    "1804526000": {
+      "psgc": "1804526000",
+      "name": "City of Silay",
+      "type": "city",
+      "slug": "city-of-silay--negros-occidental",
+      "contacts": []
+    },
+    "1804527000": {
+      "psgc": "1804527000",
+      "name": "City of Sipalay",
+      "type": "city",
+      "slug": "city-of-sipalay--negros-occidental",
+      "contacts": []
+    },
+    "1804528000": {
+      "psgc": "1804528000",
+      "name": "City of Talisay",
+      "type": "city",
+      "slug": "city-of-talisay--negros-occidental",
+      "contacts": []
+    },
+    "1804529000": {
+      "psgc": "1804529000",
+      "name": "Toboso",
+      "type": "municipality",
+      "slug": "toboso--negros-occidental",
+      "contacts": []
+    },
+    "1804530000": {
+      "psgc": "1804530000",
+      "name": "Valladolid",
+      "type": "municipality",
+      "slug": "valladolid--negros-occidental",
+      "contacts": []
+    },
+    "1804531000": {
+      "psgc": "1804531000",
+      "name": "City of Victorias",
+      "type": "city",
+      "slug": "city-of-victorias--negros-occidental",
+      "contacts": []
+    },
+    "1804532000": {
+      "psgc": "1804532000",
+      "name": "Salvador Benedicto",
+      "type": "municipality",
+      "slug": "salvador-benedicto--negros-occidental",
+      "contacts": []
+    },
+    "1830200000": {
+      "psgc": "1830200000",
+      "name": "City of Bacolod",
+      "type": "huc",
+      "slug": "city-of-bacolod--negros-occidental",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

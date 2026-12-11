@@ -1,0 +1,255 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0102900000",
+  "provinceName": "Ilocos Sur",
+  "regionPsgc": "0100000000",
+  "regionName": "Region I (Ilocos Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0102900000": {
+      "psgc": "0102900000",
+      "name": "Ilocos Sur",
+      "type": "province",
+      "slug": "ilocos-sur",
+      "contacts": []
+    },
+    "0102901000": {
+      "psgc": "0102901000",
+      "name": "Alilem",
+      "type": "municipality",
+      "slug": "alilem--ilocos-sur",
+      "contacts": []
+    },
+    "0102902000": {
+      "psgc": "0102902000",
+      "name": "Banayoyo",
+      "type": "municipality",
+      "slug": "banayoyo--ilocos-sur",
+      "contacts": []
+    },
+    "0102903000": {
+      "psgc": "0102903000",
+      "name": "Bantay",
+      "type": "municipality",
+      "slug": "bantay--ilocos-sur",
+      "contacts": []
+    },
+    "0102904000": {
+      "psgc": "0102904000",
+      "name": "Burgos",
+      "type": "municipality",
+      "slug": "burgos--ilocos-sur",
+      "contacts": []
+    },
+    "0102905000": {
+      "psgc": "0102905000",
+      "name": "Cabugao",
+      "type": "municipality",
+      "slug": "cabugao--ilocos-sur",
+      "contacts": []
+    },
+    "0102906000": {
+      "psgc": "0102906000",
+      "name": "City of Candon",
+      "type": "city",
+      "slug": "city-of-candon--ilocos-sur",
+      "contacts": []
+    },
+    "0102907000": {
+      "psgc": "0102907000",
+      "name": "Caoayan",
+      "type": "municipality",
+      "slug": "caoayan--ilocos-sur",
+      "contacts": []
+    },
+    "0102908000": {
+      "psgc": "0102908000",
+      "name": "Cervantes",
+      "type": "municipality",
+      "slug": "cervantes--ilocos-sur",
+      "contacts": []
+    },
+    "0102909000": {
+      "psgc": "0102909000",
+      "name": "Galimuyod",
+      "type": "municipality",
+      "slug": "galimuyod--ilocos-sur",
+      "contacts": []
+    },
+    "0102910000": {
+      "psgc": "0102910000",
+      "name": "Gregorio del Pilar",
+      "type": "municipality",
+      "slug": "gregorio-del-pilar--ilocos-sur",
+      "contacts": []
+    },
+    "0102911000": {
+      "psgc": "0102911000",
+      "name": "Lidlidda",
+      "type": "municipality",
+      "slug": "lidlidda--ilocos-sur",
+      "contacts": []
+    },
+    "0102912000": {
+      "psgc": "0102912000",
+      "name": "Magsingal",
+      "type": "municipality",
+      "slug": "magsingal--ilocos-sur",
+      "contacts": []
+    },
+    "0102913000": {
+      "psgc": "0102913000",
+      "name": "Nagbukel",
+      "type": "municipality",
+      "slug": "nagbukel--ilocos-sur",
+      "contacts": []
+    },
+    "0102914000": {
+      "psgc": "0102914000",
+      "name": "Narvacan",
+      "type": "municipality",
+      "slug": "narvacan--ilocos-sur",
+      "contacts": []
+    },
+    "0102915000": {
+      "psgc": "0102915000",
+      "name": "Quirino",
+      "type": "municipality",
+      "slug": "quirino--ilocos-sur",
+      "contacts": []
+    },
+    "0102916000": {
+      "psgc": "0102916000",
+      "name": "Salcedo",
+      "type": "municipality",
+      "slug": "salcedo--ilocos-sur",
+      "contacts": []
+    },
+    "0102917000": {
+      "psgc": "0102917000",
+      "name": "San Emilio",
+      "type": "municipality",
+      "slug": "san-emilio--ilocos-sur",
+      "contacts": []
+    },
+    "0102918000": {
+      "psgc": "0102918000",
+      "name": "San Esteban",
+      "type": "municipality",
+      "slug": "san-esteban--ilocos-sur",
+      "contacts": []
+    },
+    "0102919000": {
+      "psgc": "0102919000",
+      "name": "San Ildefonso",
+      "type": "municipality",
+      "slug": "san-ildefonso--ilocos-sur",
+      "contacts": []
+    },
+    "0102920000": {
+      "psgc": "0102920000",
+      "name": "San Juan",
+      "type": "municipality",
+      "slug": "san-juan--ilocos-sur",
+      "contacts": []
+    },
+    "0102921000": {
+      "psgc": "0102921000",
+      "name": "San Vicente",
+      "type": "municipality",
+      "slug": "san-vicente--ilocos-sur",
+      "contacts": []
+    },
+    "0102922000": {
+      "psgc": "0102922000",
+      "name": "Santa",
+      "type": "municipality",
+      "slug": "santa--ilocos-sur",
+      "contacts": []
+    },
+    "0102923000": {
+      "psgc": "0102923000",
+      "name": "Santa Catalina",
+      "type": "municipality",
+      "slug": "santa-catalina--ilocos-sur",
+      "contacts": []
+    },
+    "0102924000": {
+      "psgc": "0102924000",
+      "name": "Santa Cruz",
+      "type": "municipality",
+      "slug": "santa-cruz--ilocos-sur",
+      "contacts": []
+    },
+    "0102925000": {
+      "psgc": "0102925000",
+      "name": "Santa Lucia",
+      "type": "municipality",
+      "slug": "santa-lucia--ilocos-sur",
+      "contacts": []
+    },
+    "0102926000": {
+      "psgc": "0102926000",
+      "name": "Santa Maria",
+      "type": "municipality",
+      "slug": "santa-maria--ilocos-sur",
+      "contacts": []
+    },
+    "0102927000": {
+      "psgc": "0102927000",
+      "name": "Santiago",
+      "type": "municipality",
+      "slug": "santiago--ilocos-sur",
+      "contacts": []
+    },
+    "0102928000": {
+      "psgc": "0102928000",
+      "name": "Santo Domingo",
+      "type": "municipality",
+      "slug": "santo-domingo--ilocos-sur",
+      "contacts": []
+    },
+    "0102929000": {
+      "psgc": "0102929000",
+      "name": "Sigay",
+      "type": "municipality",
+      "slug": "sigay--ilocos-sur",
+      "contacts": []
+    },
+    "0102930000": {
+      "psgc": "0102930000",
+      "name": "Sinait",
+      "type": "municipality",
+      "slug": "sinait--ilocos-sur",
+      "contacts": []
+    },
+    "0102931000": {
+      "psgc": "0102931000",
+      "name": "Sugpon",
+      "type": "municipality",
+      "slug": "sugpon--ilocos-sur",
+      "contacts": []
+    },
+    "0102932000": {
+      "psgc": "0102932000",
+      "name": "Suyo",
+      "type": "municipality",
+      "slug": "suyo--ilocos-sur",
+      "contacts": []
+    },
+    "0102933000": {
+      "psgc": "0102933000",
+      "name": "Tagudin",
+      "type": "municipality",
+      "slug": "tagudin--ilocos-sur",
+      "contacts": []
+    },
+    "0102934000": {
+      "psgc": "0102934000",
+      "name": "City of Vigan",
+      "type": "city",
+      "slug": "city-of-vigan--ilocos-sur",
+      "contacts": []
+    }
+  }
+}

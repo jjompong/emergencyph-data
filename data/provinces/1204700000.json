@@ -1,0 +1,143 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1204700000",
+  "provinceName": "Cotabato",
+  "regionPsgc": "1200000000",
+  "regionName": "Region XII (SOCCSKSARGEN)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1204700000": {
+      "psgc": "1204700000",
+      "name": "Cotabato",
+      "type": "province",
+      "slug": "cotabato",
+      "contacts": []
+    },
+    "1204701000": {
+      "psgc": "1204701000",
+      "name": "Alamada",
+      "type": "municipality",
+      "slug": "alamada--cotabato",
+      "contacts": []
+    },
+    "1204702000": {
+      "psgc": "1204702000",
+      "name": "Carmen",
+      "type": "municipality",
+      "slug": "carmen--cotabato",
+      "contacts": []
+    },
+    "1204703000": {
+      "psgc": "1204703000",
+      "name": "Kabacan",
+      "type": "municipality",
+      "slug": "kabacan--cotabato",
+      "contacts": []
+    },
+    "1204704000": {
+      "psgc": "1204704000",
+      "name": "City of Kidapawan",
+      "type": "city",
+      "slug": "city-of-kidapawan--cotabato",
+      "contacts": []
+    },
+    "1204705000": {
+      "psgc": "1204705000",
+      "name": "Libungan",
+      "type": "municipality",
+      "slug": "libungan--cotabato",
+      "contacts": []
+    },
+    "1204706000": {
+      "psgc": "1204706000",
+      "name": "Magpet",
+      "type": "municipality",
+      "slug": "magpet--cotabato",
+      "contacts": []
+    },
+    "1204707000": {
+      "psgc": "1204707000",
+      "name": "Makilala",
+      "type": "municipality",
+      "slug": "makilala--cotabato",
+      "contacts": []
+    },
+    "1204708000": {
+      "psgc": "1204708000",
+      "name": "Matalam",
+      "type": "municipality",
+      "slug": "matalam--cotabato",
+      "contacts": []
+    },
+    "1204709000": {
+      "psgc": "1204709000",
+      "name": "Midsayap",
+      "type": "municipality",
+      "slug": "midsayap--cotabato",
+      "contacts": []
+    },
+    "1204710000": {
+      "psgc": "1204710000",
+      "name": "M'Lang",
+      "type": "municipality",
+      "slug": "m-lang--cotabato",
+      "contacts": []
+    },
+    "1204711000": {
+      "psgc": "1204711000",
+      "name": "Pigkawayan",
+      "type": "municipality",
+      "slug": "pigkawayan--cotabato",
+      "contacts": []
+    },
+    "1204712000": {
+      "psgc": "1204712000",
+      "name": "Pikit",
+      "type": "municipality",
+      "slug": "pikit--cotabato",
+      "contacts": []
+    },
+    "1204713000": {
+      "psgc": "1204713000",
+      "name": "President Roxas",
+      "type": "municipality",
+      "slug": "president-roxas--cotabato",
+      "contacts": []
+    },
+    "1204714000": {
+      "psgc": "1204714000",
+      "name": "Tulunan",
+      "type": "municipality",
+      "slug": "tulunan--cotabato",
+      "contacts": []
+    },
+    "1204715000": {
+      "psgc": "1204715000",
+      "name": "Antipas",
+      "type": "municipality",
+      "slug": "antipas--cotabato",
+      "contacts": []
+    },
+    "1204716000": {
+      "psgc": "1204716000",
+      "name": "Banisilan",
+      "type": "municipality",
+      "slug": "banisilan--cotabato",
+      "contacts": []
+    },
+    "1204717000": {
+      "psgc": "1204717000",
+      "name": "Aleosan",
+      "type": "municipality",
+      "slug": "aleosan--cotabato",
+      "contacts": []
+    },
+    "1204718000": {
+      "psgc": "1204718000",
+      "name": "Arakan",
+      "type": "municipality",
+      "slug": "arakan--cotabato",
+      "contacts": []
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "$schema": "../schemas/hotlines.schema.json",
+  "psgc": "0000000000",
+  "name": "Philippines",
+  "updated_at": "2026-12-11",
+  "contacts": [
+    {
+      "id": "nat-unified-911",
+      "agency": "Emergency 911 National Office (DILG)",
+      "category": "drrmo",
+      "coverage_note": "Nationwide unified emergency dispatch for police, fire, rescue, and medical emergencies.",
+      "numbers": [
+        {
+          "display": "911",
+          "dial": "911",
+          "type": "short_code",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "notes": "Unified national emergency hotline (replaces Patrol 117)",
+          "verified_at": "2026-12-11",
+          "source_url": "https://www.dilg.gov.ph/"
+        }
+      ]
+    },
+    {
+      "id": "nat-philippine-red-cross",
+      "agency": "Philippine Red Cross (PRC)",
+      "category": "medical",
+      "coverage_note": "Nationwide ambulance, blood, disaster response, and emergency medical assistance.",
+      "numbers": [
+        {
+          "display": "143",
+          "dial": "143",
+          "type": "short_code",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "notes": "24/7 emergency hotline",
+          "verified_at": "2026-12-11",
+          "source_url": "https://redcross.org.ph/"
+        },
+        {
+          "display": "(02) 8790-2300",
+          "dial": "+63287902300",
+          "type": "landline",
+          "carrier": "pldt",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "notes": "National Headquarters trunk line",
+          "verified_at": "2026-12-11",
+          "source_url": "https://redcross.org.ph/"
+        },
+        {
+          "display": "(02) 8527-0000",
+          "dial": "+63285270000",
+          "type": "landline",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "notes": "PRC emergency operations line",
+          "verified_at": "2026-12-11",
+          "source_url": "https://redcross.org.ph/"
+        }
+      ]
+    },
+    {
+      "id": "nat-ndrrmc-ocd",
+      "agency": "NDRRMC / Office of Civil Defense (OCD) Operations Center",
+      "category": "drrmo",
+      "coverage_note": "National Disaster Risk Reduction and Management Council 24/7 Operations Center.",
+      "numbers": [
+        {
+          "display": "(02) 8911-5061",
+          "dial": "+63289115061",
+          "type": "landline",
+          "carrier": "pldt",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "notes": "24/7 Operations Center trunk line",
+          "verified_at": "2026-12-11",
+          "source_url": "https://ndrrmc.gov.ph/"
+        },
+        {
+          "display": "(02) 8911-1406",
+          "dial": "+63289111406",
+          "type": "landline",
+          "carrier": "pldt",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "verified_at": "2026-12-11",
+          "source_url": "https://ndrrmc.gov.ph/"
+        },
+        {
+          "display": "(02) 8912-2665",
+          "dial": "+63289122665",
+          "type": "landline",
+          "carrier": "pldt",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "verified_at": "2026-12-11",
+          "source_url": "https://ndrrmc.gov.ph/"
+        },
+        {
+          "display": "(02) 8912-5668",
+          "dial": "+63289125668",
+          "type": "landline",
+          "carrier": "pldt",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "verified_at": "2026-12-11",
+          "source_url": "https://ndrrmc.gov.ph/"
+        }
+      ]
+    },
+    {
+      "id": "nat-pnp",
+      "agency": "Philippine National Police (PNP)",
+      "category": "police",
+      "coverage_note": "National police operations center and SMS hotline.",
+      "numbers": [
+        {
+          "display": "(02) 8722-0650",
+          "dial": "+63287220650",
+          "type": "landline",
+          "carrier": "pldt",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "notes": "PNP National Operations Center",
+          "verified_at": "2026-12-11",
+          "source_url": "https://pnp.gov.ph/contact-us/"
+        },
+        {
+          "display": "0917-847-5757",
+          "dial": "+639178475757",
+          "type": "mobile",
+          "carrier": "globe",
+          "hours": "24/7",
+          "channels": ["voice", "sms"],
+          "notes": "PNP SMS and mobile hotline",
+          "verified_at": "2026-12-11",
+          "source_url": "https://pnp.gov.ph/contact-us/"
+        }
+      ]
+    },
+    {
+      "id": "nat-bfp",
+      "agency": "Bureau of Fire Protection (BFP)",
+      "category": "fire",
+      "coverage_note": "National Headquarters fire response and operations lines.",
+      "numbers": [
+        {
+          "display": "(02) 8426-0219",
+          "dial": "+63284260219",
+          "type": "landline",
+          "carrier": "pldt",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "verified_at": "2026-12-11",
+          "source_url": "https://bfp.gov.ph/"
+        },
+        {
+          "display": "(02) 8426-0246",
+          "dial": "+63284260246",
+          "type": "landline",
+          "carrier": "pldt",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "verified_at": "2026-12-11",
+          "source_url": "https://bfp.gov.ph/"
+        }
+      ]
+    },
+    {
+      "id": "nat-pcg",
+      "agency": "Philippine Coast Guard (PCG) Command Center",
+      "category": "coast_guard",
+      "coverage_note": "Maritime search, rescue, and sea emergency response.",
+      "numbers": [
+        {
+          "display": "(02) 8527-8481",
+          "dial": "+63285278481",
+          "type": "landline",
+          "carrier": "pldt",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "notes": "PCG Action Center trunk line",
+          "verified_at": "2026-12-11",
+          "source_url": "https://coastguard.gov.ph/"
+        },
+        {
+          "display": "0917-724-3682",
+          "dial": "+639177243682",
+          "type": "mobile",
+          "carrier": "globe",
+          "hours": "24/7",
+          "channels": ["voice", "sms"],
+          "verified_at": "2026-12-11",
+          "source_url": "https://coastguard.gov.ph/"
+        },
+        {
+          "display": "0918-967-4697",
+          "dial": "+639189674697",
+          "type": "mobile",
+          "carrier": "smart",
+          "hours": "24/7",
+          "channels": ["voice", "sms"],
+          "verified_at": "2026-12-11",
+          "source_url": "https://coastguard.gov.ph/"
+        }
+      ]
+    },
+    {
+      "id": "nat-ncmh",
+      "agency": "National Center for Mental Health (NCMH) Crisis Hotline",
+      "category": "crisis",
+      "coverage_note": "24/7 confidential mental health and crisis counseling.",
+      "numbers": [
+        {
+          "display": "1553",
+          "dial": "1553",
+          "type": "toll_free",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "notes": "Luzon-wide landline toll-free",
+          "verified_at": "2026-12-11",
+          "source_url": "http://www.ncmh.gov.ph/"
+        },
+        {
+          "display": "(02) 7989-8727",
+          "dial": "+63279898727",
+          "type": "landline",
+          "carrier": "globe",
+          "hours": "24/7",
+          "channels": ["voice"],
+          "verified_at": "2026-12-11",
+          "source_url": "http://www.ncmh.gov.ph/"
+        },
+        {
+          "display": "0917-899-8727",
+          "dial": "+639178998727",
+          "type": "mobile",
+          "carrier": "globe",
+          "hours": "24/7",
+          "channels": ["voice", "sms"],
+          "verified_at": "2026-12-11",
+          "source_url": "http://www.ncmh.gov.ph/"
+        },
+        {
+          "display": "0969-358-0770",
+          "dial": "+639693580770",
+          "type": "mobile",
+          "carrier": "smart",
+          "hours": "24/7",
+          "channels": ["voice", "sms"],
+          "verified_at": "2026-12-11",
+          "source_url": "http://www.ncmh.gov.ph/"
+        }
+      ]
+    }
+  ]
+}

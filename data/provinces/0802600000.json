@@ -1,0 +1,178 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0802600000",
+  "provinceName": "Eastern Samar",
+  "regionPsgc": "0800000000",
+  "regionName": "Region VIII (Eastern Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0802600000": {
+      "psgc": "0802600000",
+      "name": "Eastern Samar",
+      "type": "province",
+      "slug": "eastern-samar",
+      "contacts": []
+    },
+    "0802601000": {
+      "psgc": "0802601000",
+      "name": "Arteche",
+      "type": "municipality",
+      "slug": "arteche--eastern-samar",
+      "contacts": []
+    },
+    "0802602000": {
+      "psgc": "0802602000",
+      "name": "Balangiga",
+      "type": "municipality",
+      "slug": "balangiga--eastern-samar",
+      "contacts": []
+    },
+    "0802603000": {
+      "psgc": "0802603000",
+      "name": "Balangkayan",
+      "type": "municipality",
+      "slug": "balangkayan--eastern-samar",
+      "contacts": []
+    },
+    "0802604000": {
+      "psgc": "0802604000",
+      "name": "City of Borongan",
+      "type": "city",
+      "slug": "city-of-borongan--eastern-samar",
+      "contacts": []
+    },
+    "0802605000": {
+      "psgc": "0802605000",
+      "name": "Can-Avid",
+      "type": "municipality",
+      "slug": "can-avid--eastern-samar",
+      "contacts": []
+    },
+    "0802606000": {
+      "psgc": "0802606000",
+      "name": "Dolores",
+      "type": "municipality",
+      "slug": "dolores--eastern-samar",
+      "contacts": []
+    },
+    "0802607000": {
+      "psgc": "0802607000",
+      "name": "General Macarthur",
+      "type": "municipality",
+      "slug": "general-macarthur--eastern-samar",
+      "contacts": []
+    },
+    "0802608000": {
+      "psgc": "0802608000",
+      "name": "Giporlos",
+      "type": "municipality",
+      "slug": "giporlos--eastern-samar",
+      "contacts": []
+    },
+    "0802609000": {
+      "psgc": "0802609000",
+      "name": "Guiuan",
+      "type": "municipality",
+      "slug": "guiuan--eastern-samar",
+      "contacts": []
+    },
+    "0802610000": {
+      "psgc": "0802610000",
+      "name": "Hernani",
+      "type": "municipality",
+      "slug": "hernani--eastern-samar",
+      "contacts": []
+    },
+    "0802611000": {
+      "psgc": "0802611000",
+      "name": "Jipapad",
+      "type": "municipality",
+      "slug": "jipapad--eastern-samar",
+      "contacts": []
+    },
+    "0802612000": {
+      "psgc": "0802612000",
+      "name": "Lawaan",
+      "type": "municipality",
+      "slug": "lawaan--eastern-samar",
+      "contacts": []
+    },
+    "0802613000": {
+      "psgc": "0802613000",
+      "name": "Llorente",
+      "type": "municipality",
+      "slug": "llorente--eastern-samar",
+      "contacts": []
+    },
+    "0802614000": {
+      "psgc": "0802614000",
+      "name": "Maslog",
+      "type": "municipality",
+      "slug": "maslog--eastern-samar",
+      "contacts": []
+    },
+    "0802615000": {
+      "psgc": "0802615000",
+      "name": "Maydolong",
+      "type": "municipality",
+      "slug": "maydolong--eastern-samar",
+      "contacts": []
+    },
+    "0802616000": {
+      "psgc": "0802616000",
+      "name": "Mercedes",
+      "type": "municipality",
+      "slug": "mercedes--eastern-samar",
+      "contacts": []
+    },
+    "0802617000": {
+      "psgc": "0802617000",
+      "name": "Oras",
+      "type": "municipality",
+      "slug": "oras--eastern-samar",
+      "contacts": []
+    },
+    "0802618000": {
+      "psgc": "0802618000",
+      "name": "Quinapondan",
+      "type": "municipality",
+      "slug": "quinapondan--eastern-samar",
+      "contacts": []
+    },
+    "0802619000": {
+      "psgc": "0802619000",
+      "name": "Salcedo",
+      "type": "municipality",
+      "slug": "salcedo--eastern-samar",
+      "contacts": []
+    },
+    "0802620000": {
+      "psgc": "0802620000",
+      "name": "San Julian",
+      "type": "municipality",
+      "slug": "san-julian--eastern-samar",
+      "contacts": []
+    },
+    "0802621000": {
+      "psgc": "0802621000",
+      "name": "San Policarpo",
+      "type": "municipality",
+      "slug": "san-policarpo--eastern-samar",
+      "contacts": []
+    },
+    "0802622000": {
+      "psgc": "0802622000",
+      "name": "Sulat",
+      "type": "municipality",
+      "slug": "sulat--eastern-samar",
+      "contacts": []
+    },
+    "0802623000": {
+      "psgc": "0802623000",
+      "name": "Taft",
+      "type": "municipality",
+      "slug": "taft--eastern-samar",
+      "contacts": []
+    }
+  }
+}

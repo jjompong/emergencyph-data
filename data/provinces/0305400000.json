@@ -1,0 +1,172 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0305400000",
+  "provinceName": "Pampanga",
+  "regionPsgc": "0300000000",
+  "regionName": "Region III (Central Luzon)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0305400000": {
+      "psgc": "0305400000",
+      "name": "Pampanga",
+      "type": "province",
+      "slug": "pampanga",
+      "contacts": []
+    },
+    "0305402000": {
+      "psgc": "0305402000",
+      "name": "Apalit",
+      "type": "municipality",
+      "slug": "apalit--pampanga",
+      "contacts": []
+    },
+    "0305403000": {
+      "psgc": "0305403000",
+      "name": "Arayat",
+      "type": "municipality",
+      "slug": "arayat--pampanga",
+      "contacts": []
+    },
+    "0305404000": {
+      "psgc": "0305404000",
+      "name": "Bacolor",
+      "type": "municipality",
+      "slug": "bacolor--pampanga",
+      "contacts": []
+    },
+    "0305405000": {
+      "psgc": "0305405000",
+      "name": "Candaba",
+      "type": "municipality",
+      "slug": "candaba--pampanga",
+      "contacts": []
+    },
+    "0305406000": {
+      "psgc": "0305406000",
+      "name": "Floridablanca",
+      "type": "municipality",
+      "slug": "floridablanca--pampanga",
+      "contacts": []
+    },
+    "0305407000": {
+      "psgc": "0305407000",
+      "name": "Guagua",
+      "type": "municipality",
+      "slug": "guagua--pampanga",
+      "contacts": []
+    },
+    "0305408000": {
+      "psgc": "0305408000",
+      "name": "Lubao",
+      "type": "municipality",
+      "slug": "lubao--pampanga",
+      "contacts": []
+    },
+    "0305409000": {
+      "psgc": "0305409000",
+      "name": "Mabalacat City",
+      "type": "city",
+      "slug": "mabalacat-city--pampanga",
+      "contacts": []
+    },
+    "0305410000": {
+      "psgc": "0305410000",
+      "name": "Macabebe",
+      "type": "municipality",
+      "slug": "macabebe--pampanga",
+      "contacts": []
+    },
+    "0305411000": {
+      "psgc": "0305411000",
+      "name": "Magalang",
+      "type": "municipality",
+      "slug": "magalang--pampanga",
+      "contacts": []
+    },
+    "0305412000": {
+      "psgc": "0305412000",
+      "name": "Masantol",
+      "type": "municipality",
+      "slug": "masantol--pampanga",
+      "contacts": []
+    },
+    "0305413000": {
+      "psgc": "0305413000",
+      "name": "Mexico",
+      "type": "municipality",
+      "slug": "mexico--pampanga",
+      "contacts": []
+    },
+    "0305414000": {
+      "psgc": "0305414000",
+      "name": "Minalin",
+      "type": "municipality",
+      "slug": "minalin--pampanga",
+      "contacts": []
+    },
+    "0305415000": {
+      "psgc": "0305415000",
+      "name": "Porac",
+      "type": "municipality",
+      "slug": "porac--pampanga",
+      "contacts": []
+    },
+    "0305416000": {
+      "psgc": "0305416000",
+      "name": "City of San Fernando",
+      "type": "city",
+      "slug": "city-of-san-fernando--pampanga",
+      "contacts": []
+    },
+    "0305417000": {
+      "psgc": "0305417000",
+      "name": "San Luis",
+      "type": "municipality",
+      "slug": "san-luis--pampanga",
+      "contacts": []
+    },
+    "0305418000": {
+      "psgc": "0305418000",
+      "name": "San Simon",
+      "type": "municipality",
+      "slug": "san-simon--pampanga",
+      "contacts": []
+    },
+    "0305419000": {
+      "psgc": "0305419000",
+      "name": "Santa Ana",
+      "type": "municipality",
+      "slug": "santa-ana--pampanga",
+      "contacts": []
+    },
+    "0305420000": {
+      "psgc": "0305420000",
+      "name": "Santa Rita",
+      "type": "municipality",
+      "slug": "santa-rita--pampanga",
+      "contacts": []
+    },
+    "0305421000": {
+      "psgc": "0305421000",
+      "name": "Sto. Tomas",
+      "type": "municipality",
+      "slug": "sto-tomas--pampanga",
+      "contacts": []
+    },
+    "0305422000": {
+      "psgc": "0305422000",
+      "name": "Sasmuan",
+      "type": "municipality",
+      "slug": "sasmuan--pampanga",
+      "contacts": []
+    },
+    "0330100000": {
+      "psgc": "0330100000",
+      "name": "City of Angeles",
+      "type": "huc",
+      "slug": "city-of-angeles--pampanga",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

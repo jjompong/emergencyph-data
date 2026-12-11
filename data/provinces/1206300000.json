@@ -1,0 +1,102 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1206300000",
+  "provinceName": "South Cotabato",
+  "regionPsgc": "1200000000",
+  "regionName": "Region XII (SOCCSKSARGEN)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1206300000": {
+      "psgc": "1206300000",
+      "name": "South Cotabato",
+      "type": "province",
+      "slug": "south-cotabato",
+      "contacts": []
+    },
+    "1206302000": {
+      "psgc": "1206302000",
+      "name": "Banga",
+      "type": "municipality",
+      "slug": "banga--south-cotabato",
+      "contacts": []
+    },
+    "1206306000": {
+      "psgc": "1206306000",
+      "name": "City of Koronadal",
+      "type": "city",
+      "slug": "city-of-koronadal--south-cotabato",
+      "contacts": []
+    },
+    "1206311000": {
+      "psgc": "1206311000",
+      "name": "Norala",
+      "type": "municipality",
+      "slug": "norala--south-cotabato",
+      "contacts": []
+    },
+    "1206312000": {
+      "psgc": "1206312000",
+      "name": "Polomolok",
+      "type": "municipality",
+      "slug": "polomolok--south-cotabato",
+      "contacts": []
+    },
+    "1206313000": {
+      "psgc": "1206313000",
+      "name": "Surallah",
+      "type": "municipality",
+      "slug": "surallah--south-cotabato",
+      "contacts": []
+    },
+    "1206314000": {
+      "psgc": "1206314000",
+      "name": "Tampakan",
+      "type": "municipality",
+      "slug": "tampakan--south-cotabato",
+      "contacts": []
+    },
+    "1206315000": {
+      "psgc": "1206315000",
+      "name": "Tantangan",
+      "type": "municipality",
+      "slug": "tantangan--south-cotabato",
+      "contacts": []
+    },
+    "1206316000": {
+      "psgc": "1206316000",
+      "name": "T'Boli",
+      "type": "municipality",
+      "slug": "t-boli--south-cotabato",
+      "contacts": []
+    },
+    "1206317000": {
+      "psgc": "1206317000",
+      "name": "Tupi",
+      "type": "municipality",
+      "slug": "tupi--south-cotabato",
+      "contacts": []
+    },
+    "1206318000": {
+      "psgc": "1206318000",
+      "name": "Santo Niño",
+      "type": "municipality",
+      "slug": "santo-nino--south-cotabato",
+      "contacts": []
+    },
+    "1206319000": {
+      "psgc": "1206319000",
+      "name": "Lake Sebu",
+      "type": "municipality",
+      "slug": "lake-sebu--south-cotabato",
+      "contacts": []
+    },
+    "1230800000": {
+      "psgc": "1230800000",
+      "name": "City of General Santos",
+      "type": "huc",
+      "slug": "city-of-general-santos--south-cotabato",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

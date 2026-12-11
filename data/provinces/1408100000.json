@@ -1,0 +1,66 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1408100000",
+  "provinceName": "Apayao",
+  "regionPsgc": "1400000000",
+  "regionName": "Cordillera Administrative Region (CAR)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1408100000": {
+      "psgc": "1408100000",
+      "name": "Apayao",
+      "type": "province",
+      "slug": "apayao",
+      "contacts": []
+    },
+    "1408101000": {
+      "psgc": "1408101000",
+      "name": "Calanasan",
+      "type": "municipality",
+      "slug": "calanasan--apayao",
+      "contacts": []
+    },
+    "1408102000": {
+      "psgc": "1408102000",
+      "name": "Conner",
+      "type": "municipality",
+      "slug": "conner--apayao",
+      "contacts": []
+    },
+    "1408103000": {
+      "psgc": "1408103000",
+      "name": "Flora",
+      "type": "municipality",
+      "slug": "flora--apayao",
+      "contacts": []
+    },
+    "1408104000": {
+      "psgc": "1408104000",
+      "name": "Kabugao",
+      "type": "municipality",
+      "slug": "kabugao--apayao",
+      "contacts": []
+    },
+    "1408105000": {
+      "psgc": "1408105000",
+      "name": "Luna",
+      "type": "municipality",
+      "slug": "luna--apayao",
+      "contacts": []
+    },
+    "1408106000": {
+      "psgc": "1408106000",
+      "name": "Pudtol",
+      "type": "municipality",
+      "slug": "pudtol--apayao",
+      "contacts": []
+    },
+    "1408107000": {
+      "psgc": "1408107000",
+      "name": "Santa Marcela",
+      "type": "municipality",
+      "slug": "santa-marcela--apayao",
+      "contacts": []
+    }
+  }
+}

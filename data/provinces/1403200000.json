@@ -1,0 +1,73 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1403200000",
+  "provinceName": "Kalinga",
+  "regionPsgc": "1400000000",
+  "regionName": "Cordillera Administrative Region (CAR)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1403200000": {
+      "psgc": "1403200000",
+      "name": "Kalinga",
+      "type": "province",
+      "slug": "kalinga",
+      "contacts": []
+    },
+    "1403201000": {
+      "psgc": "1403201000",
+      "name": "Balbalan",
+      "type": "municipality",
+      "slug": "balbalan--kalinga",
+      "contacts": []
+    },
+    "1403206000": {
+      "psgc": "1403206000",
+      "name": "Lubuagan",
+      "type": "municipality",
+      "slug": "lubuagan--kalinga",
+      "contacts": []
+    },
+    "1403208000": {
+      "psgc": "1403208000",
+      "name": "Pasil",
+      "type": "municipality",
+      "slug": "pasil--kalinga",
+      "contacts": []
+    },
+    "1403209000": {
+      "psgc": "1403209000",
+      "name": "Pinukpuk",
+      "type": "municipality",
+      "slug": "pinukpuk--kalinga",
+      "contacts": []
+    },
+    "1403211000": {
+      "psgc": "1403211000",
+      "name": "Rizal",
+      "type": "municipality",
+      "slug": "rizal--kalinga",
+      "contacts": []
+    },
+    "1403213000": {
+      "psgc": "1403213000",
+      "name": "City of Tabuk",
+      "type": "city",
+      "slug": "city-of-tabuk--kalinga",
+      "contacts": []
+    },
+    "1403214000": {
+      "psgc": "1403214000",
+      "name": "Tanudan",
+      "type": "municipality",
+      "slug": "tanudan--kalinga",
+      "contacts": []
+    },
+    "1403215000": {
+      "psgc": "1403215000",
+      "name": "Tinglayan",
+      "type": "municipality",
+      "slug": "tinglayan--kalinga",
+      "contacts": []
+    }
+  }
+}

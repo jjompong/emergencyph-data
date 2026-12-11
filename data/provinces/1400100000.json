@@ -1,0 +1,206 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1400100000",
+  "provinceName": "Abra",
+  "regionPsgc": "1400000000",
+  "regionName": "Cordillera Administrative Region (CAR)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1400100000": {
+      "psgc": "1400100000",
+      "name": "Abra",
+      "type": "province",
+      "slug": "abra",
+      "contacts": []
+    },
+    "1400101000": {
+      "psgc": "1400101000",
+      "name": "Bangued",
+      "type": "municipality",
+      "slug": "bangued--abra",
+      "contacts": []
+    },
+    "1400102000": {
+      "psgc": "1400102000",
+      "name": "Boliney",
+      "type": "municipality",
+      "slug": "boliney--abra",
+      "contacts": []
+    },
+    "1400103000": {
+      "psgc": "1400103000",
+      "name": "Bucay",
+      "type": "municipality",
+      "slug": "bucay--abra",
+      "contacts": []
+    },
+    "1400104000": {
+      "psgc": "1400104000",
+      "name": "Bucloc",
+      "type": "municipality",
+      "slug": "bucloc--abra",
+      "contacts": []
+    },
+    "1400105000": {
+      "psgc": "1400105000",
+      "name": "Daguioman",
+      "type": "municipality",
+      "slug": "daguioman--abra",
+      "contacts": []
+    },
+    "1400106000": {
+      "psgc": "1400106000",
+      "name": "Danglas",
+      "type": "municipality",
+      "slug": "danglas--abra",
+      "contacts": []
+    },
+    "1400107000": {
+      "psgc": "1400107000",
+      "name": "Dolores",
+      "type": "municipality",
+      "slug": "dolores--abra",
+      "contacts": []
+    },
+    "1400108000": {
+      "psgc": "1400108000",
+      "name": "La Paz",
+      "type": "municipality",
+      "slug": "la-paz--abra",
+      "contacts": []
+    },
+    "1400109000": {
+      "psgc": "1400109000",
+      "name": "Lacub",
+      "type": "municipality",
+      "slug": "lacub--abra",
+      "contacts": []
+    },
+    "1400110000": {
+      "psgc": "1400110000",
+      "name": "Lagangilang",
+      "type": "municipality",
+      "slug": "lagangilang--abra",
+      "contacts": []
+    },
+    "1400111000": {
+      "psgc": "1400111000",
+      "name": "Lagayan",
+      "type": "municipality",
+      "slug": "lagayan--abra",
+      "contacts": []
+    },
+    "1400112000": {
+      "psgc": "1400112000",
+      "name": "Langiden",
+      "type": "municipality",
+      "slug": "langiden--abra",
+      "contacts": []
+    },
+    "1400113000": {
+      "psgc": "1400113000",
+      "name": "Licuan-Baay",
+      "type": "municipality",
+      "slug": "licuan-baay--abra",
+      "contacts": []
+    },
+    "1400114000": {
+      "psgc": "1400114000",
+      "name": "Luba",
+      "type": "municipality",
+      "slug": "luba--abra",
+      "contacts": []
+    },
+    "1400115000": {
+      "psgc": "1400115000",
+      "name": "Malibcong",
+      "type": "municipality",
+      "slug": "malibcong--abra",
+      "contacts": []
+    },
+    "1400116000": {
+      "psgc": "1400116000",
+      "name": "Manabo",
+      "type": "municipality",
+      "slug": "manabo--abra",
+      "contacts": []
+    },
+    "1400117000": {
+      "psgc": "1400117000",
+      "name": "Peñarrubia",
+      "type": "municipality",
+      "slug": "penarrubia--abra",
+      "contacts": []
+    },
+    "1400118000": {
+      "psgc": "1400118000",
+      "name": "Pidigan",
+      "type": "municipality",
+      "slug": "pidigan--abra",
+      "contacts": []
+    },
+    "1400119000": {
+      "psgc": "1400119000",
+      "name": "Pilar",
+      "type": "municipality",
+      "slug": "pilar--abra",
+      "contacts": []
+    },
+    "1400120000": {
+      "psgc": "1400120000",
+      "name": "Sallapadan",
+      "type": "municipality",
+      "slug": "sallapadan--abra",
+      "contacts": []
+    },
+    "1400121000": {
+      "psgc": "1400121000",
+      "name": "San Isidro",
+      "type": "municipality",
+      "slug": "san-isidro--abra",
+      "contacts": []
+    },
+    "1400122000": {
+      "psgc": "1400122000",
+      "name": "San Juan",
+      "type": "municipality",
+      "slug": "san-juan--abra",
+      "contacts": []
+    },
+    "1400123000": {
+      "psgc": "1400123000",
+      "name": "San Quintin",
+      "type": "municipality",
+      "slug": "san-quintin--abra",
+      "contacts": []
+    },
+    "1400124000": {
+      "psgc": "1400124000",
+      "name": "Tayum",
+      "type": "municipality",
+      "slug": "tayum--abra",
+      "contacts": []
+    },
+    "1400125000": {
+      "psgc": "1400125000",
+      "name": "Tineg",
+      "type": "municipality",
+      "slug": "tineg--abra",
+      "contacts": []
+    },
+    "1400126000": {
+      "psgc": "1400126000",
+      "name": "Tubo",
+      "type": "municipality",
+      "slug": "tubo--abra",
+      "contacts": []
+    },
+    "1400127000": {
+      "psgc": "1400127000",
+      "name": "Villaviciosa",
+      "type": "municipality",
+      "slug": "villaviciosa--abra",
+      "contacts": []
+    }
+  }
+}

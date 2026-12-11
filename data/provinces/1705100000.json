@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1705100000",
+  "provinceName": "Occidental Mindoro",
+  "regionPsgc": "1700000000",
+  "regionName": "MIMAROPA Region",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1705100000": {
+      "psgc": "1705100000",
+      "name": "Occidental Mindoro",
+      "type": "province",
+      "slug": "occidental-mindoro",
+      "contacts": []
+    },
+    "1705101000": {
+      "psgc": "1705101000",
+      "name": "Abra De Ilog",
+      "type": "municipality",
+      "slug": "abra-de-ilog--occidental-mindoro",
+      "contacts": []
+    },
+    "1705102000": {
+      "psgc": "1705102000",
+      "name": "Calintaan",
+      "type": "municipality",
+      "slug": "calintaan--occidental-mindoro",
+      "contacts": []
+    },
+    "1705103000": {
+      "psgc": "1705103000",
+      "name": "Looc",
+      "type": "municipality",
+      "slug": "looc--occidental-mindoro",
+      "contacts": []
+    },
+    "1705104000": {
+      "psgc": "1705104000",
+      "name": "Lubang",
+      "type": "municipality",
+      "slug": "lubang--occidental-mindoro",
+      "contacts": []
+    },
+    "1705105000": {
+      "psgc": "1705105000",
+      "name": "Magsaysay",
+      "type": "municipality",
+      "slug": "magsaysay--occidental-mindoro",
+      "contacts": []
+    },
+    "1705106000": {
+      "psgc": "1705106000",
+      "name": "Mamburao",
+      "type": "municipality",
+      "slug": "mamburao--occidental-mindoro",
+      "contacts": []
+    },
+    "1705107000": {
+      "psgc": "1705107000",
+      "name": "Paluan",
+      "type": "municipality",
+      "slug": "paluan--occidental-mindoro",
+      "contacts": []
+    },
+    "1705108000": {
+      "psgc": "1705108000",
+      "name": "Rizal",
+      "type": "municipality",
+      "slug": "rizal--occidental-mindoro",
+      "contacts": []
+    },
+    "1705109000": {
+      "psgc": "1705109000",
+      "name": "Sablayan",
+      "type": "municipality",
+      "slug": "sablayan--occidental-mindoro",
+      "contacts": []
+    },
+    "1705110000": {
+      "psgc": "1705110000",
+      "name": "San Jose",
+      "type": "municipality",
+      "slug": "san-jose--occidental-mindoro",
+      "contacts": []
+    },
+    "1705111000": {
+      "psgc": "1705111000",
+      "name": "Santa Cruz",
+      "type": "municipality",
+      "slug": "santa-cruz--occidental-mindoro",
+      "contacts": []
+    }
+  }
+}

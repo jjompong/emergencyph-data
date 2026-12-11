@@ -1,0 +1,179 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1003500000",
+  "provinceName": "Lanao del Norte",
+  "regionPsgc": "1000000000",
+  "regionName": "Region X (Northern Mindanao)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1003500000": {
+      "psgc": "1003500000",
+      "name": "Lanao del Norte",
+      "type": "province",
+      "slug": "lanao-del-norte",
+      "contacts": []
+    },
+    "1003501000": {
+      "psgc": "1003501000",
+      "name": "Bacolod",
+      "type": "municipality",
+      "slug": "bacolod--lanao-del-norte",
+      "contacts": []
+    },
+    "1003502000": {
+      "psgc": "1003502000",
+      "name": "Baloi",
+      "type": "municipality",
+      "slug": "baloi--lanao-del-norte",
+      "contacts": []
+    },
+    "1003503000": {
+      "psgc": "1003503000",
+      "name": "Baroy",
+      "type": "municipality",
+      "slug": "baroy--lanao-del-norte",
+      "contacts": []
+    },
+    "1003505000": {
+      "psgc": "1003505000",
+      "name": "Kapatagan",
+      "type": "municipality",
+      "slug": "kapatagan--lanao-del-norte",
+      "contacts": []
+    },
+    "1003506000": {
+      "psgc": "1003506000",
+      "name": "Sultan Naga Dimaporo",
+      "type": "municipality",
+      "slug": "sultan-naga-dimaporo--lanao-del-norte",
+      "contacts": []
+    },
+    "1003507000": {
+      "psgc": "1003507000",
+      "name": "Kauswagan",
+      "type": "municipality",
+      "slug": "kauswagan--lanao-del-norte",
+      "contacts": []
+    },
+    "1003508000": {
+      "psgc": "1003508000",
+      "name": "Kolambugan",
+      "type": "municipality",
+      "slug": "kolambugan--lanao-del-norte",
+      "contacts": []
+    },
+    "1003509000": {
+      "psgc": "1003509000",
+      "name": "Lala",
+      "type": "municipality",
+      "slug": "lala--lanao-del-norte",
+      "contacts": []
+    },
+    "1003510000": {
+      "psgc": "1003510000",
+      "name": "Linamon",
+      "type": "municipality",
+      "slug": "linamon--lanao-del-norte",
+      "contacts": []
+    },
+    "1003511000": {
+      "psgc": "1003511000",
+      "name": "Magsaysay",
+      "type": "municipality",
+      "slug": "magsaysay--lanao-del-norte",
+      "contacts": []
+    },
+    "1003512000": {
+      "psgc": "1003512000",
+      "name": "Maigo",
+      "type": "municipality",
+      "slug": "maigo--lanao-del-norte",
+      "contacts": []
+    },
+    "1003513000": {
+      "psgc": "1003513000",
+      "name": "Matungao",
+      "type": "municipality",
+      "slug": "matungao--lanao-del-norte",
+      "contacts": []
+    },
+    "1003514000": {
+      "psgc": "1003514000",
+      "name": "Munai",
+      "type": "municipality",
+      "slug": "munai--lanao-del-norte",
+      "contacts": []
+    },
+    "1003515000": {
+      "psgc": "1003515000",
+      "name": "Nunungan",
+      "type": "municipality",
+      "slug": "nunungan--lanao-del-norte",
+      "contacts": []
+    },
+    "1003516000": {
+      "psgc": "1003516000",
+      "name": "Pantao Ragat",
+      "type": "municipality",
+      "slug": "pantao-ragat--lanao-del-norte",
+      "contacts": []
+    },
+    "1003517000": {
+      "psgc": "1003517000",
+      "name": "Poona Piagapo",
+      "type": "municipality",
+      "slug": "poona-piagapo--lanao-del-norte",
+      "contacts": []
+    },
+    "1003518000": {
+      "psgc": "1003518000",
+      "name": "Salvador",
+      "type": "municipality",
+      "slug": "salvador--lanao-del-norte",
+      "contacts": []
+    },
+    "1003519000": {
+      "psgc": "1003519000",
+      "name": "Sapad",
+      "type": "municipality",
+      "slug": "sapad--lanao-del-norte",
+      "contacts": []
+    },
+    "1003520000": {
+      "psgc": "1003520000",
+      "name": "Tagoloan",
+      "type": "municipality",
+      "slug": "tagoloan--lanao-del-norte",
+      "contacts": []
+    },
+    "1003521000": {
+      "psgc": "1003521000",
+      "name": "Tangcal",
+      "type": "municipality",
+      "slug": "tangcal--lanao-del-norte",
+      "contacts": []
+    },
+    "1003522000": {
+      "psgc": "1003522000",
+      "name": "Tubod",
+      "type": "municipality",
+      "slug": "tubod--lanao-del-norte",
+      "contacts": []
+    },
+    "1003523000": {
+      "psgc": "1003523000",
+      "name": "Pantar",
+      "type": "municipality",
+      "slug": "pantar--lanao-del-norte",
+      "contacts": []
+    },
+    "1030900000": {
+      "psgc": "1030900000",
+      "name": "City of Iligan",
+      "type": "huc",
+      "slug": "city-of-iligan--lanao-del-norte",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

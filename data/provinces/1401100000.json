@@ -1,0 +1,116 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1401100000",
+  "provinceName": "Benguet",
+  "regionPsgc": "1400000000",
+  "regionName": "Cordillera Administrative Region (CAR)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1401100000": {
+      "psgc": "1401100000",
+      "name": "Benguet",
+      "type": "province",
+      "slug": "benguet",
+      "contacts": []
+    },
+    "1401101000": {
+      "psgc": "1401101000",
+      "name": "Atok",
+      "type": "municipality",
+      "slug": "atok--benguet",
+      "contacts": []
+    },
+    "1401103000": {
+      "psgc": "1401103000",
+      "name": "Bakun",
+      "type": "municipality",
+      "slug": "bakun--benguet",
+      "contacts": []
+    },
+    "1401104000": {
+      "psgc": "1401104000",
+      "name": "Bokod",
+      "type": "municipality",
+      "slug": "bokod--benguet",
+      "contacts": []
+    },
+    "1401105000": {
+      "psgc": "1401105000",
+      "name": "Buguias",
+      "type": "municipality",
+      "slug": "buguias--benguet",
+      "contacts": []
+    },
+    "1401106000": {
+      "psgc": "1401106000",
+      "name": "Itogon",
+      "type": "municipality",
+      "slug": "itogon--benguet",
+      "contacts": []
+    },
+    "1401107000": {
+      "psgc": "1401107000",
+      "name": "Kabayan",
+      "type": "municipality",
+      "slug": "kabayan--benguet",
+      "contacts": []
+    },
+    "1401108000": {
+      "psgc": "1401108000",
+      "name": "Kapangan",
+      "type": "municipality",
+      "slug": "kapangan--benguet",
+      "contacts": []
+    },
+    "1401109000": {
+      "psgc": "1401109000",
+      "name": "Kibungan",
+      "type": "municipality",
+      "slug": "kibungan--benguet",
+      "contacts": []
+    },
+    "1401110000": {
+      "psgc": "1401110000",
+      "name": "La Trinidad",
+      "type": "municipality",
+      "slug": "la-trinidad--benguet",
+      "contacts": []
+    },
+    "1401111000": {
+      "psgc": "1401111000",
+      "name": "Mankayan",
+      "type": "municipality",
+      "slug": "mankayan--benguet",
+      "contacts": []
+    },
+    "1401112000": {
+      "psgc": "1401112000",
+      "name": "Sablan",
+      "type": "municipality",
+      "slug": "sablan--benguet",
+      "contacts": []
+    },
+    "1401113000": {
+      "psgc": "1401113000",
+      "name": "Tuba",
+      "type": "municipality",
+      "slug": "tuba--benguet",
+      "contacts": []
+    },
+    "1401114000": {
+      "psgc": "1401114000",
+      "name": "Tublay",
+      "type": "municipality",
+      "slug": "tublay--benguet",
+      "contacts": []
+    },
+    "1430300000": {
+      "psgc": "1430300000",
+      "name": "City of Baguio",
+      "type": "huc",
+      "slug": "city-of-baguio--benguet",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

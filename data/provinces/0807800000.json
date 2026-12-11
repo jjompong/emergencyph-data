@@ -1,0 +1,73 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0807800000",
+  "provinceName": "Biliran",
+  "regionPsgc": "0800000000",
+  "regionName": "Region VIII (Eastern Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0807800000": {
+      "psgc": "0807800000",
+      "name": "Biliran",
+      "type": "province",
+      "slug": "biliran",
+      "contacts": []
+    },
+    "0807801000": {
+      "psgc": "0807801000",
+      "name": "Almeria",
+      "type": "municipality",
+      "slug": "almeria--biliran",
+      "contacts": []
+    },
+    "0807802000": {
+      "psgc": "0807802000",
+      "name": "Biliran",
+      "type": "municipality",
+      "slug": "biliran--biliran",
+      "contacts": []
+    },
+    "0807803000": {
+      "psgc": "0807803000",
+      "name": "Cabucgayan",
+      "type": "municipality",
+      "slug": "cabucgayan--biliran",
+      "contacts": []
+    },
+    "0807804000": {
+      "psgc": "0807804000",
+      "name": "Caibiran",
+      "type": "municipality",
+      "slug": "caibiran--biliran",
+      "contacts": []
+    },
+    "0807805000": {
+      "psgc": "0807805000",
+      "name": "Culaba",
+      "type": "municipality",
+      "slug": "culaba--biliran",
+      "contacts": []
+    },
+    "0807806000": {
+      "psgc": "0807806000",
+      "name": "Kawayan",
+      "type": "municipality",
+      "slug": "kawayan--biliran",
+      "contacts": []
+    },
+    "0807807000": {
+      "psgc": "0807807000",
+      "name": "Maripipi",
+      "type": "municipality",
+      "slug": "maripipi--biliran",
+      "contacts": []
+    },
+    "0807808000": {
+      "psgc": "0807808000",
+      "name": "Naval",
+      "type": "municipality",
+      "slug": "naval--biliran",
+      "contacts": []
+    }
+  }
+}

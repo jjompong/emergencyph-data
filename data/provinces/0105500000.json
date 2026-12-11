@@ -1,0 +1,353 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0105500000",
+  "provinceName": "Pangasinan",
+  "regionPsgc": "0100000000",
+  "regionName": "Region I (Ilocos Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0105500000": {
+      "psgc": "0105500000",
+      "name": "Pangasinan",
+      "type": "province",
+      "slug": "pangasinan",
+      "contacts": []
+    },
+    "0105501000": {
+      "psgc": "0105501000",
+      "name": "Agno",
+      "type": "municipality",
+      "slug": "agno--pangasinan",
+      "contacts": []
+    },
+    "0105502000": {
+      "psgc": "0105502000",
+      "name": "Aguilar",
+      "type": "municipality",
+      "slug": "aguilar--pangasinan",
+      "contacts": []
+    },
+    "0105503000": {
+      "psgc": "0105503000",
+      "name": "City of Alaminos",
+      "type": "city",
+      "slug": "city-of-alaminos--pangasinan",
+      "contacts": []
+    },
+    "0105504000": {
+      "psgc": "0105504000",
+      "name": "Alcala",
+      "type": "municipality",
+      "slug": "alcala--pangasinan",
+      "contacts": []
+    },
+    "0105505000": {
+      "psgc": "0105505000",
+      "name": "Anda",
+      "type": "municipality",
+      "slug": "anda--pangasinan",
+      "contacts": []
+    },
+    "0105506000": {
+      "psgc": "0105506000",
+      "name": "Asingan",
+      "type": "municipality",
+      "slug": "asingan--pangasinan",
+      "contacts": []
+    },
+    "0105507000": {
+      "psgc": "0105507000",
+      "name": "Balungao",
+      "type": "municipality",
+      "slug": "balungao--pangasinan",
+      "contacts": []
+    },
+    "0105508000": {
+      "psgc": "0105508000",
+      "name": "Bani",
+      "type": "municipality",
+      "slug": "bani--pangasinan",
+      "contacts": []
+    },
+    "0105509000": {
+      "psgc": "0105509000",
+      "name": "Basista",
+      "type": "municipality",
+      "slug": "basista--pangasinan",
+      "contacts": []
+    },
+    "0105510000": {
+      "psgc": "0105510000",
+      "name": "Bautista",
+      "type": "municipality",
+      "slug": "bautista--pangasinan",
+      "contacts": []
+    },
+    "0105511000": {
+      "psgc": "0105511000",
+      "name": "Bayambang",
+      "type": "municipality",
+      "slug": "bayambang--pangasinan",
+      "contacts": []
+    },
+    "0105512000": {
+      "psgc": "0105512000",
+      "name": "Binalonan",
+      "type": "municipality",
+      "slug": "binalonan--pangasinan",
+      "contacts": []
+    },
+    "0105513000": {
+      "psgc": "0105513000",
+      "name": "Binmaley",
+      "type": "municipality",
+      "slug": "binmaley--pangasinan",
+      "contacts": []
+    },
+    "0105514000": {
+      "psgc": "0105514000",
+      "name": "Bolinao",
+      "type": "municipality",
+      "slug": "bolinao--pangasinan",
+      "contacts": []
+    },
+    "0105515000": {
+      "psgc": "0105515000",
+      "name": "Bugallon",
+      "type": "municipality",
+      "slug": "bugallon--pangasinan",
+      "contacts": []
+    },
+    "0105516000": {
+      "psgc": "0105516000",
+      "name": "Burgos",
+      "type": "municipality",
+      "slug": "burgos--pangasinan",
+      "contacts": []
+    },
+    "0105517000": {
+      "psgc": "0105517000",
+      "name": "Calasiao",
+      "type": "municipality",
+      "slug": "calasiao--pangasinan",
+      "contacts": []
+    },
+    "0105518000": {
+      "psgc": "0105518000",
+      "name": "City of Dagupan",
+      "type": "city",
+      "slug": "city-of-dagupan--pangasinan",
+      "contacts": []
+    },
+    "0105519000": {
+      "psgc": "0105519000",
+      "name": "Dasol",
+      "type": "municipality",
+      "slug": "dasol--pangasinan",
+      "contacts": []
+    },
+    "0105520000": {
+      "psgc": "0105520000",
+      "name": "Infanta",
+      "type": "municipality",
+      "slug": "infanta--pangasinan",
+      "contacts": []
+    },
+    "0105521000": {
+      "psgc": "0105521000",
+      "name": "Labrador",
+      "type": "municipality",
+      "slug": "labrador--pangasinan",
+      "contacts": []
+    },
+    "0105522000": {
+      "psgc": "0105522000",
+      "name": "Lingayen",
+      "type": "municipality",
+      "slug": "lingayen--pangasinan",
+      "contacts": []
+    },
+    "0105523000": {
+      "psgc": "0105523000",
+      "name": "Mabini",
+      "type": "municipality",
+      "slug": "mabini--pangasinan",
+      "contacts": []
+    },
+    "0105524000": {
+      "psgc": "0105524000",
+      "name": "Malasiqui",
+      "type": "municipality",
+      "slug": "malasiqui--pangasinan",
+      "contacts": []
+    },
+    "0105525000": {
+      "psgc": "0105525000",
+      "name": "Manaoag",
+      "type": "municipality",
+      "slug": "manaoag--pangasinan",
+      "contacts": []
+    },
+    "0105526000": {
+      "psgc": "0105526000",
+      "name": "Mangaldan",
+      "type": "municipality",
+      "slug": "mangaldan--pangasinan",
+      "contacts": []
+    },
+    "0105527000": {
+      "psgc": "0105527000",
+      "name": "Mangatarem",
+      "type": "municipality",
+      "slug": "mangatarem--pangasinan",
+      "contacts": []
+    },
+    "0105528000": {
+      "psgc": "0105528000",
+      "name": "Mapandan",
+      "type": "municipality",
+      "slug": "mapandan--pangasinan",
+      "contacts": []
+    },
+    "0105529000": {
+      "psgc": "0105529000",
+      "name": "Natividad",
+      "type": "municipality",
+      "slug": "natividad--pangasinan",
+      "contacts": []
+    },
+    "0105530000": {
+      "psgc": "0105530000",
+      "name": "Pozorrubio",
+      "type": "municipality",
+      "slug": "pozorrubio--pangasinan",
+      "contacts": []
+    },
+    "0105531000": {
+      "psgc": "0105531000",
+      "name": "Rosales",
+      "type": "municipality",
+      "slug": "rosales--pangasinan",
+      "contacts": []
+    },
+    "0105532000": {
+      "psgc": "0105532000",
+      "name": "City of San Carlos",
+      "type": "city",
+      "slug": "city-of-san-carlos--pangasinan",
+      "contacts": []
+    },
+    "0105533000": {
+      "psgc": "0105533000",
+      "name": "San Fabian",
+      "type": "municipality",
+      "slug": "san-fabian--pangasinan",
+      "contacts": []
+    },
+    "0105534000": {
+      "psgc": "0105534000",
+      "name": "San Jacinto",
+      "type": "municipality",
+      "slug": "san-jacinto--pangasinan",
+      "contacts": []
+    },
+    "0105535000": {
+      "psgc": "0105535000",
+      "name": "San Manuel",
+      "type": "municipality",
+      "slug": "san-manuel--pangasinan",
+      "contacts": []
+    },
+    "0105536000": {
+      "psgc": "0105536000",
+      "name": "San Nicolas",
+      "type": "municipality",
+      "slug": "san-nicolas--pangasinan",
+      "contacts": []
+    },
+    "0105537000": {
+      "psgc": "0105537000",
+      "name": "San Quintin",
+      "type": "municipality",
+      "slug": "san-quintin--pangasinan",
+      "contacts": []
+    },
+    "0105538000": {
+      "psgc": "0105538000",
+      "name": "Santa Barbara",
+      "type": "municipality",
+      "slug": "santa-barbara--pangasinan",
+      "contacts": []
+    },
+    "0105539000": {
+      "psgc": "0105539000",
+      "name": "Santa Maria",
+      "type": "municipality",
+      "slug": "santa-maria--pangasinan",
+      "contacts": []
+    },
+    "0105540000": {
+      "psgc": "0105540000",
+      "name": "Santo Tomas",
+      "type": "municipality",
+      "slug": "santo-tomas--pangasinan",
+      "contacts": []
+    },
+    "0105541000": {
+      "psgc": "0105541000",
+      "name": "Sison",
+      "type": "municipality",
+      "slug": "sison--pangasinan",
+      "contacts": []
+    },
+    "0105542000": {
+      "psgc": "0105542000",
+      "name": "Sual",
+      "type": "municipality",
+      "slug": "sual--pangasinan",
+      "contacts": []
+    },
+    "0105543000": {
+      "psgc": "0105543000",
+      "name": "Tayug",
+      "type": "municipality",
+      "slug": "tayug--pangasinan",
+      "contacts": []
+    },
+    "0105544000": {
+      "psgc": "0105544000",
+      "name": "Umingan",
+      "type": "municipality",
+      "slug": "umingan--pangasinan",
+      "contacts": []
+    },
+    "0105545000": {
+      "psgc": "0105545000",
+      "name": "Urbiztondo",
+      "type": "municipality",
+      "slug": "urbiztondo--pangasinan",
+      "contacts": []
+    },
+    "0105546000": {
+      "psgc": "0105546000",
+      "name": "City of Urdaneta",
+      "type": "city",
+      "slug": "city-of-urdaneta--pangasinan",
+      "contacts": []
+    },
+    "0105547000": {
+      "psgc": "0105547000",
+      "name": "Villasis",
+      "type": "municipality",
+      "slug": "villasis--pangasinan",
+      "contacts": []
+    },
+    "0105548000": {
+      "psgc": "0105548000",
+      "name": "Laoac",
+      "type": "municipality",
+      "slug": "laoac--pangasinan",
+      "contacts": []
+    }
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0603000000",
+  "provinceName": "Iloilo",
+  "regionPsgc": "0600000000",
+  "regionName": "Region VI (Western Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0603000000": {
+      "psgc": "0603000000",
+      "name": "Iloilo",
+      "type": "province",
+      "slug": "iloilo",
+      "contacts": []
+    },
+    "0603001000": {
+      "psgc": "0603001000",
+      "name": "Ajuy",
+      "type": "municipality",
+      "slug": "ajuy--iloilo",
+      "contacts": []
+    },
+    "0603002000": {
+      "psgc": "0603002000",
+      "name": "Alimodian",
+      "type": "municipality",
+      "slug": "alimodian--iloilo",
+      "contacts": []
+    },
+    "0603003000": {
+      "psgc": "0603003000",
+      "name": "Anilao",
+      "type": "municipality",
+      "slug": "anilao--iloilo",
+      "contacts": []
+    },
+    "0603004000": {
+      "psgc": "0603004000",
+      "name": "Badiangan",
+      "type": "municipality",
+      "slug": "badiangan--iloilo",
+      "contacts": []
+    },
+    "0603005000": {
+      "psgc": "0603005000",
+      "name": "Balasan",
+      "type": "municipality",
+      "slug": "balasan--iloilo",
+      "contacts": []
+    },
+    "0603006000": {
+      "psgc": "0603006000",
+      "name": "Banate",
+      "type": "municipality",
+      "slug": "banate--iloilo",
+      "contacts": []
+    },
+    "0603007000": {
+      "psgc": "0603007000",
+      "name": "Barotac Nuevo",
+      "type": "municipality",
+      "slug": "barotac-nuevo--iloilo",
+      "contacts": []
+    },
+    "0603008000": {
+      "psgc": "0603008000",
+      "name": "Barotac Viejo",
+      "type": "municipality",
+      "slug": "barotac-viejo--iloilo",
+      "contacts": []
+    },
+    "0603009000": {
+      "psgc": "0603009000",
+      "name": "Batad",
+      "type": "municipality",
+      "slug": "batad--iloilo",
+      "contacts": []
+    },
+    "0603010000": {
+      "psgc": "0603010000",
+      "name": "Bingawan",
+      "type": "municipality",
+      "slug": "bingawan--iloilo",
+      "contacts": []
+    },
+    "0603012000": {
+      "psgc": "0603012000",
+      "name": "Cabatuan",
+      "type": "municipality",
+      "slug": "cabatuan--iloilo",
+      "contacts": []
+    },
+    "0603013000": {
+      "psgc": "0603013000",
+      "name": "Calinog",
+      "type": "municipality",
+      "slug": "calinog--iloilo",
+      "contacts": []
+    },
+    "0603014000": {
+      "psgc": "0603014000",
+      "name": "Carles",
+      "type": "municipality",
+      "slug": "carles--iloilo",
+      "contacts": []
+    },
+    "0603015000": {
+      "psgc": "0603015000",
+      "name": "Concepcion",
+      "type": "municipality",
+      "slug": "concepcion--iloilo",
+      "contacts": []
+    },
+    "0603016000": {
+      "psgc": "0603016000",
+      "name": "Dingle",
+      "type": "municipality",
+      "slug": "dingle--iloilo",
+      "contacts": []
+    },
+    "0603017000": {
+      "psgc": "0603017000",
+      "name": "Dueñas",
+      "type": "municipality",
+      "slug": "duenas--iloilo",
+      "contacts": []
+    },
+    "0603018000": {
+      "psgc": "0603018000",
+      "name": "Dumangas",
+      "type": "municipality",
+      "slug": "dumangas--iloilo",
+      "contacts": []
+    },
+    "0603019000": {
+      "psgc": "0603019000",
+      "name": "Estancia",
+      "type": "municipality",
+      "slug": "estancia--iloilo",
+      "contacts": []
+    },
+    "0603020000": {
+      "psgc": "0603020000",
+      "name": "Guimbal",
+      "type": "municipality",
+      "slug": "guimbal--iloilo",
+      "contacts": []
+    },
+    "0603021000": {
+      "psgc": "0603021000",
+      "name": "Igbaras",
+      "type": "municipality",
+      "slug": "igbaras--iloilo",
+      "contacts": []
+    },
+    "0603023000": {
+      "psgc": "0603023000",
+      "name": "Janiuay",
+      "type": "municipality",
+      "slug": "janiuay--iloilo",
+      "contacts": []
+    },
+    "0603025000": {
+      "psgc": "0603025000",
+      "name": "Lambunao",
+      "type": "municipality",
+      "slug": "lambunao--iloilo",
+      "contacts": []
+    },
+    "0603026000": {
+      "psgc": "0603026000",
+      "name": "Leganes",
+      "type": "municipality",
+      "slug": "leganes--iloilo",
+      "contacts": []
+    },
+    "0603027000": {
+      "psgc": "0603027000",
+      "name": "Lemery",
+      "type": "municipality",
+      "slug": "lemery--iloilo",
+      "contacts": []
+    },
+    "0603028000": {
+      "psgc": "0603028000",
+      "name": "Leon",
+      "type": "municipality",
+      "slug": "leon--iloilo",
+      "contacts": []
+    },
+    "0603029000": {
+      "psgc": "0603029000",
+      "name": "Maasin",
+      "type": "municipality",
+      "slug": "maasin--iloilo",
+      "contacts": []
+    },
+    "0603030000": {
+      "psgc": "0603030000",
+      "name": "Miagao",
+      "type": "municipality",
+      "slug": "miagao--iloilo",
+      "contacts": []
+    },
+    "0603031000": {
+      "psgc": "0603031000",
+      "name": "Mina",
+      "type": "municipality",
+      "slug": "mina--iloilo",
+      "contacts": []
+    },
+    "0603032000": {
+      "psgc": "0603032000",
+      "name": "New Lucena",
+      "type": "municipality",
+      "slug": "new-lucena--iloilo",
+      "contacts": []
+    },
+    "0603034000": {
+      "psgc": "0603034000",
+      "name": "Oton",
+      "type": "municipality",
+      "slug": "oton--iloilo",
+      "contacts": []
+    },
+    "0603035000": {
+      "psgc": "0603035000",
+      "name": "City of Passi",
+      "type": "city",
+      "slug": "city-of-passi--iloilo",
+      "contacts": []
+    },
+    "0603036000": {
+      "psgc": "0603036000",
+      "name": "Pavia",
+      "type": "municipality",
+      "slug": "pavia--iloilo",
+      "contacts": []
+    },
+    "0603037000": {
+      "psgc": "0603037000",
+      "name": "Pototan",
+      "type": "municipality",
+      "slug": "pototan--iloilo",
+      "contacts": []
+    },
+    "0603038000": {
+      "psgc": "0603038000",
+      "name": "San Dionisio",
+      "type": "municipality",
+      "slug": "san-dionisio--iloilo",
+      "contacts": []
+    },
+    "0603039000": {
+      "psgc": "0603039000",
+      "name": "San Enrique",
+      "type": "municipality",
+      "slug": "san-enrique--iloilo",
+      "contacts": []
+    },
+    "0603040000": {
+      "psgc": "0603040000",
+      "name": "San Joaquin",
+      "type": "municipality",
+      "slug": "san-joaquin--iloilo",
+      "contacts": []
+    },
+    "0603041000": {
+      "psgc": "0603041000",
+      "name": "San Miguel",
+      "type": "municipality",
+      "slug": "san-miguel--iloilo",
+      "contacts": []
+    },
+    "0603042000": {
+      "psgc": "0603042000",
+      "name": "San Rafael",
+      "type": "municipality",
+      "slug": "san-rafael--iloilo",
+      "contacts": []
+    },
+    "0603043000": {
+      "psgc": "0603043000",
+      "name": "Santa Barbara",
+      "type": "municipality",
+      "slug": "santa-barbara--iloilo",
+      "contacts": []
+    },
+    "0603044000": {
+      "psgc": "0603044000",
+      "name": "Sara",
+      "type": "municipality",
+      "slug": "sara--iloilo",
+      "contacts": []
+    },
+    "0603045000": {
+      "psgc": "0603045000",
+      "name": "Tigbauan",
+      "type": "municipality",
+      "slug": "tigbauan--iloilo",
+      "contacts": []
+    },
+    "0603046000": {
+      "psgc": "0603046000",
+      "name": "Tubungan",
+      "type": "municipality",
+      "slug": "tubungan--iloilo",
+      "contacts": []
+    },
+    "0603047000": {
+      "psgc": "0603047000",
+      "name": "Zarraga",
+      "type": "municipality",
+      "slug": "zarraga--iloilo",
+      "contacts": []
+    },
+    "0631000000": {
+      "psgc": "0631000000",
+      "name": "City of Iloilo",
+      "type": "huc",
+      "slug": "city-of-iloilo--iloilo",
+      "skipProvinceFallback": true,
+      "contacts": [
+        {
+          "id": "lgu-06310-iloilo-icer",
+          "agency": "Iloilo City Emergency Response (ICER / CDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Iloilo City 24/7 disaster response and emergency dispatch.",
+          "numbers": [
+            {
+              "display": "(033) 333-1333",
+              "dial": "+63333331333",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://iloilocity.gov.ph/"
+            },
+            {
+              "display": "(033) 333-2333",
+              "dial": "+63333332333",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://iloilocity.gov.ph/"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

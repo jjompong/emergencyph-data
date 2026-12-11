@@ -1,0 +1,297 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1903600000",
+  "provinceName": "Lanao del Sur",
+  "regionPsgc": "1900000000",
+  "regionName": "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1903600000": {
+      "psgc": "1903600000",
+      "name": "Lanao del Sur",
+      "type": "province",
+      "slug": "lanao-del-sur",
+      "contacts": []
+    },
+    "1903601000": {
+      "psgc": "1903601000",
+      "name": "Bacolod-Kalawi",
+      "type": "municipality",
+      "slug": "bacolod-kalawi--lanao-del-sur",
+      "contacts": []
+    },
+    "1903602000": {
+      "psgc": "1903602000",
+      "name": "Balabagan",
+      "type": "municipality",
+      "slug": "balabagan--lanao-del-sur",
+      "contacts": []
+    },
+    "1903603000": {
+      "psgc": "1903603000",
+      "name": "Balindong",
+      "type": "municipality",
+      "slug": "balindong--lanao-del-sur",
+      "contacts": []
+    },
+    "1903604000": {
+      "psgc": "1903604000",
+      "name": "Bayang",
+      "type": "municipality",
+      "slug": "bayang--lanao-del-sur",
+      "contacts": []
+    },
+    "1903605000": {
+      "psgc": "1903605000",
+      "name": "Binidayan",
+      "type": "municipality",
+      "slug": "binidayan--lanao-del-sur",
+      "contacts": []
+    },
+    "1903606000": {
+      "psgc": "1903606000",
+      "name": "Bubong",
+      "type": "municipality",
+      "slug": "bubong--lanao-del-sur",
+      "contacts": []
+    },
+    "1903607000": {
+      "psgc": "1903607000",
+      "name": "Butig",
+      "type": "municipality",
+      "slug": "butig--lanao-del-sur",
+      "contacts": []
+    },
+    "1903609000": {
+      "psgc": "1903609000",
+      "name": "Ganassi",
+      "type": "municipality",
+      "slug": "ganassi--lanao-del-sur",
+      "contacts": []
+    },
+    "1903610000": {
+      "psgc": "1903610000",
+      "name": "Kapai",
+      "type": "municipality",
+      "slug": "kapai--lanao-del-sur",
+      "contacts": []
+    },
+    "1903611000": {
+      "psgc": "1903611000",
+      "name": "Lumba-Bayabao",
+      "type": "municipality",
+      "slug": "lumba-bayabao--lanao-del-sur",
+      "contacts": []
+    },
+    "1903612000": {
+      "psgc": "1903612000",
+      "name": "Lumbatan",
+      "type": "municipality",
+      "slug": "lumbatan--lanao-del-sur",
+      "contacts": []
+    },
+    "1903613000": {
+      "psgc": "1903613000",
+      "name": "Madalum",
+      "type": "municipality",
+      "slug": "madalum--lanao-del-sur",
+      "contacts": []
+    },
+    "1903614000": {
+      "psgc": "1903614000",
+      "name": "Madamba",
+      "type": "municipality",
+      "slug": "madamba--lanao-del-sur",
+      "contacts": []
+    },
+    "1903615000": {
+      "psgc": "1903615000",
+      "name": "Malabang",
+      "type": "municipality",
+      "slug": "malabang--lanao-del-sur",
+      "contacts": []
+    },
+    "1903616000": {
+      "psgc": "1903616000",
+      "name": "Marantao",
+      "type": "municipality",
+      "slug": "marantao--lanao-del-sur",
+      "contacts": []
+    },
+    "1903617000": {
+      "psgc": "1903617000",
+      "name": "City of Marawi",
+      "type": "city",
+      "slug": "city-of-marawi--lanao-del-sur",
+      "contacts": []
+    },
+    "1903618000": {
+      "psgc": "1903618000",
+      "name": "Masiu",
+      "type": "municipality",
+      "slug": "masiu--lanao-del-sur",
+      "contacts": []
+    },
+    "1903619000": {
+      "psgc": "1903619000",
+      "name": "Mulondo",
+      "type": "municipality",
+      "slug": "mulondo--lanao-del-sur",
+      "contacts": []
+    },
+    "1903620000": {
+      "psgc": "1903620000",
+      "name": "Pagayawan",
+      "type": "municipality",
+      "slug": "pagayawan--lanao-del-sur",
+      "contacts": []
+    },
+    "1903621000": {
+      "psgc": "1903621000",
+      "name": "Piagapo",
+      "type": "municipality",
+      "slug": "piagapo--lanao-del-sur",
+      "contacts": []
+    },
+    "1903622000": {
+      "psgc": "1903622000",
+      "name": "Poona Bayabao",
+      "type": "municipality",
+      "slug": "poona-bayabao--lanao-del-sur",
+      "contacts": []
+    },
+    "1903623000": {
+      "psgc": "1903623000",
+      "name": "Pualas",
+      "type": "municipality",
+      "slug": "pualas--lanao-del-sur",
+      "contacts": []
+    },
+    "1903624000": {
+      "psgc": "1903624000",
+      "name": "Ditsaan-Ramain",
+      "type": "municipality",
+      "slug": "ditsaan-ramain--lanao-del-sur",
+      "contacts": []
+    },
+    "1903625000": {
+      "psgc": "1903625000",
+      "name": "Saguiaran",
+      "type": "municipality",
+      "slug": "saguiaran--lanao-del-sur",
+      "contacts": []
+    },
+    "1903626000": {
+      "psgc": "1903626000",
+      "name": "Tamparan",
+      "type": "municipality",
+      "slug": "tamparan--lanao-del-sur",
+      "contacts": []
+    },
+    "1903627000": {
+      "psgc": "1903627000",
+      "name": "Taraka",
+      "type": "municipality",
+      "slug": "taraka--lanao-del-sur",
+      "contacts": []
+    },
+    "1903628000": {
+      "psgc": "1903628000",
+      "name": "Tubaran",
+      "type": "municipality",
+      "slug": "tubaran--lanao-del-sur",
+      "contacts": []
+    },
+    "1903629000": {
+      "psgc": "1903629000",
+      "name": "Tugaya",
+      "type": "municipality",
+      "slug": "tugaya--lanao-del-sur",
+      "contacts": []
+    },
+    "1903630000": {
+      "psgc": "1903630000",
+      "name": "Wao",
+      "type": "municipality",
+      "slug": "wao--lanao-del-sur",
+      "contacts": []
+    },
+    "1903631000": {
+      "psgc": "1903631000",
+      "name": "Marogong",
+      "type": "municipality",
+      "slug": "marogong--lanao-del-sur",
+      "contacts": []
+    },
+    "1903632000": {
+      "psgc": "1903632000",
+      "name": "Calanogas",
+      "type": "municipality",
+      "slug": "calanogas--lanao-del-sur",
+      "contacts": []
+    },
+    "1903633000": {
+      "psgc": "1903633000",
+      "name": "Buadiposo-Buntong",
+      "type": "municipality",
+      "slug": "buadiposo-buntong--lanao-del-sur",
+      "contacts": []
+    },
+    "1903634000": {
+      "psgc": "1903634000",
+      "name": "Maguing",
+      "type": "municipality",
+      "slug": "maguing--lanao-del-sur",
+      "contacts": []
+    },
+    "1903635000": {
+      "psgc": "1903635000",
+      "name": "Picong",
+      "type": "municipality",
+      "slug": "picong--lanao-del-sur",
+      "contacts": []
+    },
+    "1903636000": {
+      "psgc": "1903636000",
+      "name": "Lumbayanague",
+      "type": "municipality",
+      "slug": "lumbayanague--lanao-del-sur",
+      "contacts": []
+    },
+    "1903637000": {
+      "psgc": "1903637000",
+      "name": "Amai Manabilang",
+      "type": "municipality",
+      "slug": "amai-manabilang--lanao-del-sur",
+      "contacts": []
+    },
+    "1903638000": {
+      "psgc": "1903638000",
+      "name": "Tagoloan II",
+      "type": "municipality",
+      "slug": "tagoloan-ii--lanao-del-sur",
+      "contacts": []
+    },
+    "1903639000": {
+      "psgc": "1903639000",
+      "name": "Kapatagan",
+      "type": "municipality",
+      "slug": "kapatagan--lanao-del-sur",
+      "contacts": []
+    },
+    "1903640000": {
+      "psgc": "1903640000",
+      "name": "Sultan Dumalondong",
+      "type": "municipality",
+      "slug": "sultan-dumalondong--lanao-del-sur",
+      "contacts": []
+    },
+    "1903641000": {
+      "psgc": "1903641000",
+      "name": "Lumbaca-Unayan",
+      "type": "municipality",
+      "slug": "lumbaca-unayan--lanao-del-sur",
+      "contacts": []
+    }
+  }
+}

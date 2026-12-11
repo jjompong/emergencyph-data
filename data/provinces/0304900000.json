@@ -1,0 +1,241 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0304900000",
+  "provinceName": "Nueva Ecija",
+  "regionPsgc": "0300000000",
+  "regionName": "Region III (Central Luzon)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0304900000": {
+      "psgc": "0304900000",
+      "name": "Nueva Ecija",
+      "type": "province",
+      "slug": "nueva-ecija",
+      "contacts": []
+    },
+    "0304901000": {
+      "psgc": "0304901000",
+      "name": "Aliaga",
+      "type": "municipality",
+      "slug": "aliaga--nueva-ecija",
+      "contacts": []
+    },
+    "0304902000": {
+      "psgc": "0304902000",
+      "name": "Bongabon",
+      "type": "municipality",
+      "slug": "bongabon--nueva-ecija",
+      "contacts": []
+    },
+    "0304903000": {
+      "psgc": "0304903000",
+      "name": "City of Cabanatuan",
+      "type": "city",
+      "slug": "city-of-cabanatuan--nueva-ecija",
+      "contacts": []
+    },
+    "0304904000": {
+      "psgc": "0304904000",
+      "name": "Cabiao",
+      "type": "municipality",
+      "slug": "cabiao--nueva-ecija",
+      "contacts": []
+    },
+    "0304905000": {
+      "psgc": "0304905000",
+      "name": "Carranglan",
+      "type": "municipality",
+      "slug": "carranglan--nueva-ecija",
+      "contacts": []
+    },
+    "0304906000": {
+      "psgc": "0304906000",
+      "name": "Cuyapo",
+      "type": "municipality",
+      "slug": "cuyapo--nueva-ecija",
+      "contacts": []
+    },
+    "0304907000": {
+      "psgc": "0304907000",
+      "name": "Gabaldon",
+      "type": "municipality",
+      "slug": "gabaldon--nueva-ecija",
+      "contacts": []
+    },
+    "0304908000": {
+      "psgc": "0304908000",
+      "name": "City of Gapan",
+      "type": "city",
+      "slug": "city-of-gapan--nueva-ecija",
+      "contacts": []
+    },
+    "0304909000": {
+      "psgc": "0304909000",
+      "name": "General Mamerto Natividad",
+      "type": "municipality",
+      "slug": "general-mamerto-natividad--nueva-ecija",
+      "contacts": []
+    },
+    "0304910000": {
+      "psgc": "0304910000",
+      "name": "General Tinio",
+      "type": "municipality",
+      "slug": "general-tinio--nueva-ecija",
+      "contacts": []
+    },
+    "0304911000": {
+      "psgc": "0304911000",
+      "name": "Guimba",
+      "type": "municipality",
+      "slug": "guimba--nueva-ecija",
+      "contacts": []
+    },
+    "0304912000": {
+      "psgc": "0304912000",
+      "name": "Jaen",
+      "type": "municipality",
+      "slug": "jaen--nueva-ecija",
+      "contacts": []
+    },
+    "0304913000": {
+      "psgc": "0304913000",
+      "name": "Laur",
+      "type": "municipality",
+      "slug": "laur--nueva-ecija",
+      "contacts": []
+    },
+    "0304914000": {
+      "psgc": "0304914000",
+      "name": "Licab",
+      "type": "municipality",
+      "slug": "licab--nueva-ecija",
+      "contacts": []
+    },
+    "0304915000": {
+      "psgc": "0304915000",
+      "name": "Llanera",
+      "type": "municipality",
+      "slug": "llanera--nueva-ecija",
+      "contacts": []
+    },
+    "0304916000": {
+      "psgc": "0304916000",
+      "name": "Lupao",
+      "type": "municipality",
+      "slug": "lupao--nueva-ecija",
+      "contacts": []
+    },
+    "0304917000": {
+      "psgc": "0304917000",
+      "name": "Science City of Muñoz",
+      "type": "city",
+      "slug": "science-city-of-munoz--nueva-ecija",
+      "contacts": []
+    },
+    "0304918000": {
+      "psgc": "0304918000",
+      "name": "Nampicuan",
+      "type": "municipality",
+      "slug": "nampicuan--nueva-ecija",
+      "contacts": []
+    },
+    "0304919000": {
+      "psgc": "0304919000",
+      "name": "City of Palayan",
+      "type": "city",
+      "slug": "city-of-palayan--nueva-ecija",
+      "contacts": []
+    },
+    "0304920000": {
+      "psgc": "0304920000",
+      "name": "Pantabangan",
+      "type": "municipality",
+      "slug": "pantabangan--nueva-ecija",
+      "contacts": []
+    },
+    "0304921000": {
+      "psgc": "0304921000",
+      "name": "Peñaranda",
+      "type": "municipality",
+      "slug": "penaranda--nueva-ecija",
+      "contacts": []
+    },
+    "0304922000": {
+      "psgc": "0304922000",
+      "name": "Quezon",
+      "type": "municipality",
+      "slug": "quezon--nueva-ecija",
+      "contacts": []
+    },
+    "0304923000": {
+      "psgc": "0304923000",
+      "name": "Rizal",
+      "type": "municipality",
+      "slug": "rizal--nueva-ecija",
+      "contacts": []
+    },
+    "0304924000": {
+      "psgc": "0304924000",
+      "name": "San Antonio",
+      "type": "municipality",
+      "slug": "san-antonio--nueva-ecija",
+      "contacts": []
+    },
+    "0304925000": {
+      "psgc": "0304925000",
+      "name": "San Isidro",
+      "type": "municipality",
+      "slug": "san-isidro--nueva-ecija",
+      "contacts": []
+    },
+    "0304926000": {
+      "psgc": "0304926000",
+      "name": "San Jose City",
+      "type": "city",
+      "slug": "san-jose-city--nueva-ecija",
+      "contacts": []
+    },
+    "0304927000": {
+      "psgc": "0304927000",
+      "name": "San Leonardo",
+      "type": "municipality",
+      "slug": "san-leonardo--nueva-ecija",
+      "contacts": []
+    },
+    "0304928000": {
+      "psgc": "0304928000",
+      "name": "Santa Rosa",
+      "type": "municipality",
+      "slug": "santa-rosa--nueva-ecija",
+      "contacts": []
+    },
+    "0304929000": {
+      "psgc": "0304929000",
+      "name": "Santo Domingo",
+      "type": "municipality",
+      "slug": "santo-domingo--nueva-ecija",
+      "contacts": []
+    },
+    "0304930000": {
+      "psgc": "0304930000",
+      "name": "Talavera",
+      "type": "municipality",
+      "slug": "talavera--nueva-ecija",
+      "contacts": []
+    },
+    "0304931000": {
+      "psgc": "0304931000",
+      "name": "Talugtug",
+      "type": "municipality",
+      "slug": "talugtug--nueva-ecija",
+      "contacts": []
+    },
+    "0304932000": {
+      "psgc": "0304932000",
+      "name": "Zaragoza",
+      "type": "municipality",
+      "slug": "zaragoza--nueva-ecija",
+      "contacts": []
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0306900000",
+  "provinceName": "Tarlac",
+  "regionPsgc": "0300000000",
+  "regionName": "Region III (Central Luzon)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0306900000": {
+      "psgc": "0306900000",
+      "name": "Tarlac",
+      "type": "province",
+      "slug": "tarlac",
+      "contacts": []
+    },
+    "0306901000": {
+      "psgc": "0306901000",
+      "name": "Anao",
+      "type": "municipality",
+      "slug": "anao--tarlac",
+      "contacts": []
+    },
+    "0306902000": {
+      "psgc": "0306902000",
+      "name": "Bamban",
+      "type": "municipality",
+      "slug": "bamban--tarlac",
+      "contacts": []
+    },
+    "0306903000": {
+      "psgc": "0306903000",
+      "name": "Camiling",
+      "type": "municipality",
+      "slug": "camiling--tarlac",
+      "contacts": []
+    },
+    "0306904000": {
+      "psgc": "0306904000",
+      "name": "Capas",
+      "type": "municipality",
+      "slug": "capas--tarlac",
+      "contacts": []
+    },
+    "0306905000": {
+      "psgc": "0306905000",
+      "name": "Concepcion",
+      "type": "municipality",
+      "slug": "concepcion--tarlac",
+      "contacts": []
+    },
+    "0306906000": {
+      "psgc": "0306906000",
+      "name": "Gerona",
+      "type": "municipality",
+      "slug": "gerona--tarlac",
+      "contacts": []
+    },
+    "0306907000": {
+      "psgc": "0306907000",
+      "name": "La Paz",
+      "type": "municipality",
+      "slug": "la-paz--tarlac",
+      "contacts": []
+    },
+    "0306908000": {
+      "psgc": "0306908000",
+      "name": "Mayantoc",
+      "type": "municipality",
+      "slug": "mayantoc--tarlac",
+      "contacts": []
+    },
+    "0306909000": {
+      "psgc": "0306909000",
+      "name": "Moncada",
+      "type": "municipality",
+      "slug": "moncada--tarlac",
+      "contacts": []
+    },
+    "0306910000": {
+      "psgc": "0306910000",
+      "name": "Paniqui",
+      "type": "municipality",
+      "slug": "paniqui--tarlac",
+      "contacts": []
+    },
+    "0306911000": {
+      "psgc": "0306911000",
+      "name": "Pura",
+      "type": "municipality",
+      "slug": "pura--tarlac",
+      "contacts": []
+    },
+    "0306912000": {
+      "psgc": "0306912000",
+      "name": "Ramos",
+      "type": "municipality",
+      "slug": "ramos--tarlac",
+      "contacts": []
+    },
+    "0306913000": {
+      "psgc": "0306913000",
+      "name": "San Clemente",
+      "type": "municipality",
+      "slug": "san-clemente--tarlac",
+      "contacts": []
+    },
+    "0306914000": {
+      "psgc": "0306914000",
+      "name": "San Manuel",
+      "type": "municipality",
+      "slug": "san-manuel--tarlac",
+      "contacts": []
+    },
+    "0306915000": {
+      "psgc": "0306915000",
+      "name": "Santa Ignacia",
+      "type": "municipality",
+      "slug": "santa-ignacia--tarlac",
+      "contacts": []
+    },
+    "0306916000": {
+      "psgc": "0306916000",
+      "name": "City of Tarlac",
+      "type": "city",
+      "slug": "city-of-tarlac--tarlac",
+      "contacts": []
+    },
+    "0306917000": {
+      "psgc": "0306917000",
+      "name": "Victoria",
+      "type": "municipality",
+      "slug": "victoria--tarlac",
+      "contacts": []
+    },
+    "0306918000": {
+      "psgc": "0306918000",
+      "name": "San Jose",
+      "type": "municipality",
+      "slug": "san-jose--tarlac",
+      "contacts": []
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1606800000",
+  "provinceName": "Surigao del Sur",
+  "regionPsgc": "1600000000",
+  "regionName": "Region XIII (Caraga)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1606800000": {
+      "psgc": "1606800000",
+      "name": "Surigao del Sur",
+      "type": "province",
+      "slug": "surigao-del-sur",
+      "contacts": []
+    },
+    "1606801000": {
+      "psgc": "1606801000",
+      "name": "Barobo",
+      "type": "municipality",
+      "slug": "barobo--surigao-del-sur",
+      "contacts": []
+    },
+    "1606802000": {
+      "psgc": "1606802000",
+      "name": "Bayabas",
+      "type": "municipality",
+      "slug": "bayabas--surigao-del-sur",
+      "contacts": []
+    },
+    "1606803000": {
+      "psgc": "1606803000",
+      "name": "City of Bislig",
+      "type": "city",
+      "slug": "city-of-bislig--surigao-del-sur",
+      "contacts": []
+    },
+    "1606804000": {
+      "psgc": "1606804000",
+      "name": "Cagwait",
+      "type": "municipality",
+      "slug": "cagwait--surigao-del-sur",
+      "contacts": []
+    },
+    "1606805000": {
+      "psgc": "1606805000",
+      "name": "Cantilan",
+      "type": "municipality",
+      "slug": "cantilan--surigao-del-sur",
+      "contacts": []
+    },
+    "1606806000": {
+      "psgc": "1606806000",
+      "name": "Carmen",
+      "type": "municipality",
+      "slug": "carmen--surigao-del-sur",
+      "contacts": []
+    },
+    "1606807000": {
+      "psgc": "1606807000",
+      "name": "Carrascal",
+      "type": "municipality",
+      "slug": "carrascal--surigao-del-sur",
+      "contacts": []
+    },
+    "1606808000": {
+      "psgc": "1606808000",
+      "name": "Cortes",
+      "type": "municipality",
+      "slug": "cortes--surigao-del-sur",
+      "contacts": []
+    },
+    "1606809000": {
+      "psgc": "1606809000",
+      "name": "Hinatuan",
+      "type": "municipality",
+      "slug": "hinatuan--surigao-del-sur",
+      "contacts": []
+    },
+    "1606810000": {
+      "psgc": "1606810000",
+      "name": "Lanuza",
+      "type": "municipality",
+      "slug": "lanuza--surigao-del-sur",
+      "contacts": []
+    },
+    "1606811000": {
+      "psgc": "1606811000",
+      "name": "Lianga",
+      "type": "municipality",
+      "slug": "lianga--surigao-del-sur",
+      "contacts": []
+    },
+    "1606812000": {
+      "psgc": "1606812000",
+      "name": "Lingig",
+      "type": "municipality",
+      "slug": "lingig--surigao-del-sur",
+      "contacts": []
+    },
+    "1606813000": {
+      "psgc": "1606813000",
+      "name": "Madrid",
+      "type": "municipality",
+      "slug": "madrid--surigao-del-sur",
+      "contacts": []
+    },
+    "1606814000": {
+      "psgc": "1606814000",
+      "name": "Marihatag",
+      "type": "municipality",
+      "slug": "marihatag--surigao-del-sur",
+      "contacts": []
+    },
+    "1606815000": {
+      "psgc": "1606815000",
+      "name": "San Agustin",
+      "type": "municipality",
+      "slug": "san-agustin--surigao-del-sur",
+      "contacts": []
+    },
+    "1606816000": {
+      "psgc": "1606816000",
+      "name": "San Miguel",
+      "type": "municipality",
+      "slug": "san-miguel--surigao-del-sur",
+      "contacts": []
+    },
+    "1606817000": {
+      "psgc": "1606817000",
+      "name": "Tagbina",
+      "type": "municipality",
+      "slug": "tagbina--surigao-del-sur",
+      "contacts": []
+    },
+    "1606818000": {
+      "psgc": "1606818000",
+      "name": "Tago",
+      "type": "municipality",
+      "slug": "tago--surigao-del-sur",
+      "contacts": []
+    },
+    "1606819000": {
+      "psgc": "1606819000",
+      "name": "City of Tandag",
+      "type": "city",
+      "slug": "city-of-tandag--surigao-del-sur",
+      "contacts": []
+    }
+  }
+}

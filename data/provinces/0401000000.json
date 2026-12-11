@@ -1,0 +1,255 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0401000000",
+  "provinceName": "Batangas",
+  "regionPsgc": "0400000000",
+  "regionName": "Region IV-A (CALABARZON)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0401000000": {
+      "psgc": "0401000000",
+      "name": "Batangas",
+      "type": "province",
+      "slug": "batangas",
+      "contacts": []
+    },
+    "0401001000": {
+      "psgc": "0401001000",
+      "name": "Agoncillo",
+      "type": "municipality",
+      "slug": "agoncillo--batangas",
+      "contacts": []
+    },
+    "0401002000": {
+      "psgc": "0401002000",
+      "name": "Alitagtag",
+      "type": "municipality",
+      "slug": "alitagtag--batangas",
+      "contacts": []
+    },
+    "0401003000": {
+      "psgc": "0401003000",
+      "name": "Balayan",
+      "type": "municipality",
+      "slug": "balayan--batangas",
+      "contacts": []
+    },
+    "0401004000": {
+      "psgc": "0401004000",
+      "name": "Balete",
+      "type": "municipality",
+      "slug": "balete--batangas",
+      "contacts": []
+    },
+    "0401005000": {
+      "psgc": "0401005000",
+      "name": "Batangas City",
+      "type": "city",
+      "slug": "batangas-city--batangas",
+      "contacts": []
+    },
+    "0401006000": {
+      "psgc": "0401006000",
+      "name": "Bauan",
+      "type": "municipality",
+      "slug": "bauan--batangas",
+      "contacts": []
+    },
+    "0401007000": {
+      "psgc": "0401007000",
+      "name": "City of Calaca",
+      "type": "city",
+      "slug": "city-of-calaca--batangas",
+      "contacts": []
+    },
+    "0401008000": {
+      "psgc": "0401008000",
+      "name": "Calatagan",
+      "type": "municipality",
+      "slug": "calatagan--batangas",
+      "contacts": []
+    },
+    "0401009000": {
+      "psgc": "0401009000",
+      "name": "Cuenca",
+      "type": "municipality",
+      "slug": "cuenca--batangas",
+      "contacts": []
+    },
+    "0401010000": {
+      "psgc": "0401010000",
+      "name": "Ibaan",
+      "type": "municipality",
+      "slug": "ibaan--batangas",
+      "contacts": []
+    },
+    "0401011000": {
+      "psgc": "0401011000",
+      "name": "Laurel",
+      "type": "municipality",
+      "slug": "laurel--batangas",
+      "contacts": []
+    },
+    "0401012000": {
+      "psgc": "0401012000",
+      "name": "Lemery",
+      "type": "municipality",
+      "slug": "lemery--batangas",
+      "contacts": []
+    },
+    "0401013000": {
+      "psgc": "0401013000",
+      "name": "Lian",
+      "type": "municipality",
+      "slug": "lian--batangas",
+      "contacts": []
+    },
+    "0401014000": {
+      "psgc": "0401014000",
+      "name": "City of Lipa",
+      "type": "city",
+      "slug": "city-of-lipa--batangas",
+      "contacts": []
+    },
+    "0401015000": {
+      "psgc": "0401015000",
+      "name": "Lobo",
+      "type": "municipality",
+      "slug": "lobo--batangas",
+      "contacts": []
+    },
+    "0401016000": {
+      "psgc": "0401016000",
+      "name": "Mabini",
+      "type": "municipality",
+      "slug": "mabini--batangas",
+      "contacts": []
+    },
+    "0401017000": {
+      "psgc": "0401017000",
+      "name": "Malvar",
+      "type": "municipality",
+      "slug": "malvar--batangas",
+      "contacts": []
+    },
+    "0401018000": {
+      "psgc": "0401018000",
+      "name": "Mataasnakahoy",
+      "type": "municipality",
+      "slug": "mataasnakahoy--batangas",
+      "contacts": []
+    },
+    "0401019000": {
+      "psgc": "0401019000",
+      "name": "Nasugbu",
+      "type": "municipality",
+      "slug": "nasugbu--batangas",
+      "contacts": []
+    },
+    "0401020000": {
+      "psgc": "0401020000",
+      "name": "Padre Garcia",
+      "type": "municipality",
+      "slug": "padre-garcia--batangas",
+      "contacts": []
+    },
+    "0401021000": {
+      "psgc": "0401021000",
+      "name": "Rosario",
+      "type": "municipality",
+      "slug": "rosario--batangas",
+      "contacts": []
+    },
+    "0401022000": {
+      "psgc": "0401022000",
+      "name": "San Jose",
+      "type": "municipality",
+      "slug": "san-jose--batangas",
+      "contacts": []
+    },
+    "0401023000": {
+      "psgc": "0401023000",
+      "name": "San Juan",
+      "type": "municipality",
+      "slug": "san-juan--batangas",
+      "contacts": []
+    },
+    "0401024000": {
+      "psgc": "0401024000",
+      "name": "San Luis",
+      "type": "municipality",
+      "slug": "san-luis--batangas",
+      "contacts": []
+    },
+    "0401025000": {
+      "psgc": "0401025000",
+      "name": "San Nicolas",
+      "type": "municipality",
+      "slug": "san-nicolas--batangas",
+      "contacts": []
+    },
+    "0401026000": {
+      "psgc": "0401026000",
+      "name": "San Pascual",
+      "type": "municipality",
+      "slug": "san-pascual--batangas",
+      "contacts": []
+    },
+    "0401027000": {
+      "psgc": "0401027000",
+      "name": "Santa Teresita",
+      "type": "municipality",
+      "slug": "santa-teresita--batangas",
+      "contacts": []
+    },
+    "0401028000": {
+      "psgc": "0401028000",
+      "name": "City of Sto. Tomas",
+      "type": "city",
+      "slug": "city-of-sto-tomas--batangas",
+      "contacts": []
+    },
+    "0401029000": {
+      "psgc": "0401029000",
+      "name": "Taal",
+      "type": "municipality",
+      "slug": "taal--batangas",
+      "contacts": []
+    },
+    "0401030000": {
+      "psgc": "0401030000",
+      "name": "Talisay",
+      "type": "municipality",
+      "slug": "talisay--batangas",
+      "contacts": []
+    },
+    "0401031000": {
+      "psgc": "0401031000",
+      "name": "City of Tanauan",
+      "type": "city",
+      "slug": "city-of-tanauan--batangas",
+      "contacts": []
+    },
+    "0401032000": {
+      "psgc": "0401032000",
+      "name": "Taysan",
+      "type": "municipality",
+      "slug": "taysan--batangas",
+      "contacts": []
+    },
+    "0401033000": {
+      "psgc": "0401033000",
+      "name": "Tingloy",
+      "type": "municipality",
+      "slug": "tingloy--batangas",
+      "contacts": []
+    },
+    "0401034000": {
+      "psgc": "0401034000",
+      "name": "Tuy",
+      "type": "municipality",
+      "slug": "tuy--batangas",
+      "contacts": []
+    }
+  }
+}

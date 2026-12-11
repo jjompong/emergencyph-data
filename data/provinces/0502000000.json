@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0502000000",
+  "provinceName": "Catanduanes",
+  "regionPsgc": "0500000000",
+  "regionName": "Region V (Bicol Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0502000000": {
+      "psgc": "0502000000",
+      "name": "Catanduanes",
+      "type": "province",
+      "slug": "catanduanes",
+      "contacts": []
+    },
+    "0502001000": {
+      "psgc": "0502001000",
+      "name": "Bagamanoc",
+      "type": "municipality",
+      "slug": "bagamanoc--catanduanes",
+      "contacts": []
+    },
+    "0502002000": {
+      "psgc": "0502002000",
+      "name": "Baras",
+      "type": "municipality",
+      "slug": "baras--catanduanes",
+      "contacts": []
+    },
+    "0502003000": {
+      "psgc": "0502003000",
+      "name": "Bato",
+      "type": "municipality",
+      "slug": "bato--catanduanes",
+      "contacts": []
+    },
+    "0502004000": {
+      "psgc": "0502004000",
+      "name": "Caramoran",
+      "type": "municipality",
+      "slug": "caramoran--catanduanes",
+      "contacts": []
+    },
+    "0502005000": {
+      "psgc": "0502005000",
+      "name": "Gigmoto",
+      "type": "municipality",
+      "slug": "gigmoto--catanduanes",
+      "contacts": []
+    },
+    "0502006000": {
+      "psgc": "0502006000",
+      "name": "Pandan",
+      "type": "municipality",
+      "slug": "pandan--catanduanes",
+      "contacts": []
+    },
+    "0502007000": {
+      "psgc": "0502007000",
+      "name": "Panganiban",
+      "type": "municipality",
+      "slug": "panganiban--catanduanes",
+      "contacts": []
+    },
+    "0502008000": {
+      "psgc": "0502008000",
+      "name": "San Andres",
+      "type": "municipality",
+      "slug": "san-andres--catanduanes",
+      "contacts": []
+    },
+    "0502009000": {
+      "psgc": "0502009000",
+      "name": "San Miguel",
+      "type": "municipality",
+      "slug": "san-miguel--catanduanes",
+      "contacts": []
+    },
+    "0502010000": {
+      "psgc": "0502010000",
+      "name": "Viga",
+      "type": "municipality",
+      "slug": "viga--catanduanes",
+      "contacts": []
+    },
+    "0502011000": {
+      "psgc": "0502011000",
+      "name": "Virac",
+      "type": "municipality",
+      "slug": "virac--catanduanes",
+      "contacts": []
+    }
+  }
+}

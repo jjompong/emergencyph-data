@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1108600000",
+  "provinceName": "Davao Occidental",
+  "regionPsgc": "1100000000",
+  "regionName": "Region XI (Davao Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1108600000": {
+      "psgc": "1108600000",
+      "name": "Davao Occidental",
+      "type": "province",
+      "slug": "davao-occidental",
+      "contacts": []
+    },
+    "1108601000": {
+      "psgc": "1108601000",
+      "name": "Don Marcelino",
+      "type": "municipality",
+      "slug": "don-marcelino--davao-occidental",
+      "contacts": []
+    },
+    "1108602000": {
+      "psgc": "1108602000",
+      "name": "Jose Abad Santos",
+      "type": "municipality",
+      "slug": "jose-abad-santos--davao-occidental",
+      "contacts": []
+    },
+    "1108603000": {
+      "psgc": "1108603000",
+      "name": "Malita",
+      "type": "municipality",
+      "slug": "malita--davao-occidental",
+      "contacts": []
+    },
+    "1108604000": {
+      "psgc": "1108604000",
+      "name": "Santa Maria",
+      "type": "municipality",
+      "slug": "santa-maria--davao-occidental",
+      "contacts": []
+    },
+    "1108605000": {
+      "psgc": "1108605000",
+      "name": "Sarangani",
+      "type": "municipality",
+      "slug": "sarangani--davao-occidental",
+      "contacts": []
+    }
+  }
+}

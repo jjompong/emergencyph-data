@@ -1,0 +1,206 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0907200000",
+  "provinceName": "Zamboanga del Norte",
+  "regionPsgc": "0900000000",
+  "regionName": "Region IX (Zamboanga Peninsula)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0907200000": {
+      "psgc": "0907200000",
+      "name": "Zamboanga del Norte",
+      "type": "province",
+      "slug": "zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907201000": {
+      "psgc": "0907201000",
+      "name": "City of Dapitan",
+      "type": "city",
+      "slug": "city-of-dapitan--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907202000": {
+      "psgc": "0907202000",
+      "name": "City of Dipolog",
+      "type": "city",
+      "slug": "city-of-dipolog--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907203000": {
+      "psgc": "0907203000",
+      "name": "Katipunan",
+      "type": "municipality",
+      "slug": "katipunan--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907204000": {
+      "psgc": "0907204000",
+      "name": "La Libertad",
+      "type": "municipality",
+      "slug": "la-libertad--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907205000": {
+      "psgc": "0907205000",
+      "name": "Labason",
+      "type": "municipality",
+      "slug": "labason--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907206000": {
+      "psgc": "0907206000",
+      "name": "Liloy",
+      "type": "municipality",
+      "slug": "liloy--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907207000": {
+      "psgc": "0907207000",
+      "name": "Manukan",
+      "type": "municipality",
+      "slug": "manukan--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907208000": {
+      "psgc": "0907208000",
+      "name": "Mutia",
+      "type": "municipality",
+      "slug": "mutia--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907209000": {
+      "psgc": "0907209000",
+      "name": "Piñan",
+      "type": "municipality",
+      "slug": "pinan--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907210000": {
+      "psgc": "0907210000",
+      "name": "Polanco",
+      "type": "municipality",
+      "slug": "polanco--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907211000": {
+      "psgc": "0907211000",
+      "name": "Pres. Manuel A. Roxas",
+      "type": "municipality",
+      "slug": "pres-manuel-a-roxas--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907212000": {
+      "psgc": "0907212000",
+      "name": "Rizal",
+      "type": "municipality",
+      "slug": "rizal--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907213000": {
+      "psgc": "0907213000",
+      "name": "Salug",
+      "type": "municipality",
+      "slug": "salug--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907214000": {
+      "psgc": "0907214000",
+      "name": "Sergio Osmeña Sr.",
+      "type": "municipality",
+      "slug": "sergio-osmena-sr--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907215000": {
+      "psgc": "0907215000",
+      "name": "Siayan",
+      "type": "municipality",
+      "slug": "siayan--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907216000": {
+      "psgc": "0907216000",
+      "name": "Sibuco",
+      "type": "municipality",
+      "slug": "sibuco--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907217000": {
+      "psgc": "0907217000",
+      "name": "Sibutad",
+      "type": "municipality",
+      "slug": "sibutad--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907218000": {
+      "psgc": "0907218000",
+      "name": "Sindangan",
+      "type": "municipality",
+      "slug": "sindangan--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907219000": {
+      "psgc": "0907219000",
+      "name": "Siocon",
+      "type": "municipality",
+      "slug": "siocon--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907220000": {
+      "psgc": "0907220000",
+      "name": "Sirawai",
+      "type": "municipality",
+      "slug": "sirawai--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907221000": {
+      "psgc": "0907221000",
+      "name": "Tampilisan",
+      "type": "municipality",
+      "slug": "tampilisan--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907222000": {
+      "psgc": "0907222000",
+      "name": "Jose Dalman",
+      "type": "municipality",
+      "slug": "jose-dalman--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907223000": {
+      "psgc": "0907223000",
+      "name": "Gutalac",
+      "type": "municipality",
+      "slug": "gutalac--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907224000": {
+      "psgc": "0907224000",
+      "name": "Baliguian",
+      "type": "municipality",
+      "slug": "baliguian--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907225000": {
+      "psgc": "0907225000",
+      "name": "Godod",
+      "type": "municipality",
+      "slug": "godod--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907226000": {
+      "psgc": "0907226000",
+      "name": "Leon T. Postigo",
+      "type": "municipality",
+      "slug": "leon-t-postigo--zamboanga-del-norte",
+      "contacts": []
+    },
+    "0907227000": {
+      "psgc": "0907227000",
+      "name": "Kalawit",
+      "type": "municipality",
+      "slug": "kalawit--zamboanga-del-norte",
+      "contacts": []
+    }
+  }
+}

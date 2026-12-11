@@ -1,0 +1,115 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1600300000",
+  "provinceName": "Agusan del Sur",
+  "regionPsgc": "1600000000",
+  "regionName": "Region XIII (Caraga)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1600300000": {
+      "psgc": "1600300000",
+      "name": "Agusan del Sur",
+      "type": "province",
+      "slug": "agusan-del-sur",
+      "contacts": []
+    },
+    "1600301000": {
+      "psgc": "1600301000",
+      "name": "City of Bayugan",
+      "type": "city",
+      "slug": "city-of-bayugan--agusan-del-sur",
+      "contacts": []
+    },
+    "1600302000": {
+      "psgc": "1600302000",
+      "name": "Bunawan",
+      "type": "municipality",
+      "slug": "bunawan--agusan-del-sur",
+      "contacts": []
+    },
+    "1600303000": {
+      "psgc": "1600303000",
+      "name": "Esperanza",
+      "type": "municipality",
+      "slug": "esperanza--agusan-del-sur",
+      "contacts": []
+    },
+    "1600304000": {
+      "psgc": "1600304000",
+      "name": "La Paz",
+      "type": "municipality",
+      "slug": "la-paz--agusan-del-sur",
+      "contacts": []
+    },
+    "1600305000": {
+      "psgc": "1600305000",
+      "name": "Loreto",
+      "type": "municipality",
+      "slug": "loreto--agusan-del-sur",
+      "contacts": []
+    },
+    "1600306000": {
+      "psgc": "1600306000",
+      "name": "Prosperidad",
+      "type": "municipality",
+      "slug": "prosperidad--agusan-del-sur",
+      "contacts": []
+    },
+    "1600307000": {
+      "psgc": "1600307000",
+      "name": "Rosario",
+      "type": "municipality",
+      "slug": "rosario--agusan-del-sur",
+      "contacts": []
+    },
+    "1600308000": {
+      "psgc": "1600308000",
+      "name": "San Francisco",
+      "type": "municipality",
+      "slug": "san-francisco--agusan-del-sur",
+      "contacts": []
+    },
+    "1600309000": {
+      "psgc": "1600309000",
+      "name": "San Luis",
+      "type": "municipality",
+      "slug": "san-luis--agusan-del-sur",
+      "contacts": []
+    },
+    "1600310000": {
+      "psgc": "1600310000",
+      "name": "Santa Josefa",
+      "type": "municipality",
+      "slug": "santa-josefa--agusan-del-sur",
+      "contacts": []
+    },
+    "1600311000": {
+      "psgc": "1600311000",
+      "name": "Talacogon",
+      "type": "municipality",
+      "slug": "talacogon--agusan-del-sur",
+      "contacts": []
+    },
+    "1600312000": {
+      "psgc": "1600312000",
+      "name": "Trento",
+      "type": "municipality",
+      "slug": "trento--agusan-del-sur",
+      "contacts": []
+    },
+    "1600313000": {
+      "psgc": "1600313000",
+      "name": "Veruela",
+      "type": "municipality",
+      "slug": "veruela--agusan-del-sur",
+      "contacts": []
+    },
+    "1600314000": {
+      "psgc": "1600314000",
+      "name": "Sibagat",
+      "type": "municipality",
+      "slug": "sibagat--agusan-del-sur",
+      "contacts": []
+    }
+  }
+}

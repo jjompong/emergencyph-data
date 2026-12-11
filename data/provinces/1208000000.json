@@ -1,0 +1,66 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1208000000",
+  "provinceName": "Sarangani",
+  "regionPsgc": "1200000000",
+  "regionName": "Region XII (SOCCSKSARGEN)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1208000000": {
+      "psgc": "1208000000",
+      "name": "Sarangani",
+      "type": "province",
+      "slug": "sarangani",
+      "contacts": []
+    },
+    "1208001000": {
+      "psgc": "1208001000",
+      "name": "Alabel",
+      "type": "municipality",
+      "slug": "alabel--sarangani",
+      "contacts": []
+    },
+    "1208002000": {
+      "psgc": "1208002000",
+      "name": "Glan",
+      "type": "municipality",
+      "slug": "glan--sarangani",
+      "contacts": []
+    },
+    "1208003000": {
+      "psgc": "1208003000",
+      "name": "Kiamba",
+      "type": "municipality",
+      "slug": "kiamba--sarangani",
+      "contacts": []
+    },
+    "1208004000": {
+      "psgc": "1208004000",
+      "name": "Maasim",
+      "type": "municipality",
+      "slug": "maasim--sarangani",
+      "contacts": []
+    },
+    "1208005000": {
+      "psgc": "1208005000",
+      "name": "Maitum",
+      "type": "municipality",
+      "slug": "maitum--sarangani",
+      "contacts": []
+    },
+    "1208006000": {
+      "psgc": "1208006000",
+      "name": "Malapatan",
+      "type": "municipality",
+      "slug": "malapatan--sarangani",
+      "contacts": []
+    },
+    "1208007000": {
+      "psgc": "1208007000",
+      "name": "Malungon",
+      "type": "municipality",
+      "slug": "malungon--sarangani",
+      "contacts": []
+    }
+  }
+}

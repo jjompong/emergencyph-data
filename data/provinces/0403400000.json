@@ -1,0 +1,249 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0403400000",
+  "provinceName": "Laguna",
+  "regionPsgc": "0400000000",
+  "regionName": "Region IV-A (CALABARZON)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0403400000": {
+      "psgc": "0403400000",
+      "name": "Laguna",
+      "type": "province",
+      "slug": "laguna",
+      "contacts": [
+        {
+          "id": "prov-04034-laguna-pdrrmo",
+          "agency": "Laguna Provincial DRRMO (PDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Province-wide disaster response hotline for Laguna.",
+          "numbers": [
+            {
+              "display": "0919-417-3698",
+              "dial": "+639194173698",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://laguna.gov.ph/"
+            }
+          ]
+        }
+      ]
+    },
+    "0403401000": {
+      "psgc": "0403401000",
+      "name": "Alaminos",
+      "type": "municipality",
+      "slug": "alaminos--laguna",
+      "contacts": []
+    },
+    "0403402000": {
+      "psgc": "0403402000",
+      "name": "Bay",
+      "type": "municipality",
+      "slug": "bay--laguna",
+      "contacts": []
+    },
+    "0403403000": {
+      "psgc": "0403403000",
+      "name": "City of Biñan",
+      "type": "city",
+      "slug": "city-of-binan--laguna",
+      "contacts": []
+    },
+    "0403404000": {
+      "psgc": "0403404000",
+      "name": "City of Cabuyao",
+      "type": "city",
+      "slug": "city-of-cabuyao--laguna",
+      "contacts": []
+    },
+    "0403405000": {
+      "psgc": "0403405000",
+      "name": "City of Calamba",
+      "type": "city",
+      "slug": "city-of-calamba--laguna",
+      "contacts": []
+    },
+    "0403406000": {
+      "psgc": "0403406000",
+      "name": "Calauan",
+      "type": "municipality",
+      "slug": "calauan--laguna",
+      "contacts": []
+    },
+    "0403407000": {
+      "psgc": "0403407000",
+      "name": "Cavinti",
+      "type": "municipality",
+      "slug": "cavinti--laguna",
+      "contacts": []
+    },
+    "0403408000": {
+      "psgc": "0403408000",
+      "name": "Famy",
+      "type": "municipality",
+      "slug": "famy--laguna",
+      "contacts": []
+    },
+    "0403409000": {
+      "psgc": "0403409000",
+      "name": "Kalayaan",
+      "type": "municipality",
+      "slug": "kalayaan--laguna",
+      "contacts": []
+    },
+    "0403410000": {
+      "psgc": "0403410000",
+      "name": "Liliw",
+      "type": "municipality",
+      "slug": "liliw--laguna",
+      "contacts": []
+    },
+    "0403411000": {
+      "psgc": "0403411000",
+      "name": "Los Baños",
+      "type": "municipality",
+      "slug": "los-banos--laguna",
+      "contacts": []
+    },
+    "0403412000": {
+      "psgc": "0403412000",
+      "name": "Luisiana",
+      "type": "municipality",
+      "slug": "luisiana--laguna",
+      "contacts": []
+    },
+    "0403413000": {
+      "psgc": "0403413000",
+      "name": "Lumban",
+      "type": "municipality",
+      "slug": "lumban--laguna",
+      "contacts": []
+    },
+    "0403414000": {
+      "psgc": "0403414000",
+      "name": "Mabitac",
+      "type": "municipality",
+      "slug": "mabitac--laguna",
+      "contacts": []
+    },
+    "0403415000": {
+      "psgc": "0403415000",
+      "name": "Magdalena",
+      "type": "municipality",
+      "slug": "magdalena--laguna",
+      "contacts": []
+    },
+    "0403416000": {
+      "psgc": "0403416000",
+      "name": "Majayjay",
+      "type": "municipality",
+      "slug": "majayjay--laguna",
+      "contacts": []
+    },
+    "0403417000": {
+      "psgc": "0403417000",
+      "name": "Nagcarlan",
+      "type": "municipality",
+      "slug": "nagcarlan--laguna",
+      "contacts": []
+    },
+    "0403418000": {
+      "psgc": "0403418000",
+      "name": "Paete",
+      "type": "municipality",
+      "slug": "paete--laguna",
+      "contacts": []
+    },
+    "0403419000": {
+      "psgc": "0403419000",
+      "name": "Pagsanjan",
+      "type": "municipality",
+      "slug": "pagsanjan--laguna",
+      "contacts": []
+    },
+    "0403420000": {
+      "psgc": "0403420000",
+      "name": "Pakil",
+      "type": "municipality",
+      "slug": "pakil--laguna",
+      "contacts": []
+    },
+    "0403421000": {
+      "psgc": "0403421000",
+      "name": "Pangil",
+      "type": "municipality",
+      "slug": "pangil--laguna",
+      "contacts": []
+    },
+    "0403422000": {
+      "psgc": "0403422000",
+      "name": "Pila",
+      "type": "municipality",
+      "slug": "pila--laguna",
+      "contacts": []
+    },
+    "0403423000": {
+      "psgc": "0403423000",
+      "name": "Rizal",
+      "type": "municipality",
+      "slug": "rizal--laguna",
+      "contacts": []
+    },
+    "0403424000": {
+      "psgc": "0403424000",
+      "name": "City of San Pablo",
+      "type": "city",
+      "slug": "city-of-san-pablo--laguna",
+      "contacts": []
+    },
+    "0403425000": {
+      "psgc": "0403425000",
+      "name": "City of San Pedro",
+      "type": "city",
+      "slug": "city-of-san-pedro--laguna",
+      "contacts": []
+    },
+    "0403426000": {
+      "psgc": "0403426000",
+      "name": "Santa Cruz",
+      "type": "municipality",
+      "slug": "santa-cruz--laguna",
+      "contacts": []
+    },
+    "0403427000": {
+      "psgc": "0403427000",
+      "name": "Santa Maria",
+      "type": "municipality",
+      "slug": "santa-maria--laguna",
+      "contacts": []
+    },
+    "0403428000": {
+      "psgc": "0403428000",
+      "name": "City of Santa Rosa",
+      "type": "city",
+      "slug": "city-of-santa-rosa--laguna",
+      "contacts": []
+    },
+    "0403429000": {
+      "psgc": "0403429000",
+      "name": "Siniloan",
+      "type": "municipality",
+      "slug": "siniloan--laguna",
+      "contacts": []
+    },
+    "0403430000": {
+      "psgc": "0403430000",
+      "name": "Victoria",
+      "type": "municipality",
+      "slug": "victoria--laguna",
+      "contacts": []
+    }
+  }
+}

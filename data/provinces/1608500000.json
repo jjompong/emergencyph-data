@@ -1,0 +1,66 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1608500000",
+  "provinceName": "Dinagat Islands",
+  "regionPsgc": "1600000000",
+  "regionName": "Region XIII (Caraga)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1608500000": {
+      "psgc": "1608500000",
+      "name": "Dinagat Islands",
+      "type": "province",
+      "slug": "dinagat-islands",
+      "contacts": []
+    },
+    "1608501000": {
+      "psgc": "1608501000",
+      "name": "Basilisa",
+      "type": "municipality",
+      "slug": "basilisa--dinagat-islands",
+      "contacts": []
+    },
+    "1608502000": {
+      "psgc": "1608502000",
+      "name": "Cagdianao",
+      "type": "municipality",
+      "slug": "cagdianao--dinagat-islands",
+      "contacts": []
+    },
+    "1608503000": {
+      "psgc": "1608503000",
+      "name": "Dinagat",
+      "type": "municipality",
+      "slug": "dinagat--dinagat-islands",
+      "contacts": []
+    },
+    "1608504000": {
+      "psgc": "1608504000",
+      "name": "Libjo",
+      "type": "municipality",
+      "slug": "libjo--dinagat-islands",
+      "contacts": []
+    },
+    "1608505000": {
+      "psgc": "1608505000",
+      "name": "Loreto",
+      "type": "municipality",
+      "slug": "loreto--dinagat-islands",
+      "contacts": []
+    },
+    "1608506000": {
+      "psgc": "1608506000",
+      "name": "San Jose",
+      "type": "municipality",
+      "slug": "san-jose--dinagat-islands",
+      "contacts": []
+    },
+    "1608507000": {
+      "psgc": "1608507000",
+      "name": "Tubajon",
+      "type": "municipality",
+      "slug": "tubajon--dinagat-islands",
+      "contacts": []
+    }
+  }
+}

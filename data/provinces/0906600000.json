@@ -1,0 +1,150 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0906600000",
+  "provinceName": "Sulu",
+  "regionPsgc": "0900000000",
+  "regionName": "Region IX (Zamboanga Peninsula)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0906600000": {
+      "psgc": "0906600000",
+      "name": "Sulu",
+      "type": "province",
+      "slug": "sulu",
+      "contacts": []
+    },
+    "0906601000": {
+      "psgc": "0906601000",
+      "name": "Indanan",
+      "type": "municipality",
+      "slug": "indanan--sulu",
+      "contacts": []
+    },
+    "0906602000": {
+      "psgc": "0906602000",
+      "name": "Jolo",
+      "type": "municipality",
+      "slug": "jolo--sulu",
+      "contacts": []
+    },
+    "0906603000": {
+      "psgc": "0906603000",
+      "name": "Kalingalan Caluang",
+      "type": "municipality",
+      "slug": "kalingalan-caluang--sulu",
+      "contacts": []
+    },
+    "0906604000": {
+      "psgc": "0906604000",
+      "name": "Luuk",
+      "type": "municipality",
+      "slug": "luuk--sulu",
+      "contacts": []
+    },
+    "0906605000": {
+      "psgc": "0906605000",
+      "name": "Maimbung",
+      "type": "municipality",
+      "slug": "maimbung--sulu",
+      "contacts": []
+    },
+    "0906606000": {
+      "psgc": "0906606000",
+      "name": "Hadji Panglima Tahil",
+      "type": "municipality",
+      "slug": "hadji-panglima-tahil--sulu",
+      "contacts": []
+    },
+    "0906607000": {
+      "psgc": "0906607000",
+      "name": "Old Panamao",
+      "type": "municipality",
+      "slug": "old-panamao--sulu",
+      "contacts": []
+    },
+    "0906608000": {
+      "psgc": "0906608000",
+      "name": "Pangutaran",
+      "type": "municipality",
+      "slug": "pangutaran--sulu",
+      "contacts": []
+    },
+    "0906609000": {
+      "psgc": "0906609000",
+      "name": "Parang",
+      "type": "municipality",
+      "slug": "parang--sulu",
+      "contacts": []
+    },
+    "0906610000": {
+      "psgc": "0906610000",
+      "name": "Pata",
+      "type": "municipality",
+      "slug": "pata--sulu",
+      "contacts": []
+    },
+    "0906611000": {
+      "psgc": "0906611000",
+      "name": "Patikul",
+      "type": "municipality",
+      "slug": "patikul--sulu",
+      "contacts": []
+    },
+    "0906612000": {
+      "psgc": "0906612000",
+      "name": "Siasi",
+      "type": "municipality",
+      "slug": "siasi--sulu",
+      "contacts": []
+    },
+    "0906613000": {
+      "psgc": "0906613000",
+      "name": "Talipao",
+      "type": "municipality",
+      "slug": "talipao--sulu",
+      "contacts": []
+    },
+    "0906614000": {
+      "psgc": "0906614000",
+      "name": "Tapul",
+      "type": "municipality",
+      "slug": "tapul--sulu",
+      "contacts": []
+    },
+    "0906615000": {
+      "psgc": "0906615000",
+      "name": "Tongkil",
+      "type": "municipality",
+      "slug": "tongkil--sulu",
+      "contacts": []
+    },
+    "0906616000": {
+      "psgc": "0906616000",
+      "name": "Panglima Estino",
+      "type": "municipality",
+      "slug": "panglima-estino--sulu",
+      "contacts": []
+    },
+    "0906617000": {
+      "psgc": "0906617000",
+      "name": "Lugus",
+      "type": "municipality",
+      "slug": "lugus--sulu",
+      "contacts": []
+    },
+    "0906618000": {
+      "psgc": "0906618000",
+      "name": "Pandami",
+      "type": "municipality",
+      "slug": "pandami--sulu",
+      "contacts": []
+    },
+    "0906619000": {
+      "psgc": "0906619000",
+      "name": "Omar",
+      "type": "municipality",
+      "slug": "omar--sulu",
+      "contacts": []
+    }
+  }
+}

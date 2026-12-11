@@ -1,0 +1,101 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0300800000",
+  "provinceName": "Bataan",
+  "regionPsgc": "0300000000",
+  "regionName": "Region III (Central Luzon)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0300800000": {
+      "psgc": "0300800000",
+      "name": "Bataan",
+      "type": "province",
+      "slug": "bataan",
+      "contacts": []
+    },
+    "0300801000": {
+      "psgc": "0300801000",
+      "name": "Abucay",
+      "type": "municipality",
+      "slug": "abucay--bataan",
+      "contacts": []
+    },
+    "0300802000": {
+      "psgc": "0300802000",
+      "name": "Bagac",
+      "type": "municipality",
+      "slug": "bagac--bataan",
+      "contacts": []
+    },
+    "0300803000": {
+      "psgc": "0300803000",
+      "name": "City of Balanga",
+      "type": "city",
+      "slug": "city-of-balanga--bataan",
+      "contacts": []
+    },
+    "0300804000": {
+      "psgc": "0300804000",
+      "name": "Dinalupihan",
+      "type": "municipality",
+      "slug": "dinalupihan--bataan",
+      "contacts": []
+    },
+    "0300805000": {
+      "psgc": "0300805000",
+      "name": "Hermosa",
+      "type": "municipality",
+      "slug": "hermosa--bataan",
+      "contacts": []
+    },
+    "0300806000": {
+      "psgc": "0300806000",
+      "name": "Limay",
+      "type": "municipality",
+      "slug": "limay--bataan",
+      "contacts": []
+    },
+    "0300807000": {
+      "psgc": "0300807000",
+      "name": "Mariveles",
+      "type": "municipality",
+      "slug": "mariveles--bataan",
+      "contacts": []
+    },
+    "0300808000": {
+      "psgc": "0300808000",
+      "name": "Morong",
+      "type": "municipality",
+      "slug": "morong--bataan",
+      "contacts": []
+    },
+    "0300809000": {
+      "psgc": "0300809000",
+      "name": "Orani",
+      "type": "municipality",
+      "slug": "orani--bataan",
+      "contacts": []
+    },
+    "0300810000": {
+      "psgc": "0300810000",
+      "name": "Orion",
+      "type": "municipality",
+      "slug": "orion--bataan",
+      "contacts": []
+    },
+    "0300811000": {
+      "psgc": "0300811000",
+      "name": "Pilar",
+      "type": "municipality",
+      "slug": "pilar--bataan",
+      "contacts": []
+    },
+    "0300812000": {
+      "psgc": "0300812000",
+      "name": "Samal",
+      "type": "municipality",
+      "slug": "samal--bataan",
+      "contacts": []
+    }
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0701200000",
+  "provinceName": "Bohol",
+  "regionPsgc": "0700000000",
+  "regionName": "Region VII (Central Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0701200000": {
+      "psgc": "0701200000",
+      "name": "Bohol",
+      "type": "province",
+      "slug": "bohol",
+      "contacts": []
+    },
+    "0701201000": {
+      "psgc": "0701201000",
+      "name": "Alburquerque",
+      "type": "municipality",
+      "slug": "alburquerque--bohol",
+      "contacts": []
+    },
+    "0701202000": {
+      "psgc": "0701202000",
+      "name": "Alicia",
+      "type": "municipality",
+      "slug": "alicia--bohol",
+      "contacts": []
+    },
+    "0701203000": {
+      "psgc": "0701203000",
+      "name": "Anda",
+      "type": "municipality",
+      "slug": "anda--bohol",
+      "contacts": []
+    },
+    "0701204000": {
+      "psgc": "0701204000",
+      "name": "Antequera",
+      "type": "municipality",
+      "slug": "antequera--bohol",
+      "contacts": []
+    },
+    "0701205000": {
+      "psgc": "0701205000",
+      "name": "Baclayon",
+      "type": "municipality",
+      "slug": "baclayon--bohol",
+      "contacts": []
+    },
+    "0701206000": {
+      "psgc": "0701206000",
+      "name": "Balilihan",
+      "type": "municipality",
+      "slug": "balilihan--bohol",
+      "contacts": []
+    },
+    "0701207000": {
+      "psgc": "0701207000",
+      "name": "Batuan",
+      "type": "municipality",
+      "slug": "batuan--bohol",
+      "contacts": []
+    },
+    "0701208000": {
+      "psgc": "0701208000",
+      "name": "Bilar",
+      "type": "municipality",
+      "slug": "bilar--bohol",
+      "contacts": []
+    },
+    "0701209000": {
+      "psgc": "0701209000",
+      "name": "Buenavista",
+      "type": "municipality",
+      "slug": "buenavista--bohol",
+      "contacts": []
+    },
+    "0701210000": {
+      "psgc": "0701210000",
+      "name": "Calape",
+      "type": "municipality",
+      "slug": "calape--bohol",
+      "contacts": []
+    },
+    "0701211000": {
+      "psgc": "0701211000",
+      "name": "Candijay",
+      "type": "municipality",
+      "slug": "candijay--bohol",
+      "contacts": []
+    },
+    "0701212000": {
+      "psgc": "0701212000",
+      "name": "Carmen",
+      "type": "municipality",
+      "slug": "carmen--bohol",
+      "contacts": []
+    },
+    "0701213000": {
+      "psgc": "0701213000",
+      "name": "Catigbian",
+      "type": "municipality",
+      "slug": "catigbian--bohol",
+      "contacts": []
+    },
+    "0701214000": {
+      "psgc": "0701214000",
+      "name": "Clarin",
+      "type": "municipality",
+      "slug": "clarin--bohol",
+      "contacts": []
+    },
+    "0701215000": {
+      "psgc": "0701215000",
+      "name": "Corella",
+      "type": "municipality",
+      "slug": "corella--bohol",
+      "contacts": []
+    },
+    "0701216000": {
+      "psgc": "0701216000",
+      "name": "Cortes",
+      "type": "municipality",
+      "slug": "cortes--bohol",
+      "contacts": []
+    },
+    "0701217000": {
+      "psgc": "0701217000",
+      "name": "Dagohoy",
+      "type": "municipality",
+      "slug": "dagohoy--bohol",
+      "contacts": []
+    },
+    "0701218000": {
+      "psgc": "0701218000",
+      "name": "Danao",
+      "type": "municipality",
+      "slug": "danao--bohol",
+      "contacts": []
+    },
+    "0701219000": {
+      "psgc": "0701219000",
+      "name": "Dauis",
+      "type": "municipality",
+      "slug": "dauis--bohol",
+      "contacts": []
+    },
+    "0701220000": {
+      "psgc": "0701220000",
+      "name": "Dimiao",
+      "type": "municipality",
+      "slug": "dimiao--bohol",
+      "contacts": []
+    },
+    "0701221000": {
+      "psgc": "0701221000",
+      "name": "Duero",
+      "type": "municipality",
+      "slug": "duero--bohol",
+      "contacts": []
+    },
+    "0701222000": {
+      "psgc": "0701222000",
+      "name": "Garcia Hernandez",
+      "type": "municipality",
+      "slug": "garcia-hernandez--bohol",
+      "contacts": []
+    },
+    "0701223000": {
+      "psgc": "0701223000",
+      "name": "Guindulman",
+      "type": "municipality",
+      "slug": "guindulman--bohol",
+      "contacts": []
+    },
+    "0701224000": {
+      "psgc": "0701224000",
+      "name": "Inabanga",
+      "type": "municipality",
+      "slug": "inabanga--bohol",
+      "contacts": []
+    },
+    "0701225000": {
+      "psgc": "0701225000",
+      "name": "Jagna",
+      "type": "municipality",
+      "slug": "jagna--bohol",
+      "contacts": []
+    },
+    "0701226000": {
+      "psgc": "0701226000",
+      "name": "Getafe",
+      "type": "municipality",
+      "slug": "getafe--bohol",
+      "contacts": []
+    },
+    "0701227000": {
+      "psgc": "0701227000",
+      "name": "Lila",
+      "type": "municipality",
+      "slug": "lila--bohol",
+      "contacts": []
+    },
+    "0701228000": {
+      "psgc": "0701228000",
+      "name": "Loay",
+      "type": "municipality",
+      "slug": "loay--bohol",
+      "contacts": []
+    },
+    "0701229000": {
+      "psgc": "0701229000",
+      "name": "Loboc",
+      "type": "municipality",
+      "slug": "loboc--bohol",
+      "contacts": []
+    },
+    "0701230000": {
+      "psgc": "0701230000",
+      "name": "Loon",
+      "type": "municipality",
+      "slug": "loon--bohol",
+      "contacts": []
+    },
+    "0701231000": {
+      "psgc": "0701231000",
+      "name": "Mabini",
+      "type": "municipality",
+      "slug": "mabini--bohol",
+      "contacts": []
+    },
+    "0701232000": {
+      "psgc": "0701232000",
+      "name": "Maribojoc",
+      "type": "municipality",
+      "slug": "maribojoc--bohol",
+      "contacts": []
+    },
+    "0701233000": {
+      "psgc": "0701233000",
+      "name": "Panglao",
+      "type": "municipality",
+      "slug": "panglao--bohol",
+      "contacts": []
+    },
+    "0701234000": {
+      "psgc": "0701234000",
+      "name": "Pilar",
+      "type": "municipality",
+      "slug": "pilar--bohol",
+      "contacts": []
+    },
+    "0701235000": {
+      "psgc": "0701235000",
+      "name": "President Carlos P. Garcia",
+      "type": "municipality",
+      "slug": "president-carlos-p-garcia--bohol",
+      "contacts": []
+    },
+    "0701236000": {
+      "psgc": "0701236000",
+      "name": "Sagbayan",
+      "type": "municipality",
+      "slug": "sagbayan--bohol",
+      "contacts": []
+    },
+    "0701237000": {
+      "psgc": "0701237000",
+      "name": "San Isidro",
+      "type": "municipality",
+      "slug": "san-isidro--bohol",
+      "contacts": []
+    },
+    "0701238000": {
+      "psgc": "0701238000",
+      "name": "San Miguel",
+      "type": "municipality",
+      "slug": "san-miguel--bohol",
+      "contacts": []
+    },
+    "0701239000": {
+      "psgc": "0701239000",
+      "name": "Sevilla",
+      "type": "municipality",
+      "slug": "sevilla--bohol",
+      "contacts": []
+    },
+    "0701240000": {
+      "psgc": "0701240000",
+      "name": "Sierra Bullones",
+      "type": "municipality",
+      "slug": "sierra-bullones--bohol",
+      "contacts": []
+    },
+    "0701241000": {
+      "psgc": "0701241000",
+      "name": "Sikatuna",
+      "type": "municipality",
+      "slug": "sikatuna--bohol",
+      "contacts": []
+    },
+    "0701242000": {
+      "psgc": "0701242000",
+      "name": "City of Tagbilaran",
+      "type": "city",
+      "slug": "city-of-tagbilaran--bohol",
+      "contacts": []
+    },
+    "0701243000": {
+      "psgc": "0701243000",
+      "name": "Talibon",
+      "type": "municipality",
+      "slug": "talibon--bohol",
+      "contacts": []
+    },
+    "0701244000": {
+      "psgc": "0701244000",
+      "name": "Trinidad",
+      "type": "municipality",
+      "slug": "trinidad--bohol",
+      "contacts": []
+    },
+    "0701245000": {
+      "psgc": "0701245000",
+      "name": "Tubigon",
+      "type": "municipality",
+      "slug": "tubigon--bohol",
+      "contacts": []
+    },
+    "0701246000": {
+      "psgc": "0701246000",
+      "name": "Ubay",
+      "type": "municipality",
+      "slug": "ubay--bohol",
+      "contacts": []
+    },
+    "0701247000": {
+      "psgc": "0701247000",
+      "name": "Valencia",
+      "type": "municipality",
+      "slug": "valencia--bohol",
+      "contacts": []
+    },
+    "0701248000": {
+      "psgc": "0701248000",
+      "name": "Bien Unido",
+      "type": "municipality",
+      "slug": "bien-unido--bohol",
+      "contacts": []
+    }
+  }
+}

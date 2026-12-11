@@ -1,0 +1,319 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0803700000",
+  "provinceName": "Leyte",
+  "regionPsgc": "0800000000",
+  "regionName": "Region VIII (Eastern Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0803700000": {
+      "psgc": "0803700000",
+      "name": "Leyte",
+      "type": "province",
+      "slug": "leyte",
+      "contacts": []
+    },
+    "0803701000": {
+      "psgc": "0803701000",
+      "name": "Abuyog",
+      "type": "municipality",
+      "slug": "abuyog--leyte",
+      "contacts": []
+    },
+    "0803702000": {
+      "psgc": "0803702000",
+      "name": "Alangalang",
+      "type": "municipality",
+      "slug": "alangalang--leyte",
+      "contacts": []
+    },
+    "0803703000": {
+      "psgc": "0803703000",
+      "name": "Albuera",
+      "type": "municipality",
+      "slug": "albuera--leyte",
+      "contacts": []
+    },
+    "0803705000": {
+      "psgc": "0803705000",
+      "name": "Babatngon",
+      "type": "municipality",
+      "slug": "babatngon--leyte",
+      "contacts": []
+    },
+    "0803706000": {
+      "psgc": "0803706000",
+      "name": "Barugo",
+      "type": "municipality",
+      "slug": "barugo--leyte",
+      "contacts": []
+    },
+    "0803707000": {
+      "psgc": "0803707000",
+      "name": "Bato",
+      "type": "municipality",
+      "slug": "bato--leyte",
+      "contacts": []
+    },
+    "0803708000": {
+      "psgc": "0803708000",
+      "name": "City of Baybay",
+      "type": "city",
+      "slug": "city-of-baybay--leyte",
+      "contacts": []
+    },
+    "0803710000": {
+      "psgc": "0803710000",
+      "name": "Burauen",
+      "type": "municipality",
+      "slug": "burauen--leyte",
+      "contacts": []
+    },
+    "0803713000": {
+      "psgc": "0803713000",
+      "name": "Calubian",
+      "type": "municipality",
+      "slug": "calubian--leyte",
+      "contacts": []
+    },
+    "0803714000": {
+      "psgc": "0803714000",
+      "name": "Capoocan",
+      "type": "municipality",
+      "slug": "capoocan--leyte",
+      "contacts": []
+    },
+    "0803715000": {
+      "psgc": "0803715000",
+      "name": "Carigara",
+      "type": "municipality",
+      "slug": "carigara--leyte",
+      "contacts": []
+    },
+    "0803717000": {
+      "psgc": "0803717000",
+      "name": "Dagami",
+      "type": "municipality",
+      "slug": "dagami--leyte",
+      "contacts": []
+    },
+    "0803718000": {
+      "psgc": "0803718000",
+      "name": "Dulag",
+      "type": "municipality",
+      "slug": "dulag--leyte",
+      "contacts": []
+    },
+    "0803719000": {
+      "psgc": "0803719000",
+      "name": "Hilongos",
+      "type": "municipality",
+      "slug": "hilongos--leyte",
+      "contacts": []
+    },
+    "0803720000": {
+      "psgc": "0803720000",
+      "name": "Hindang",
+      "type": "municipality",
+      "slug": "hindang--leyte",
+      "contacts": []
+    },
+    "0803721000": {
+      "psgc": "0803721000",
+      "name": "Inopacan",
+      "type": "municipality",
+      "slug": "inopacan--leyte",
+      "contacts": []
+    },
+    "0803722000": {
+      "psgc": "0803722000",
+      "name": "Isabel",
+      "type": "municipality",
+      "slug": "isabel--leyte",
+      "contacts": []
+    },
+    "0803723000": {
+      "psgc": "0803723000",
+      "name": "Jaro",
+      "type": "municipality",
+      "slug": "jaro--leyte",
+      "contacts": []
+    },
+    "0803724000": {
+      "psgc": "0803724000",
+      "name": "Javier",
+      "type": "municipality",
+      "slug": "javier--leyte",
+      "contacts": []
+    },
+    "0803725000": {
+      "psgc": "0803725000",
+      "name": "Julita",
+      "type": "municipality",
+      "slug": "julita--leyte",
+      "contacts": []
+    },
+    "0803726000": {
+      "psgc": "0803726000",
+      "name": "Kananga",
+      "type": "municipality",
+      "slug": "kananga--leyte",
+      "contacts": []
+    },
+    "0803728000": {
+      "psgc": "0803728000",
+      "name": "La Paz",
+      "type": "municipality",
+      "slug": "la-paz--leyte",
+      "contacts": []
+    },
+    "0803729000": {
+      "psgc": "0803729000",
+      "name": "Leyte",
+      "type": "municipality",
+      "slug": "leyte--leyte",
+      "contacts": []
+    },
+    "0803730000": {
+      "psgc": "0803730000",
+      "name": "Macarthur",
+      "type": "municipality",
+      "slug": "macarthur--leyte",
+      "contacts": []
+    },
+    "0803731000": {
+      "psgc": "0803731000",
+      "name": "Mahaplag",
+      "type": "municipality",
+      "slug": "mahaplag--leyte",
+      "contacts": []
+    },
+    "0803733000": {
+      "psgc": "0803733000",
+      "name": "Matag-Ob",
+      "type": "municipality",
+      "slug": "matag-ob--leyte",
+      "contacts": []
+    },
+    "0803734000": {
+      "psgc": "0803734000",
+      "name": "Matalom",
+      "type": "municipality",
+      "slug": "matalom--leyte",
+      "contacts": []
+    },
+    "0803735000": {
+      "psgc": "0803735000",
+      "name": "Mayorga",
+      "type": "municipality",
+      "slug": "mayorga--leyte",
+      "contacts": []
+    },
+    "0803736000": {
+      "psgc": "0803736000",
+      "name": "Merida",
+      "type": "municipality",
+      "slug": "merida--leyte",
+      "contacts": []
+    },
+    "0803738000": {
+      "psgc": "0803738000",
+      "name": "Ormoc City",
+      "type": "city",
+      "slug": "ormoc-city--leyte",
+      "contacts": []
+    },
+    "0803739000": {
+      "psgc": "0803739000",
+      "name": "Palo",
+      "type": "municipality",
+      "slug": "palo--leyte",
+      "contacts": []
+    },
+    "0803740000": {
+      "psgc": "0803740000",
+      "name": "Palompon",
+      "type": "municipality",
+      "slug": "palompon--leyte",
+      "contacts": []
+    },
+    "0803741000": {
+      "psgc": "0803741000",
+      "name": "Pastrana",
+      "type": "municipality",
+      "slug": "pastrana--leyte",
+      "contacts": []
+    },
+    "0803742000": {
+      "psgc": "0803742000",
+      "name": "San Isidro",
+      "type": "municipality",
+      "slug": "san-isidro--leyte",
+      "contacts": []
+    },
+    "0803743000": {
+      "psgc": "0803743000",
+      "name": "San Miguel",
+      "type": "municipality",
+      "slug": "san-miguel--leyte",
+      "contacts": []
+    },
+    "0803744000": {
+      "psgc": "0803744000",
+      "name": "Santa Fe",
+      "type": "municipality",
+      "slug": "santa-fe--leyte",
+      "contacts": []
+    },
+    "0803745000": {
+      "psgc": "0803745000",
+      "name": "Tabango",
+      "type": "municipality",
+      "slug": "tabango--leyte",
+      "contacts": []
+    },
+    "0803746000": {
+      "psgc": "0803746000",
+      "name": "Tabontabon",
+      "type": "municipality",
+      "slug": "tabontabon--leyte",
+      "contacts": []
+    },
+    "0803748000": {
+      "psgc": "0803748000",
+      "name": "Tanauan",
+      "type": "municipality",
+      "slug": "tanauan--leyte",
+      "contacts": []
+    },
+    "0803749000": {
+      "psgc": "0803749000",
+      "name": "Tolosa",
+      "type": "municipality",
+      "slug": "tolosa--leyte",
+      "contacts": []
+    },
+    "0803750000": {
+      "psgc": "0803750000",
+      "name": "Tunga",
+      "type": "municipality",
+      "slug": "tunga--leyte",
+      "contacts": []
+    },
+    "0803751000": {
+      "psgc": "0803751000",
+      "name": "Villaba",
+      "type": "municipality",
+      "slug": "villaba--leyte",
+      "contacts": []
+    },
+    "0831600000": {
+      "psgc": "0831600000",
+      "name": "City of Tacloban",
+      "type": "huc",
+      "slug": "city-of-tacloban--leyte",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

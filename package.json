@@ -1,0 +1,26 @@
+{
+  "name": "emergencyph-data",
+  "version": "0.1.0",
+  "description": "Open-source structured Philippine emergency hotline dataset keyed by PSA PSGC codes for emergencyph.org",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "generate:psgc": "node scripts/generate-psgc-spine.mjs",
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build-shards.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "philippines",
+    "emergency",
+    "hotlines",
+    "psgc",
+    "drrmo",
+    "civic-tech",
+    "open-data"
+  ]
+}

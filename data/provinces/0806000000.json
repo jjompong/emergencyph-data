@@ -1,0 +1,199 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0806000000",
+  "provinceName": "Samar",
+  "regionPsgc": "0800000000",
+  "regionName": "Region VIII (Eastern Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0806000000": {
+      "psgc": "0806000000",
+      "name": "Samar",
+      "type": "province",
+      "slug": "samar",
+      "contacts": []
+    },
+    "0806001000": {
+      "psgc": "0806001000",
+      "name": "Almagro",
+      "type": "municipality",
+      "slug": "almagro--samar",
+      "contacts": []
+    },
+    "0806002000": {
+      "psgc": "0806002000",
+      "name": "Basey",
+      "type": "municipality",
+      "slug": "basey--samar",
+      "contacts": []
+    },
+    "0806003000": {
+      "psgc": "0806003000",
+      "name": "City of Calbayog",
+      "type": "city",
+      "slug": "city-of-calbayog--samar",
+      "contacts": []
+    },
+    "0806004000": {
+      "psgc": "0806004000",
+      "name": "Calbiga",
+      "type": "municipality",
+      "slug": "calbiga--samar",
+      "contacts": []
+    },
+    "0806005000": {
+      "psgc": "0806005000",
+      "name": "City of Catbalogan",
+      "type": "city",
+      "slug": "city-of-catbalogan--samar",
+      "contacts": []
+    },
+    "0806006000": {
+      "psgc": "0806006000",
+      "name": "Daram",
+      "type": "municipality",
+      "slug": "daram--samar",
+      "contacts": []
+    },
+    "0806007000": {
+      "psgc": "0806007000",
+      "name": "Gandara",
+      "type": "municipality",
+      "slug": "gandara--samar",
+      "contacts": []
+    },
+    "0806008000": {
+      "psgc": "0806008000",
+      "name": "Hinabangan",
+      "type": "municipality",
+      "slug": "hinabangan--samar",
+      "contacts": []
+    },
+    "0806009000": {
+      "psgc": "0806009000",
+      "name": "Jiabong",
+      "type": "municipality",
+      "slug": "jiabong--samar",
+      "contacts": []
+    },
+    "0806010000": {
+      "psgc": "0806010000",
+      "name": "Marabut",
+      "type": "municipality",
+      "slug": "marabut--samar",
+      "contacts": []
+    },
+    "0806011000": {
+      "psgc": "0806011000",
+      "name": "Matuguinao",
+      "type": "municipality",
+      "slug": "matuguinao--samar",
+      "contacts": []
+    },
+    "0806012000": {
+      "psgc": "0806012000",
+      "name": "Motiong",
+      "type": "municipality",
+      "slug": "motiong--samar",
+      "contacts": []
+    },
+    "0806013000": {
+      "psgc": "0806013000",
+      "name": "Pinabacdao",
+      "type": "municipality",
+      "slug": "pinabacdao--samar",
+      "contacts": []
+    },
+    "0806014000": {
+      "psgc": "0806014000",
+      "name": "San Jose De Buan",
+      "type": "municipality",
+      "slug": "san-jose-de-buan--samar",
+      "contacts": []
+    },
+    "0806015000": {
+      "psgc": "0806015000",
+      "name": "San Sebastian",
+      "type": "municipality",
+      "slug": "san-sebastian--samar",
+      "contacts": []
+    },
+    "0806016000": {
+      "psgc": "0806016000",
+      "name": "Santa Margarita",
+      "type": "municipality",
+      "slug": "santa-margarita--samar",
+      "contacts": []
+    },
+    "0806017000": {
+      "psgc": "0806017000",
+      "name": "Santa Rita",
+      "type": "municipality",
+      "slug": "santa-rita--samar",
+      "contacts": []
+    },
+    "0806018000": {
+      "psgc": "0806018000",
+      "name": "Santo Niño",
+      "type": "municipality",
+      "slug": "santo-nino--samar",
+      "contacts": []
+    },
+    "0806019000": {
+      "psgc": "0806019000",
+      "name": "Talalora",
+      "type": "municipality",
+      "slug": "talalora--samar",
+      "contacts": []
+    },
+    "0806020000": {
+      "psgc": "0806020000",
+      "name": "Tarangnan",
+      "type": "municipality",
+      "slug": "tarangnan--samar",
+      "contacts": []
+    },
+    "0806021000": {
+      "psgc": "0806021000",
+      "name": "Villareal",
+      "type": "municipality",
+      "slug": "villareal--samar",
+      "contacts": []
+    },
+    "0806022000": {
+      "psgc": "0806022000",
+      "name": "Paranas",
+      "type": "municipality",
+      "slug": "paranas--samar",
+      "contacts": []
+    },
+    "0806023000": {
+      "psgc": "0806023000",
+      "name": "Zumarraga",
+      "type": "municipality",
+      "slug": "zumarraga--samar",
+      "contacts": []
+    },
+    "0806024000": {
+      "psgc": "0806024000",
+      "name": "Tagapul-An",
+      "type": "municipality",
+      "slug": "tagapul-an--samar",
+      "contacts": []
+    },
+    "0806025000": {
+      "psgc": "0806025000",
+      "name": "San Jorge",
+      "type": "municipality",
+      "slug": "san-jorge--samar",
+      "contacts": []
+    },
+    "0806026000": {
+      "psgc": "0806026000",
+      "name": "Pagsanghan",
+      "type": "municipality",
+      "slug": "pagsanghan--samar",
+      "contacts": []
+    }
+  }
+}

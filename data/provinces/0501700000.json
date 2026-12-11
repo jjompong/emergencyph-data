@@ -1,0 +1,276 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0501700000",
+  "provinceName": "Camarines Sur",
+  "regionPsgc": "0500000000",
+  "regionName": "Region V (Bicol Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0501700000": {
+      "psgc": "0501700000",
+      "name": "Camarines Sur",
+      "type": "province",
+      "slug": "camarines-sur",
+      "contacts": []
+    },
+    "0501701000": {
+      "psgc": "0501701000",
+      "name": "Baao",
+      "type": "municipality",
+      "slug": "baao--camarines-sur",
+      "contacts": []
+    },
+    "0501702000": {
+      "psgc": "0501702000",
+      "name": "Balatan",
+      "type": "municipality",
+      "slug": "balatan--camarines-sur",
+      "contacts": []
+    },
+    "0501703000": {
+      "psgc": "0501703000",
+      "name": "Bato",
+      "type": "municipality",
+      "slug": "bato--camarines-sur",
+      "contacts": []
+    },
+    "0501704000": {
+      "psgc": "0501704000",
+      "name": "Bombon",
+      "type": "municipality",
+      "slug": "bombon--camarines-sur",
+      "contacts": []
+    },
+    "0501705000": {
+      "psgc": "0501705000",
+      "name": "Buhi",
+      "type": "municipality",
+      "slug": "buhi--camarines-sur",
+      "contacts": []
+    },
+    "0501706000": {
+      "psgc": "0501706000",
+      "name": "Bula",
+      "type": "municipality",
+      "slug": "bula--camarines-sur",
+      "contacts": []
+    },
+    "0501707000": {
+      "psgc": "0501707000",
+      "name": "Cabusao",
+      "type": "municipality",
+      "slug": "cabusao--camarines-sur",
+      "contacts": []
+    },
+    "0501708000": {
+      "psgc": "0501708000",
+      "name": "Calabanga",
+      "type": "municipality",
+      "slug": "calabanga--camarines-sur",
+      "contacts": []
+    },
+    "0501709000": {
+      "psgc": "0501709000",
+      "name": "Camaligan",
+      "type": "municipality",
+      "slug": "camaligan--camarines-sur",
+      "contacts": []
+    },
+    "0501710000": {
+      "psgc": "0501710000",
+      "name": "Canaman",
+      "type": "municipality",
+      "slug": "canaman--camarines-sur",
+      "contacts": []
+    },
+    "0501711000": {
+      "psgc": "0501711000",
+      "name": "Caramoan",
+      "type": "municipality",
+      "slug": "caramoan--camarines-sur",
+      "contacts": []
+    },
+    "0501712000": {
+      "psgc": "0501712000",
+      "name": "Del Gallego",
+      "type": "municipality",
+      "slug": "del-gallego--camarines-sur",
+      "contacts": []
+    },
+    "0501713000": {
+      "psgc": "0501713000",
+      "name": "Gainza",
+      "type": "municipality",
+      "slug": "gainza--camarines-sur",
+      "contacts": []
+    },
+    "0501714000": {
+      "psgc": "0501714000",
+      "name": "Garchitorena",
+      "type": "municipality",
+      "slug": "garchitorena--camarines-sur",
+      "contacts": []
+    },
+    "0501715000": {
+      "psgc": "0501715000",
+      "name": "Goa",
+      "type": "municipality",
+      "slug": "goa--camarines-sur",
+      "contacts": []
+    },
+    "0501716000": {
+      "psgc": "0501716000",
+      "name": "City of Iriga",
+      "type": "city",
+      "slug": "city-of-iriga--camarines-sur",
+      "contacts": []
+    },
+    "0501717000": {
+      "psgc": "0501717000",
+      "name": "Lagonoy",
+      "type": "municipality",
+      "slug": "lagonoy--camarines-sur",
+      "contacts": []
+    },
+    "0501718000": {
+      "psgc": "0501718000",
+      "name": "Libmanan",
+      "type": "municipality",
+      "slug": "libmanan--camarines-sur",
+      "contacts": []
+    },
+    "0501719000": {
+      "psgc": "0501719000",
+      "name": "Lupi",
+      "type": "municipality",
+      "slug": "lupi--camarines-sur",
+      "contacts": []
+    },
+    "0501720000": {
+      "psgc": "0501720000",
+      "name": "Magarao",
+      "type": "municipality",
+      "slug": "magarao--camarines-sur",
+      "contacts": []
+    },
+    "0501721000": {
+      "psgc": "0501721000",
+      "name": "Milaor",
+      "type": "municipality",
+      "slug": "milaor--camarines-sur",
+      "contacts": []
+    },
+    "0501722000": {
+      "psgc": "0501722000",
+      "name": "Minalabac",
+      "type": "municipality",
+      "slug": "minalabac--camarines-sur",
+      "contacts": []
+    },
+    "0501723000": {
+      "psgc": "0501723000",
+      "name": "Nabua",
+      "type": "municipality",
+      "slug": "nabua--camarines-sur",
+      "contacts": []
+    },
+    "0501724000": {
+      "psgc": "0501724000",
+      "name": "City of Naga",
+      "type": "city",
+      "slug": "city-of-naga--camarines-sur",
+      "contacts": []
+    },
+    "0501725000": {
+      "psgc": "0501725000",
+      "name": "Ocampo",
+      "type": "municipality",
+      "slug": "ocampo--camarines-sur",
+      "contacts": []
+    },
+    "0501726000": {
+      "psgc": "0501726000",
+      "name": "Pamplona",
+      "type": "municipality",
+      "slug": "pamplona--camarines-sur",
+      "contacts": []
+    },
+    "0501727000": {
+      "psgc": "0501727000",
+      "name": "Pasacao",
+      "type": "municipality",
+      "slug": "pasacao--camarines-sur",
+      "contacts": []
+    },
+    "0501728000": {
+      "psgc": "0501728000",
+      "name": "Pili",
+      "type": "municipality",
+      "slug": "pili--camarines-sur",
+      "contacts": []
+    },
+    "0501729000": {
+      "psgc": "0501729000",
+      "name": "Presentacion",
+      "type": "municipality",
+      "slug": "presentacion--camarines-sur",
+      "contacts": []
+    },
+    "0501730000": {
+      "psgc": "0501730000",
+      "name": "Ragay",
+      "type": "municipality",
+      "slug": "ragay--camarines-sur",
+      "contacts": []
+    },
+    "0501731000": {
+      "psgc": "0501731000",
+      "name": "Sagñay",
+      "type": "municipality",
+      "slug": "sagnay--camarines-sur",
+      "contacts": []
+    },
+    "0501732000": {
+      "psgc": "0501732000",
+      "name": "San Fernando",
+      "type": "municipality",
+      "slug": "san-fernando--camarines-sur",
+      "contacts": []
+    },
+    "0501733000": {
+      "psgc": "0501733000",
+      "name": "San Jose",
+      "type": "municipality",
+      "slug": "san-jose--camarines-sur",
+      "contacts": []
+    },
+    "0501734000": {
+      "psgc": "0501734000",
+      "name": "Sipocot",
+      "type": "municipality",
+      "slug": "sipocot--camarines-sur",
+      "contacts": []
+    },
+    "0501735000": {
+      "psgc": "0501735000",
+      "name": "Siruma",
+      "type": "municipality",
+      "slug": "siruma--camarines-sur",
+      "contacts": []
+    },
+    "0501736000": {
+      "psgc": "0501736000",
+      "name": "Tigaon",
+      "type": "municipality",
+      "slug": "tigaon--camarines-sur",
+      "contacts": []
+    },
+    "0501737000": {
+      "psgc": "0501737000",
+      "name": "Tinambac",
+      "type": "municipality",
+      "slug": "tinambac--camarines-sur",
+      "contacts": []
+    }
+  }
+}

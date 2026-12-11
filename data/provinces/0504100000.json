@@ -1,0 +1,164 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0504100000",
+  "provinceName": "Masbate",
+  "regionPsgc": "0500000000",
+  "regionName": "Region V (Bicol Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0504100000": {
+      "psgc": "0504100000",
+      "name": "Masbate",
+      "type": "province",
+      "slug": "masbate",
+      "contacts": []
+    },
+    "0504101000": {
+      "psgc": "0504101000",
+      "name": "Aroroy",
+      "type": "municipality",
+      "slug": "aroroy--masbate",
+      "contacts": []
+    },
+    "0504102000": {
+      "psgc": "0504102000",
+      "name": "Baleno",
+      "type": "municipality",
+      "slug": "baleno--masbate",
+      "contacts": []
+    },
+    "0504103000": {
+      "psgc": "0504103000",
+      "name": "Balud",
+      "type": "municipality",
+      "slug": "balud--masbate",
+      "contacts": []
+    },
+    "0504104000": {
+      "psgc": "0504104000",
+      "name": "Batuan",
+      "type": "municipality",
+      "slug": "batuan--masbate",
+      "contacts": []
+    },
+    "0504105000": {
+      "psgc": "0504105000",
+      "name": "Cataingan",
+      "type": "municipality",
+      "slug": "cataingan--masbate",
+      "contacts": []
+    },
+    "0504106000": {
+      "psgc": "0504106000",
+      "name": "Cawayan",
+      "type": "municipality",
+      "slug": "cawayan--masbate",
+      "contacts": []
+    },
+    "0504107000": {
+      "psgc": "0504107000",
+      "name": "Claveria",
+      "type": "municipality",
+      "slug": "claveria--masbate",
+      "contacts": []
+    },
+    "0504108000": {
+      "psgc": "0504108000",
+      "name": "Dimasalang",
+      "type": "municipality",
+      "slug": "dimasalang--masbate",
+      "contacts": []
+    },
+    "0504109000": {
+      "psgc": "0504109000",
+      "name": "Esperanza",
+      "type": "municipality",
+      "slug": "esperanza--masbate",
+      "contacts": []
+    },
+    "0504110000": {
+      "psgc": "0504110000",
+      "name": "Mandaon",
+      "type": "municipality",
+      "slug": "mandaon--masbate",
+      "contacts": []
+    },
+    "0504111000": {
+      "psgc": "0504111000",
+      "name": "City of Masbate",
+      "type": "city",
+      "slug": "city-of-masbate--masbate",
+      "contacts": []
+    },
+    "0504112000": {
+      "psgc": "0504112000",
+      "name": "Milagros",
+      "type": "municipality",
+      "slug": "milagros--masbate",
+      "contacts": []
+    },
+    "0504113000": {
+      "psgc": "0504113000",
+      "name": "Mobo",
+      "type": "municipality",
+      "slug": "mobo--masbate",
+      "contacts": []
+    },
+    "0504114000": {
+      "psgc": "0504114000",
+      "name": "Monreal",
+      "type": "municipality",
+      "slug": "monreal--masbate",
+      "contacts": []
+    },
+    "0504115000": {
+      "psgc": "0504115000",
+      "name": "Palanas",
+      "type": "municipality",
+      "slug": "palanas--masbate",
+      "contacts": []
+    },
+    "0504116000": {
+      "psgc": "0504116000",
+      "name": "Pio V. Corpus",
+      "type": "municipality",
+      "slug": "pio-v-corpus--masbate",
+      "contacts": []
+    },
+    "0504117000": {
+      "psgc": "0504117000",
+      "name": "Placer",
+      "type": "municipality",
+      "slug": "placer--masbate",
+      "contacts": []
+    },
+    "0504118000": {
+      "psgc": "0504118000",
+      "name": "San Fernando",
+      "type": "municipality",
+      "slug": "san-fernando--masbate",
+      "contacts": []
+    },
+    "0504119000": {
+      "psgc": "0504119000",
+      "name": "San Jacinto",
+      "type": "municipality",
+      "slug": "san-jacinto--masbate",
+      "contacts": []
+    },
+    "0504120000": {
+      "psgc": "0504120000",
+      "name": "San Pascual",
+      "type": "municipality",
+      "slug": "san-pascual--masbate",
+      "contacts": []
+    },
+    "0504121000": {
+      "psgc": "0504121000",
+      "name": "Uson",
+      "type": "municipality",
+      "slug": "uson--masbate",
+      "contacts": []
+    }
+  }
+}

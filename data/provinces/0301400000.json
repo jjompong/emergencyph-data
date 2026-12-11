@@ -1,0 +1,218 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0301400000",
+  "provinceName": "Bulacan",
+  "regionPsgc": "0300000000",
+  "regionName": "Region III (Central Luzon)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0301400000": {
+      "psgc": "0301400000",
+      "name": "Bulacan",
+      "type": "province",
+      "slug": "bulacan",
+      "contacts": [
+        {
+          "id": "prov-03014-bulacan-pdrrmo",
+          "agency": "Bulacan Provincial DRRMO (PDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Province-wide rescue and disaster response for Bulacan.",
+          "numbers": [
+            {
+              "display": "(044) 791-0566",
+              "dial": "+63447910566",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pdrrmo.bulacan.gov.ph/"
+            },
+            {
+              "display": "0905-333-3319",
+              "dial": "+639053333319",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pdrrmo.bulacan.gov.ph/"
+            }
+          ]
+        }
+      ]
+    },
+    "0301401000": {
+      "psgc": "0301401000",
+      "name": "Angat",
+      "type": "municipality",
+      "slug": "angat--bulacan",
+      "contacts": []
+    },
+    "0301402000": {
+      "psgc": "0301402000",
+      "name": "Balagtas",
+      "type": "municipality",
+      "slug": "balagtas--bulacan",
+      "contacts": []
+    },
+    "0301403000": {
+      "psgc": "0301403000",
+      "name": "City of Baliwag",
+      "type": "city",
+      "slug": "city-of-baliwag--bulacan",
+      "contacts": []
+    },
+    "0301404000": {
+      "psgc": "0301404000",
+      "name": "Bocaue",
+      "type": "municipality",
+      "slug": "bocaue--bulacan",
+      "contacts": []
+    },
+    "0301405000": {
+      "psgc": "0301405000",
+      "name": "Bulacan",
+      "type": "municipality",
+      "slug": "bulacan--bulacan",
+      "contacts": []
+    },
+    "0301406000": {
+      "psgc": "0301406000",
+      "name": "Bustos",
+      "type": "municipality",
+      "slug": "bustos--bulacan",
+      "contacts": []
+    },
+    "0301407000": {
+      "psgc": "0301407000",
+      "name": "Calumpit",
+      "type": "municipality",
+      "slug": "calumpit--bulacan",
+      "contacts": []
+    },
+    "0301408000": {
+      "psgc": "0301408000",
+      "name": "Guiguinto",
+      "type": "municipality",
+      "slug": "guiguinto--bulacan",
+      "contacts": []
+    },
+    "0301409000": {
+      "psgc": "0301409000",
+      "name": "Hagonoy",
+      "type": "municipality",
+      "slug": "hagonoy--bulacan",
+      "contacts": []
+    },
+    "0301410000": {
+      "psgc": "0301410000",
+      "name": "City of Malolos",
+      "type": "city",
+      "slug": "city-of-malolos--bulacan",
+      "contacts": []
+    },
+    "0301411000": {
+      "psgc": "0301411000",
+      "name": "Marilao",
+      "type": "municipality",
+      "slug": "marilao--bulacan",
+      "contacts": []
+    },
+    "0301412000": {
+      "psgc": "0301412000",
+      "name": "City of Meycauayan",
+      "type": "city",
+      "slug": "city-of-meycauayan--bulacan",
+      "contacts": []
+    },
+    "0301413000": {
+      "psgc": "0301413000",
+      "name": "Norzagaray",
+      "type": "municipality",
+      "slug": "norzagaray--bulacan",
+      "contacts": []
+    },
+    "0301414000": {
+      "psgc": "0301414000",
+      "name": "Obando",
+      "type": "municipality",
+      "slug": "obando--bulacan",
+      "contacts": []
+    },
+    "0301415000": {
+      "psgc": "0301415000",
+      "name": "Pandi",
+      "type": "municipality",
+      "slug": "pandi--bulacan",
+      "contacts": []
+    },
+    "0301416000": {
+      "psgc": "0301416000",
+      "name": "Paombong",
+      "type": "municipality",
+      "slug": "paombong--bulacan",
+      "contacts": []
+    },
+    "0301417000": {
+      "psgc": "0301417000",
+      "name": "Plaridel",
+      "type": "municipality",
+      "slug": "plaridel--bulacan",
+      "contacts": []
+    },
+    "0301418000": {
+      "psgc": "0301418000",
+      "name": "Pulilan",
+      "type": "municipality",
+      "slug": "pulilan--bulacan",
+      "contacts": []
+    },
+    "0301419000": {
+      "psgc": "0301419000",
+      "name": "San Ildefonso",
+      "type": "municipality",
+      "slug": "san-ildefonso--bulacan",
+      "contacts": []
+    },
+    "0301420000": {
+      "psgc": "0301420000",
+      "name": "City of San Jose Del Monte",
+      "type": "city",
+      "slug": "city-of-san-jose-del-monte--bulacan",
+      "contacts": []
+    },
+    "0301421000": {
+      "psgc": "0301421000",
+      "name": "San Miguel",
+      "type": "municipality",
+      "slug": "san-miguel--bulacan",
+      "contacts": []
+    },
+    "0301422000": {
+      "psgc": "0301422000",
+      "name": "San Rafael",
+      "type": "municipality",
+      "slug": "san-rafael--bulacan",
+      "contacts": []
+    },
+    "0301423000": {
+      "psgc": "0301423000",
+      "name": "Santa Maria",
+      "type": "municipality",
+      "slug": "santa-maria--bulacan",
+      "contacts": []
+    },
+    "0301424000": {
+      "psgc": "0301424000",
+      "name": "Doña Remedios Trinidad",
+      "type": "municipality",
+      "slug": "dona-remedios-trinidad--bulacan",
+      "contacts": []
+    }
+  }
+}

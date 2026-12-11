@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1402700000",
+  "provinceName": "Ifugao",
+  "regionPsgc": "1400000000",
+  "regionName": "Cordillera Administrative Region (CAR)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1402700000": {
+      "psgc": "1402700000",
+      "name": "Ifugao",
+      "type": "province",
+      "slug": "ifugao",
+      "contacts": []
+    },
+    "1402701000": {
+      "psgc": "1402701000",
+      "name": "Banaue",
+      "type": "municipality",
+      "slug": "banaue--ifugao",
+      "contacts": []
+    },
+    "1402702000": {
+      "psgc": "1402702000",
+      "name": "Hungduan",
+      "type": "municipality",
+      "slug": "hungduan--ifugao",
+      "contacts": []
+    },
+    "1402703000": {
+      "psgc": "1402703000",
+      "name": "Kiangan",
+      "type": "municipality",
+      "slug": "kiangan--ifugao",
+      "contacts": []
+    },
+    "1402704000": {
+      "psgc": "1402704000",
+      "name": "Lagawe",
+      "type": "municipality",
+      "slug": "lagawe--ifugao",
+      "contacts": []
+    },
+    "1402705000": {
+      "psgc": "1402705000",
+      "name": "Lamut",
+      "type": "municipality",
+      "slug": "lamut--ifugao",
+      "contacts": []
+    },
+    "1402706000": {
+      "psgc": "1402706000",
+      "name": "Mayoyao",
+      "type": "municipality",
+      "slug": "mayoyao--ifugao",
+      "contacts": []
+    },
+    "1402707000": {
+      "psgc": "1402707000",
+      "name": "Alfonso Lista",
+      "type": "municipality",
+      "slug": "alfonso-lista--ifugao",
+      "contacts": []
+    },
+    "1402708000": {
+      "psgc": "1402708000",
+      "name": "Aguinaldo",
+      "type": "municipality",
+      "slug": "aguinaldo--ifugao",
+      "contacts": []
+    },
+    "1402709000": {
+      "psgc": "1402709000",
+      "name": "Hingyon",
+      "type": "municipality",
+      "slug": "hingyon--ifugao",
+      "contacts": []
+    },
+    "1402710000": {
+      "psgc": "1402710000",
+      "name": "Tinoc",
+      "type": "municipality",
+      "slug": "tinoc--ifugao",
+      "contacts": []
+    },
+    "1402711000": {
+      "psgc": "1402711000",
+      "name": "Asipulo",
+      "type": "municipality",
+      "slug": "asipulo--ifugao",
+      "contacts": []
+    }
+  }
+}

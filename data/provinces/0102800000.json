@@ -1,0 +1,178 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0102800000",
+  "provinceName": "Ilocos Norte",
+  "regionPsgc": "0100000000",
+  "regionName": "Region I (Ilocos Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0102800000": {
+      "psgc": "0102800000",
+      "name": "Ilocos Norte",
+      "type": "province",
+      "slug": "ilocos-norte",
+      "contacts": []
+    },
+    "0102801000": {
+      "psgc": "0102801000",
+      "name": "Adams",
+      "type": "municipality",
+      "slug": "adams--ilocos-norte",
+      "contacts": []
+    },
+    "0102802000": {
+      "psgc": "0102802000",
+      "name": "Bacarra",
+      "type": "municipality",
+      "slug": "bacarra--ilocos-norte",
+      "contacts": []
+    },
+    "0102803000": {
+      "psgc": "0102803000",
+      "name": "Badoc",
+      "type": "municipality",
+      "slug": "badoc--ilocos-norte",
+      "contacts": []
+    },
+    "0102804000": {
+      "psgc": "0102804000",
+      "name": "Bangui",
+      "type": "municipality",
+      "slug": "bangui--ilocos-norte",
+      "contacts": []
+    },
+    "0102805000": {
+      "psgc": "0102805000",
+      "name": "City of Batac",
+      "type": "city",
+      "slug": "city-of-batac--ilocos-norte",
+      "contacts": []
+    },
+    "0102806000": {
+      "psgc": "0102806000",
+      "name": "Burgos",
+      "type": "municipality",
+      "slug": "burgos--ilocos-norte",
+      "contacts": []
+    },
+    "0102807000": {
+      "psgc": "0102807000",
+      "name": "Carasi",
+      "type": "municipality",
+      "slug": "carasi--ilocos-norte",
+      "contacts": []
+    },
+    "0102808000": {
+      "psgc": "0102808000",
+      "name": "Currimao",
+      "type": "municipality",
+      "slug": "currimao--ilocos-norte",
+      "contacts": []
+    },
+    "0102809000": {
+      "psgc": "0102809000",
+      "name": "Dingras",
+      "type": "municipality",
+      "slug": "dingras--ilocos-norte",
+      "contacts": []
+    },
+    "0102810000": {
+      "psgc": "0102810000",
+      "name": "Dumalneg",
+      "type": "municipality",
+      "slug": "dumalneg--ilocos-norte",
+      "contacts": []
+    },
+    "0102811000": {
+      "psgc": "0102811000",
+      "name": "Banna",
+      "type": "municipality",
+      "slug": "banna--ilocos-norte",
+      "contacts": []
+    },
+    "0102812000": {
+      "psgc": "0102812000",
+      "name": "City of Laoag",
+      "type": "city",
+      "slug": "city-of-laoag--ilocos-norte",
+      "contacts": []
+    },
+    "0102813000": {
+      "psgc": "0102813000",
+      "name": "Marcos",
+      "type": "municipality",
+      "slug": "marcos--ilocos-norte",
+      "contacts": []
+    },
+    "0102814000": {
+      "psgc": "0102814000",
+      "name": "Nueva Era",
+      "type": "municipality",
+      "slug": "nueva-era--ilocos-norte",
+      "contacts": []
+    },
+    "0102815000": {
+      "psgc": "0102815000",
+      "name": "Pagudpud",
+      "type": "municipality",
+      "slug": "pagudpud--ilocos-norte",
+      "contacts": []
+    },
+    "0102816000": {
+      "psgc": "0102816000",
+      "name": "Paoay",
+      "type": "municipality",
+      "slug": "paoay--ilocos-norte",
+      "contacts": []
+    },
+    "0102817000": {
+      "psgc": "0102817000",
+      "name": "Pasuquin",
+      "type": "municipality",
+      "slug": "pasuquin--ilocos-norte",
+      "contacts": []
+    },
+    "0102818000": {
+      "psgc": "0102818000",
+      "name": "Piddig",
+      "type": "municipality",
+      "slug": "piddig--ilocos-norte",
+      "contacts": []
+    },
+    "0102819000": {
+      "psgc": "0102819000",
+      "name": "Pinili",
+      "type": "municipality",
+      "slug": "pinili--ilocos-norte",
+      "contacts": []
+    },
+    "0102820000": {
+      "psgc": "0102820000",
+      "name": "San Nicolas",
+      "type": "municipality",
+      "slug": "san-nicolas--ilocos-norte",
+      "contacts": []
+    },
+    "0102821000": {
+      "psgc": "0102821000",
+      "name": "Sarrat",
+      "type": "municipality",
+      "slug": "sarrat--ilocos-norte",
+      "contacts": []
+    },
+    "0102822000": {
+      "psgc": "0102822000",
+      "name": "Solsona",
+      "type": "municipality",
+      "slug": "solsona--ilocos-norte",
+      "contacts": []
+    },
+    "0102823000": {
+      "psgc": "0102823000",
+      "name": "Vintar",
+      "type": "municipality",
+      "slug": "vintar--ilocos-norte",
+      "contacts": []
+    }
+  }
+}

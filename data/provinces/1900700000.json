@@ -1,0 +1,109 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1900700000",
+  "provinceName": "Basilan",
+  "regionPsgc": "1900000000",
+  "regionName": "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1900700000": {
+      "psgc": "1900700000",
+      "name": "Basilan",
+      "type": "province",
+      "slug": "basilan",
+      "contacts": []
+    },
+    "1900702000": {
+      "psgc": "1900702000",
+      "name": "City of Lamitan",
+      "type": "city",
+      "slug": "city-of-lamitan--basilan",
+      "contacts": []
+    },
+    "1900703000": {
+      "psgc": "1900703000",
+      "name": "Lantawan",
+      "type": "municipality",
+      "slug": "lantawan--basilan",
+      "contacts": []
+    },
+    "1900704000": {
+      "psgc": "1900704000",
+      "name": "Maluso",
+      "type": "municipality",
+      "slug": "maluso--basilan",
+      "contacts": []
+    },
+    "1900705000": {
+      "psgc": "1900705000",
+      "name": "Sumisip",
+      "type": "municipality",
+      "slug": "sumisip--basilan",
+      "contacts": []
+    },
+    "1900706000": {
+      "psgc": "1900706000",
+      "name": "Tipo-Tipo",
+      "type": "municipality",
+      "slug": "tipo-tipo--basilan",
+      "contacts": []
+    },
+    "1900707000": {
+      "psgc": "1900707000",
+      "name": "Tuburan",
+      "type": "municipality",
+      "slug": "tuburan--basilan",
+      "contacts": []
+    },
+    "1900708000": {
+      "psgc": "1900708000",
+      "name": "Akbar",
+      "type": "municipality",
+      "slug": "akbar--basilan",
+      "contacts": []
+    },
+    "1900709000": {
+      "psgc": "1900709000",
+      "name": "Al-Barka",
+      "type": "municipality",
+      "slug": "al-barka--basilan",
+      "contacts": []
+    },
+    "1900710000": {
+      "psgc": "1900710000",
+      "name": "Hadji Mohammad Ajul",
+      "type": "municipality",
+      "slug": "hadji-mohammad-ajul--basilan",
+      "contacts": []
+    },
+    "1900711000": {
+      "psgc": "1900711000",
+      "name": "Ungkaya Pukan",
+      "type": "municipality",
+      "slug": "ungkaya-pukan--basilan",
+      "contacts": []
+    },
+    "1900712000": {
+      "psgc": "1900712000",
+      "name": "Hadji Muhtamad",
+      "type": "municipality",
+      "slug": "hadji-muhtamad--basilan",
+      "contacts": []
+    },
+    "1900713000": {
+      "psgc": "1900713000",
+      "name": "Tabuan-Lasa",
+      "type": "municipality",
+      "slug": "tabuan-lasa--basilan",
+      "contacts": []
+    },
+    "0990101000": {
+      "psgc": "0990101000",
+      "name": "City of Isabela",
+      "type": "city",
+      "slug": "city-of-isabela--basilan",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

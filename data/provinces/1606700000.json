@@ -1,0 +1,164 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1606700000",
+  "provinceName": "Surigao del Norte",
+  "regionPsgc": "1600000000",
+  "regionName": "Region XIII (Caraga)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1606700000": {
+      "psgc": "1606700000",
+      "name": "Surigao del Norte",
+      "type": "province",
+      "slug": "surigao-del-norte",
+      "contacts": []
+    },
+    "1606701000": {
+      "psgc": "1606701000",
+      "name": "Alegria",
+      "type": "municipality",
+      "slug": "alegria--surigao-del-norte",
+      "contacts": []
+    },
+    "1606702000": {
+      "psgc": "1606702000",
+      "name": "Bacuag",
+      "type": "municipality",
+      "slug": "bacuag--surigao-del-norte",
+      "contacts": []
+    },
+    "1606704000": {
+      "psgc": "1606704000",
+      "name": "Burgos",
+      "type": "municipality",
+      "slug": "burgos--surigao-del-norte",
+      "contacts": []
+    },
+    "1606706000": {
+      "psgc": "1606706000",
+      "name": "Claver",
+      "type": "municipality",
+      "slug": "claver--surigao-del-norte",
+      "contacts": []
+    },
+    "1606707000": {
+      "psgc": "1606707000",
+      "name": "Dapa",
+      "type": "municipality",
+      "slug": "dapa--surigao-del-norte",
+      "contacts": []
+    },
+    "1606708000": {
+      "psgc": "1606708000",
+      "name": "Del Carmen",
+      "type": "municipality",
+      "slug": "del-carmen--surigao-del-norte",
+      "contacts": []
+    },
+    "1606710000": {
+      "psgc": "1606710000",
+      "name": "General Luna",
+      "type": "municipality",
+      "slug": "general-luna--surigao-del-norte",
+      "contacts": []
+    },
+    "1606711000": {
+      "psgc": "1606711000",
+      "name": "Gigaquit",
+      "type": "municipality",
+      "slug": "gigaquit--surigao-del-norte",
+      "contacts": []
+    },
+    "1606714000": {
+      "psgc": "1606714000",
+      "name": "Mainit",
+      "type": "municipality",
+      "slug": "mainit--surigao-del-norte",
+      "contacts": []
+    },
+    "1606715000": {
+      "psgc": "1606715000",
+      "name": "Malimono",
+      "type": "municipality",
+      "slug": "malimono--surigao-del-norte",
+      "contacts": []
+    },
+    "1606716000": {
+      "psgc": "1606716000",
+      "name": "Pilar",
+      "type": "municipality",
+      "slug": "pilar--surigao-del-norte",
+      "contacts": []
+    },
+    "1606717000": {
+      "psgc": "1606717000",
+      "name": "Placer",
+      "type": "municipality",
+      "slug": "placer--surigao-del-norte",
+      "contacts": []
+    },
+    "1606718000": {
+      "psgc": "1606718000",
+      "name": "San Benito",
+      "type": "municipality",
+      "slug": "san-benito--surigao-del-norte",
+      "contacts": []
+    },
+    "1606719000": {
+      "psgc": "1606719000",
+      "name": "San Francisco",
+      "type": "municipality",
+      "slug": "san-francisco--surigao-del-norte",
+      "contacts": []
+    },
+    "1606720000": {
+      "psgc": "1606720000",
+      "name": "San Isidro",
+      "type": "municipality",
+      "slug": "san-isidro--surigao-del-norte",
+      "contacts": []
+    },
+    "1606721000": {
+      "psgc": "1606721000",
+      "name": "Santa Monica",
+      "type": "municipality",
+      "slug": "santa-monica--surigao-del-norte",
+      "contacts": []
+    },
+    "1606722000": {
+      "psgc": "1606722000",
+      "name": "Sison",
+      "type": "municipality",
+      "slug": "sison--surigao-del-norte",
+      "contacts": []
+    },
+    "1606723000": {
+      "psgc": "1606723000",
+      "name": "Socorro",
+      "type": "municipality",
+      "slug": "socorro--surigao-del-norte",
+      "contacts": []
+    },
+    "1606724000": {
+      "psgc": "1606724000",
+      "name": "City of Surigao",
+      "type": "city",
+      "slug": "city-of-surigao--surigao-del-norte",
+      "contacts": []
+    },
+    "1606725000": {
+      "psgc": "1606725000",
+      "name": "Tagana-An",
+      "type": "municipality",
+      "slug": "tagana-an--surigao-del-norte",
+      "contacts": []
+    },
+    "1606727000": {
+      "psgc": "1606727000",
+      "name": "Tubod",
+      "type": "municipality",
+      "slug": "tubod--surigao-del-norte",
+      "contacts": []
+    }
+  }
+}

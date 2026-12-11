@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1108200000",
+  "provinceName": "Davao de Oro",
+  "regionPsgc": "1100000000",
+  "regionName": "Region XI (Davao Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1108200000": {
+      "psgc": "1108200000",
+      "name": "Davao de Oro",
+      "type": "province",
+      "slug": "davao-de-oro",
+      "contacts": []
+    },
+    "1108201000": {
+      "psgc": "1108201000",
+      "name": "Compostela",
+      "type": "municipality",
+      "slug": "compostela--davao-de-oro",
+      "contacts": []
+    },
+    "1108202000": {
+      "psgc": "1108202000",
+      "name": "Laak",
+      "type": "municipality",
+      "slug": "laak--davao-de-oro",
+      "contacts": []
+    },
+    "1108203000": {
+      "psgc": "1108203000",
+      "name": "Mabini",
+      "type": "municipality",
+      "slug": "mabini--davao-de-oro",
+      "contacts": []
+    },
+    "1108204000": {
+      "psgc": "1108204000",
+      "name": "Maco",
+      "type": "municipality",
+      "slug": "maco--davao-de-oro",
+      "contacts": []
+    },
+    "1108205000": {
+      "psgc": "1108205000",
+      "name": "Maragusan",
+      "type": "municipality",
+      "slug": "maragusan--davao-de-oro",
+      "contacts": []
+    },
+    "1108206000": {
+      "psgc": "1108206000",
+      "name": "Mawab",
+      "type": "municipality",
+      "slug": "mawab--davao-de-oro",
+      "contacts": []
+    },
+    "1108207000": {
+      "psgc": "1108207000",
+      "name": "Monkayo",
+      "type": "municipality",
+      "slug": "monkayo--davao-de-oro",
+      "contacts": []
+    },
+    "1108208000": {
+      "psgc": "1108208000",
+      "name": "Montevista",
+      "type": "municipality",
+      "slug": "montevista--davao-de-oro",
+      "contacts": []
+    },
+    "1108209000": {
+      "psgc": "1108209000",
+      "name": "Nabunturan",
+      "type": "municipality",
+      "slug": "nabunturan--davao-de-oro",
+      "contacts": []
+    },
+    "1108210000": {
+      "psgc": "1108210000",
+      "name": "New Bataan",
+      "type": "municipality",
+      "slug": "new-bataan--davao-de-oro",
+      "contacts": []
+    },
+    "1108211000": {
+      "psgc": "1108211000",
+      "name": "Pantukan",
+      "type": "municipality",
+      "slug": "pantukan--davao-de-oro",
+      "contacts": []
+    }
+  }
+}

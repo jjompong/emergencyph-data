@@ -1,0 +1,102 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1600200000",
+  "provinceName": "Agusan del Norte",
+  "regionPsgc": "1600000000",
+  "regionName": "Region XIII (Caraga)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1600200000": {
+      "psgc": "1600200000",
+      "name": "Agusan del Norte",
+      "type": "province",
+      "slug": "agusan-del-norte",
+      "contacts": []
+    },
+    "1600201000": {
+      "psgc": "1600201000",
+      "name": "Buenavista",
+      "type": "municipality",
+      "slug": "buenavista--agusan-del-norte",
+      "contacts": []
+    },
+    "1600203000": {
+      "psgc": "1600203000",
+      "name": "City of Cabadbaran",
+      "type": "city",
+      "slug": "city-of-cabadbaran--agusan-del-norte",
+      "contacts": []
+    },
+    "1600204000": {
+      "psgc": "1600204000",
+      "name": "Carmen",
+      "type": "municipality",
+      "slug": "carmen--agusan-del-norte",
+      "contacts": []
+    },
+    "1600205000": {
+      "psgc": "1600205000",
+      "name": "Jabonga",
+      "type": "municipality",
+      "slug": "jabonga--agusan-del-norte",
+      "contacts": []
+    },
+    "1600206000": {
+      "psgc": "1600206000",
+      "name": "Kitcharao",
+      "type": "municipality",
+      "slug": "kitcharao--agusan-del-norte",
+      "contacts": []
+    },
+    "1600207000": {
+      "psgc": "1600207000",
+      "name": "Las Nieves",
+      "type": "municipality",
+      "slug": "las-nieves--agusan-del-norte",
+      "contacts": []
+    },
+    "1600208000": {
+      "psgc": "1600208000",
+      "name": "Magallanes",
+      "type": "municipality",
+      "slug": "magallanes--agusan-del-norte",
+      "contacts": []
+    },
+    "1600209000": {
+      "psgc": "1600209000",
+      "name": "Nasipit",
+      "type": "municipality",
+      "slug": "nasipit--agusan-del-norte",
+      "contacts": []
+    },
+    "1600210000": {
+      "psgc": "1600210000",
+      "name": "Santiago",
+      "type": "municipality",
+      "slug": "santiago--agusan-del-norte",
+      "contacts": []
+    },
+    "1600211000": {
+      "psgc": "1600211000",
+      "name": "Tubay",
+      "type": "municipality",
+      "slug": "tubay--agusan-del-norte",
+      "contacts": []
+    },
+    "1600212000": {
+      "psgc": "1600212000",
+      "name": "Remedios T. Romualdez",
+      "type": "municipality",
+      "slug": "remedios-t-romualdez--agusan-del-norte",
+      "contacts": []
+    },
+    "1630400000": {
+      "psgc": "1630400000",
+      "name": "City of Butuan",
+      "type": "huc",
+      "slug": "city-of-butuan--agusan-del-norte",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

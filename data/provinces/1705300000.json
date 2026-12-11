@@ -1,0 +1,186 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1705300000",
+  "provinceName": "Palawan",
+  "regionPsgc": "1700000000",
+  "regionName": "MIMAROPA Region",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1705300000": {
+      "psgc": "1705300000",
+      "name": "Palawan",
+      "type": "province",
+      "slug": "palawan",
+      "contacts": []
+    },
+    "1705301000": {
+      "psgc": "1705301000",
+      "name": "Aborlan",
+      "type": "municipality",
+      "slug": "aborlan--palawan",
+      "contacts": []
+    },
+    "1705302000": {
+      "psgc": "1705302000",
+      "name": "Agutaya",
+      "type": "municipality",
+      "slug": "agutaya--palawan",
+      "contacts": []
+    },
+    "1705303000": {
+      "psgc": "1705303000",
+      "name": "Araceli",
+      "type": "municipality",
+      "slug": "araceli--palawan",
+      "contacts": []
+    },
+    "1705304000": {
+      "psgc": "1705304000",
+      "name": "Balabac",
+      "type": "municipality",
+      "slug": "balabac--palawan",
+      "contacts": []
+    },
+    "1705305000": {
+      "psgc": "1705305000",
+      "name": "Bataraza",
+      "type": "municipality",
+      "slug": "bataraza--palawan",
+      "contacts": []
+    },
+    "1705306000": {
+      "psgc": "1705306000",
+      "name": "Brooke's Point",
+      "type": "municipality",
+      "slug": "brooke-s-point--palawan",
+      "contacts": []
+    },
+    "1705307000": {
+      "psgc": "1705307000",
+      "name": "Busuanga",
+      "type": "municipality",
+      "slug": "busuanga--palawan",
+      "contacts": []
+    },
+    "1705308000": {
+      "psgc": "1705308000",
+      "name": "Cagayancillo",
+      "type": "municipality",
+      "slug": "cagayancillo--palawan",
+      "contacts": []
+    },
+    "1705309000": {
+      "psgc": "1705309000",
+      "name": "Coron",
+      "type": "municipality",
+      "slug": "coron--palawan",
+      "contacts": []
+    },
+    "1705310000": {
+      "psgc": "1705310000",
+      "name": "Cuyo",
+      "type": "municipality",
+      "slug": "cuyo--palawan",
+      "contacts": []
+    },
+    "1705311000": {
+      "psgc": "1705311000",
+      "name": "Dumaran",
+      "type": "municipality",
+      "slug": "dumaran--palawan",
+      "contacts": []
+    },
+    "1705312000": {
+      "psgc": "1705312000",
+      "name": "El Nido",
+      "type": "municipality",
+      "slug": "el-nido--palawan",
+      "contacts": []
+    },
+    "1705313000": {
+      "psgc": "1705313000",
+      "name": "Linapacan",
+      "type": "municipality",
+      "slug": "linapacan--palawan",
+      "contacts": []
+    },
+    "1705314000": {
+      "psgc": "1705314000",
+      "name": "Magsaysay",
+      "type": "municipality",
+      "slug": "magsaysay--palawan",
+      "contacts": []
+    },
+    "1705315000": {
+      "psgc": "1705315000",
+      "name": "Narra",
+      "type": "municipality",
+      "slug": "narra--palawan",
+      "contacts": []
+    },
+    "1705317000": {
+      "psgc": "1705317000",
+      "name": "Quezon",
+      "type": "municipality",
+      "slug": "quezon--palawan",
+      "contacts": []
+    },
+    "1705318000": {
+      "psgc": "1705318000",
+      "name": "Roxas",
+      "type": "municipality",
+      "slug": "roxas--palawan",
+      "contacts": []
+    },
+    "1705319000": {
+      "psgc": "1705319000",
+      "name": "San Vicente",
+      "type": "municipality",
+      "slug": "san-vicente--palawan",
+      "contacts": []
+    },
+    "1705320000": {
+      "psgc": "1705320000",
+      "name": "Taytay",
+      "type": "municipality",
+      "slug": "taytay--palawan",
+      "contacts": []
+    },
+    "1705321000": {
+      "psgc": "1705321000",
+      "name": "Kalayaan",
+      "type": "municipality",
+      "slug": "kalayaan--palawan",
+      "contacts": []
+    },
+    "1705322000": {
+      "psgc": "1705322000",
+      "name": "Culion",
+      "type": "municipality",
+      "slug": "culion--palawan",
+      "contacts": []
+    },
+    "1705323000": {
+      "psgc": "1705323000",
+      "name": "Dr. Jose P. Rizal",
+      "type": "municipality",
+      "slug": "dr-jose-p-rizal--palawan",
+      "contacts": []
+    },
+    "1705324000": {
+      "psgc": "1705324000",
+      "name": "Sofronio Española",
+      "type": "municipality",
+      "slug": "sofronio-espanola--palawan",
+      "contacts": []
+    },
+    "1731500000": {
+      "psgc": "1731500000",
+      "name": "City of Puerto Princesa",
+      "type": "huc",
+      "slug": "city-of-puerto-princesa--palawan",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "$schema": "../schemas/hotlines.schema.json",
+  "shardId": "1300000000",
+  "provinceName": "National Capital Region (NCR)",
+  "regionPsgc": "1300000000",
+  "regionName": "National Capital Region (NCR)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1380100000": {
+      "psgc": "1380100000",
+      "name": "City of Caloocan",
+      "type": "huc",
+      "slug": "city-of-caloocan--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1380200000": {
+      "psgc": "1380200000",
+      "name": "City of Las Piñas",
+      "type": "huc",
+      "slug": "city-of-las-pinas--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1380300000": {
+      "psgc": "1380300000",
+      "name": "City of Makati",
+      "type": "huc",
+      "slug": "city-of-makati--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": [
+        {
+          "id": "lgu-13803-makati-c3",
+          "agency": "Makati Command, Control, and Communication (C3)",
+          "category": "drrmo",
+          "coverage_note": "Makati City 24/7 emergency rescue and disaster operations.",
+          "numbers": [
+            {
+              "display": "168",
+              "dial": "168",
+              "type": "short_code",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Makati C3 emergency hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.makati.gov.ph/"
+            }
+          ]
+        }
+      ]
+    },
+    "1380400000": {
+      "psgc": "1380400000",
+      "name": "City of Malabon",
+      "type": "huc",
+      "slug": "city-of-malabon--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1380500000": {
+      "psgc": "1380500000",
+      "name": "City of Mandaluyong",
+      "type": "huc",
+      "slug": "city-of-mandaluyong--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1380600000": {
+      "psgc": "1380600000",
+      "name": "City of Manila",
+      "type": "huc",
+      "slug": "city-of-manila--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1380700000": {
+      "psgc": "1380700000",
+      "name": "City of Marikina",
+      "type": "huc",
+      "slug": "city-of-marikina--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": [
+        {
+          "id": "lgu-13807-marikina-rescue-161",
+          "agency": "Marikina Rescue 161 (MCDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Marikina City disaster response, ambulance, and emergency rescue.",
+          "numbers": [
+            {
+              "display": "161",
+              "dial": "161",
+              "type": "short_code",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Marikina Rescue 161 hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.marikina.gov.ph/"
+            }
+          ]
+        }
+      ]
+    },
+    "1380800000": {
+      "psgc": "1380800000",
+      "name": "City of Muntinlupa",
+      "type": "huc",
+      "slug": "city-of-muntinlupa--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1380900000": {
+      "psgc": "1380900000",
+      "name": "City of Navotas",
+      "type": "huc",
+      "slug": "city-of-navotas--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1381000000": {
+      "psgc": "1381000000",
+      "name": "City of Parañaque",
+      "type": "huc",
+      "slug": "city-of-paranaque--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1381100000": {
+      "psgc": "1381100000",
+      "name": "Pasay City",
+      "type": "huc",
+      "slug": "pasay-city--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1381200000": {
+      "psgc": "1381200000",
+      "name": "City of Pasig",
+      "type": "huc",
+      "slug": "city-of-pasig--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": [
+        {
+          "id": "lgu-13812-pasig-command",
+          "agency": "Pasig City Command Center / DRRMO",
+          "category": "drrmo",
+          "coverage_note": "Pasig City 24/7 emergency dispatch and rescue hotline.",
+          "numbers": [
+            {
+              "display": "(02) 8643-0000",
+              "dial": "+63286430000",
+              "type": "landline",
+              "carrier": "pldt",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Pasig City emergency hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pasigcity.gov.ph/"
+            }
+          ]
+        }
+      ]
+    },
+    "1381300000": {
+      "psgc": "1381300000",
+      "name": "Quezon City",
+      "type": "huc",
+      "slug": "quezon-city--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": [
+        {
+          "id": "lgu-13813-qc-helpline-122",
+          "agency": "Quezon City Helpline 122 / QCDRRMO",
+          "category": "drrmo",
+          "coverage_note": "Quezon City 24/7 emergency dispatch and city assistance helpline.",
+          "numbers": [
+            {
+              "display": "122",
+              "dial": "122",
+              "type": "short_code",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "QC Helpline 122",
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/"
+            }
+          ]
+        }
+      ]
+    },
+    "1381400000": {
+      "psgc": "1381400000",
+      "name": "City of San Juan",
+      "type": "huc",
+      "slug": "city-of-san-juan--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1381500000": {
+      "psgc": "1381500000",
+      "name": "City of Taguig",
+      "type": "huc",
+      "slug": "city-of-taguig--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1381600000": {
+      "psgc": "1381600000",
+      "name": "City of Valenzuela",
+      "type": "huc",
+      "slug": "city-of-valenzuela--metropolitan-manila",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1381701000": {
+      "psgc": "1381701000",
+      "name": "Pateros",
+      "type": "municipality",
+      "slug": "pateros--national-capital-region-ncr",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

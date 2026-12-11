@@ -1,0 +1,122 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0205000000",
+  "provinceName": "Nueva Vizcaya",
+  "regionPsgc": "0200000000",
+  "regionName": "Region II (Cagayan Valley)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0205000000": {
+      "psgc": "0205000000",
+      "name": "Nueva Vizcaya",
+      "type": "province",
+      "slug": "nueva-vizcaya",
+      "contacts": []
+    },
+    "0205001000": {
+      "psgc": "0205001000",
+      "name": "Ambaguio",
+      "type": "municipality",
+      "slug": "ambaguio--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205002000": {
+      "psgc": "0205002000",
+      "name": "Aritao",
+      "type": "municipality",
+      "slug": "aritao--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205003000": {
+      "psgc": "0205003000",
+      "name": "Bagabag",
+      "type": "municipality",
+      "slug": "bagabag--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205004000": {
+      "psgc": "0205004000",
+      "name": "Bambang",
+      "type": "municipality",
+      "slug": "bambang--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205005000": {
+      "psgc": "0205005000",
+      "name": "Bayombong",
+      "type": "municipality",
+      "slug": "bayombong--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205006000": {
+      "psgc": "0205006000",
+      "name": "Diadi",
+      "type": "municipality",
+      "slug": "diadi--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205007000": {
+      "psgc": "0205007000",
+      "name": "Dupax del Norte",
+      "type": "municipality",
+      "slug": "dupax-del-norte--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205008000": {
+      "psgc": "0205008000",
+      "name": "Dupax del Sur",
+      "type": "municipality",
+      "slug": "dupax-del-sur--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205009000": {
+      "psgc": "0205009000",
+      "name": "Kasibu",
+      "type": "municipality",
+      "slug": "kasibu--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205010000": {
+      "psgc": "0205010000",
+      "name": "Kayapa",
+      "type": "municipality",
+      "slug": "kayapa--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205011000": {
+      "psgc": "0205011000",
+      "name": "Quezon",
+      "type": "municipality",
+      "slug": "quezon--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205012000": {
+      "psgc": "0205012000",
+      "name": "Santa Fe",
+      "type": "municipality",
+      "slug": "santa-fe--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205013000": {
+      "psgc": "0205013000",
+      "name": "Solano",
+      "type": "municipality",
+      "slug": "solano--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205014000": {
+      "psgc": "0205014000",
+      "name": "Villaverde",
+      "type": "municipality",
+      "slug": "villaverde--nueva-vizcaya",
+      "contacts": []
+    },
+    "0205015000": {
+      "psgc": "0205015000",
+      "name": "Alfonso Castaneda",
+      "type": "municipality",
+      "slug": "alfonso-castaneda--nueva-vizcaya",
+      "contacts": []
+    }
+  }
+}

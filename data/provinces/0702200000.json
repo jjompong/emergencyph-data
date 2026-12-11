@@ -1,0 +1,423 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0702200000",
+  "provinceName": "Cebu",
+  "regionPsgc": "0700000000",
+  "regionName": "Region VII (Central Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0702200000": {
+      "psgc": "0702200000",
+      "name": "Cebu",
+      "type": "province",
+      "slug": "cebu",
+      "contacts": []
+    },
+    "0702201000": {
+      "psgc": "0702201000",
+      "name": "Alcantara",
+      "type": "municipality",
+      "slug": "alcantara--cebu",
+      "contacts": []
+    },
+    "0702202000": {
+      "psgc": "0702202000",
+      "name": "Alcoy",
+      "type": "municipality",
+      "slug": "alcoy--cebu",
+      "contacts": []
+    },
+    "0702203000": {
+      "psgc": "0702203000",
+      "name": "Alegria",
+      "type": "municipality",
+      "slug": "alegria--cebu",
+      "contacts": []
+    },
+    "0702204000": {
+      "psgc": "0702204000",
+      "name": "Aloguinsan",
+      "type": "municipality",
+      "slug": "aloguinsan--cebu",
+      "contacts": []
+    },
+    "0702205000": {
+      "psgc": "0702205000",
+      "name": "Argao",
+      "type": "municipality",
+      "slug": "argao--cebu",
+      "contacts": []
+    },
+    "0702206000": {
+      "psgc": "0702206000",
+      "name": "Asturias",
+      "type": "municipality",
+      "slug": "asturias--cebu",
+      "contacts": []
+    },
+    "0702207000": {
+      "psgc": "0702207000",
+      "name": "Badian",
+      "type": "municipality",
+      "slug": "badian--cebu",
+      "contacts": []
+    },
+    "0702208000": {
+      "psgc": "0702208000",
+      "name": "Balamban",
+      "type": "municipality",
+      "slug": "balamban--cebu",
+      "contacts": []
+    },
+    "0702209000": {
+      "psgc": "0702209000",
+      "name": "Bantayan",
+      "type": "municipality",
+      "slug": "bantayan--cebu",
+      "contacts": []
+    },
+    "0702210000": {
+      "psgc": "0702210000",
+      "name": "Barili",
+      "type": "municipality",
+      "slug": "barili--cebu",
+      "contacts": []
+    },
+    "0702211000": {
+      "psgc": "0702211000",
+      "name": "City of Bogo",
+      "type": "city",
+      "slug": "city-of-bogo--cebu",
+      "contacts": []
+    },
+    "0702212000": {
+      "psgc": "0702212000",
+      "name": "Boljoon",
+      "type": "municipality",
+      "slug": "boljoon--cebu",
+      "contacts": []
+    },
+    "0702213000": {
+      "psgc": "0702213000",
+      "name": "Borbon",
+      "type": "municipality",
+      "slug": "borbon--cebu",
+      "contacts": []
+    },
+    "0702214000": {
+      "psgc": "0702214000",
+      "name": "City of Carcar",
+      "type": "city",
+      "slug": "city-of-carcar--cebu",
+      "contacts": []
+    },
+    "0702215000": {
+      "psgc": "0702215000",
+      "name": "Carmen",
+      "type": "municipality",
+      "slug": "carmen--cebu",
+      "contacts": []
+    },
+    "0702216000": {
+      "psgc": "0702216000",
+      "name": "Catmon",
+      "type": "municipality",
+      "slug": "catmon--cebu",
+      "contacts": []
+    },
+    "0702218000": {
+      "psgc": "0702218000",
+      "name": "Compostela",
+      "type": "municipality",
+      "slug": "compostela--cebu",
+      "contacts": []
+    },
+    "0702219000": {
+      "psgc": "0702219000",
+      "name": "Consolacion",
+      "type": "municipality",
+      "slug": "consolacion--cebu",
+      "contacts": []
+    },
+    "0702220000": {
+      "psgc": "0702220000",
+      "name": "Cordova",
+      "type": "municipality",
+      "slug": "cordova--cebu",
+      "contacts": []
+    },
+    "0702221000": {
+      "psgc": "0702221000",
+      "name": "Daanbantayan",
+      "type": "municipality",
+      "slug": "daanbantayan--cebu",
+      "contacts": []
+    },
+    "0702222000": {
+      "psgc": "0702222000",
+      "name": "Dalaguete",
+      "type": "municipality",
+      "slug": "dalaguete--cebu",
+      "contacts": []
+    },
+    "0702223000": {
+      "psgc": "0702223000",
+      "name": "Danao City",
+      "type": "city",
+      "slug": "danao-city--cebu",
+      "contacts": []
+    },
+    "0702224000": {
+      "psgc": "0702224000",
+      "name": "Dumanjug",
+      "type": "municipality",
+      "slug": "dumanjug--cebu",
+      "contacts": []
+    },
+    "0702225000": {
+      "psgc": "0702225000",
+      "name": "Ginatilan",
+      "type": "municipality",
+      "slug": "ginatilan--cebu",
+      "contacts": []
+    },
+    "0702227000": {
+      "psgc": "0702227000",
+      "name": "Liloan",
+      "type": "municipality",
+      "slug": "liloan--cebu",
+      "contacts": []
+    },
+    "0702228000": {
+      "psgc": "0702228000",
+      "name": "Madridejos",
+      "type": "municipality",
+      "slug": "madridejos--cebu",
+      "contacts": []
+    },
+    "0702229000": {
+      "psgc": "0702229000",
+      "name": "Malabuyoc",
+      "type": "municipality",
+      "slug": "malabuyoc--cebu",
+      "contacts": []
+    },
+    "0702231000": {
+      "psgc": "0702231000",
+      "name": "Medellin",
+      "type": "municipality",
+      "slug": "medellin--cebu",
+      "contacts": []
+    },
+    "0702232000": {
+      "psgc": "0702232000",
+      "name": "Minglanilla",
+      "type": "municipality",
+      "slug": "minglanilla--cebu",
+      "contacts": []
+    },
+    "0702233000": {
+      "psgc": "0702233000",
+      "name": "Moalboal",
+      "type": "municipality",
+      "slug": "moalboal--cebu",
+      "contacts": []
+    },
+    "0702234000": {
+      "psgc": "0702234000",
+      "name": "City of Naga",
+      "type": "city",
+      "slug": "city-of-naga--cebu",
+      "contacts": []
+    },
+    "0702235000": {
+      "psgc": "0702235000",
+      "name": "Oslob",
+      "type": "municipality",
+      "slug": "oslob--cebu",
+      "contacts": []
+    },
+    "0702236000": {
+      "psgc": "0702236000",
+      "name": "Pilar",
+      "type": "municipality",
+      "slug": "pilar--cebu",
+      "contacts": []
+    },
+    "0702237000": {
+      "psgc": "0702237000",
+      "name": "Pinamungajan",
+      "type": "municipality",
+      "slug": "pinamungajan--cebu",
+      "contacts": []
+    },
+    "0702238000": {
+      "psgc": "0702238000",
+      "name": "Poro",
+      "type": "municipality",
+      "slug": "poro--cebu",
+      "contacts": []
+    },
+    "0702239000": {
+      "psgc": "0702239000",
+      "name": "Ronda",
+      "type": "municipality",
+      "slug": "ronda--cebu",
+      "contacts": []
+    },
+    "0702240000": {
+      "psgc": "0702240000",
+      "name": "Samboan",
+      "type": "municipality",
+      "slug": "samboan--cebu",
+      "contacts": []
+    },
+    "0702241000": {
+      "psgc": "0702241000",
+      "name": "San Fernando",
+      "type": "municipality",
+      "slug": "san-fernando--cebu",
+      "contacts": []
+    },
+    "0702242000": {
+      "psgc": "0702242000",
+      "name": "San Francisco",
+      "type": "municipality",
+      "slug": "san-francisco--cebu",
+      "contacts": []
+    },
+    "0702243000": {
+      "psgc": "0702243000",
+      "name": "San Remigio",
+      "type": "municipality",
+      "slug": "san-remigio--cebu",
+      "contacts": []
+    },
+    "0702244000": {
+      "psgc": "0702244000",
+      "name": "Santa Fe",
+      "type": "municipality",
+      "slug": "santa-fe--cebu",
+      "contacts": []
+    },
+    "0702245000": {
+      "psgc": "0702245000",
+      "name": "Santander",
+      "type": "municipality",
+      "slug": "santander--cebu",
+      "contacts": []
+    },
+    "0702246000": {
+      "psgc": "0702246000",
+      "name": "Sibonga",
+      "type": "municipality",
+      "slug": "sibonga--cebu",
+      "contacts": []
+    },
+    "0702247000": {
+      "psgc": "0702247000",
+      "name": "Sogod",
+      "type": "municipality",
+      "slug": "sogod--cebu",
+      "contacts": []
+    },
+    "0702248000": {
+      "psgc": "0702248000",
+      "name": "Tabogon",
+      "type": "municipality",
+      "slug": "tabogon--cebu",
+      "contacts": []
+    },
+    "0702249000": {
+      "psgc": "0702249000",
+      "name": "Tabuelan",
+      "type": "municipality",
+      "slug": "tabuelan--cebu",
+      "contacts": []
+    },
+    "0702250000": {
+      "psgc": "0702250000",
+      "name": "City of Talisay",
+      "type": "city",
+      "slug": "city-of-talisay--cebu",
+      "contacts": []
+    },
+    "0702251000": {
+      "psgc": "0702251000",
+      "name": "City of Toledo",
+      "type": "city",
+      "slug": "city-of-toledo--cebu",
+      "contacts": []
+    },
+    "0702252000": {
+      "psgc": "0702252000",
+      "name": "Tuburan",
+      "type": "municipality",
+      "slug": "tuburan--cebu",
+      "contacts": []
+    },
+    "0702253000": {
+      "psgc": "0702253000",
+      "name": "Tudela",
+      "type": "municipality",
+      "slug": "tudela--cebu",
+      "contacts": []
+    },
+    "0730600000": {
+      "psgc": "0730600000",
+      "name": "City of Cebu",
+      "type": "huc",
+      "slug": "city-of-cebu--cebu",
+      "skipProvinceFallback": true,
+      "contacts": [
+        {
+          "id": "lgu-07306-cebu-city-drrmo",
+          "agency": "Cebu City Disaster Risk Reduction and Management Office (CCDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Cebu City 24/7 emergency response and rescue command center.",
+          "numbers": [
+            {
+              "display": "166",
+              "dial": "166",
+              "type": "short_code",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Cebu City emergency response short code",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.cebucity.gov.ph/"
+            },
+            {
+              "display": "(032) 262-1424",
+              "dial": "+63322621424",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.cebucity.gov.ph/"
+            }
+          ]
+        }
+      ]
+    },
+    "0731100000": {
+      "psgc": "0731100000",
+      "name": "City of Lapu-Lapu",
+      "type": "huc",
+      "slug": "city-of-lapu-lapu--cebu",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "0731300000": {
+      "psgc": "0731300000",
+      "name": "City of Mandaue",
+      "type": "huc",
+      "slug": "city-of-mandaue--cebu",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1908800000",
+  "provinceName": "Maguindanao del Sur",
+  "regionPsgc": "1900000000",
+  "regionName": "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1908800000": {
+      "psgc": "1908800000",
+      "name": "Maguindanao del Sur",
+      "type": "province",
+      "slug": "maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908801000": {
+      "psgc": "1908801000",
+      "name": "Ampatuan",
+      "type": "municipality",
+      "slug": "ampatuan--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908802000": {
+      "psgc": "1908802000",
+      "name": "Buluan",
+      "type": "municipality",
+      "slug": "buluan--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908803000": {
+      "psgc": "1908803000",
+      "name": "Datu Abdullah Sangki",
+      "type": "municipality",
+      "slug": "datu-abdullah-sangki--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908804000": {
+      "psgc": "1908804000",
+      "name": "Datu Anggal Midtimbang",
+      "type": "municipality",
+      "slug": "datu-anggal-midtimbang--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908805000": {
+      "psgc": "1908805000",
+      "name": "Datu Hoffer Ampatuan",
+      "type": "municipality",
+      "slug": "datu-hoffer-ampatuan--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908806000": {
+      "psgc": "1908806000",
+      "name": "Datu Paglas",
+      "type": "municipality",
+      "slug": "datu-paglas--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908807000": {
+      "psgc": "1908807000",
+      "name": "Datu Piang",
+      "type": "municipality",
+      "slug": "datu-piang--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908808000": {
+      "psgc": "1908808000",
+      "name": "Datu Salibo",
+      "type": "municipality",
+      "slug": "datu-salibo--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908809000": {
+      "psgc": "1908809000",
+      "name": "Datu Saudi Ampatuan",
+      "type": "municipality",
+      "slug": "datu-saudi-ampatuan--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908810000": {
+      "psgc": "1908810000",
+      "name": "Datu Unsay",
+      "type": "municipality",
+      "slug": "datu-unsay--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908811000": {
+      "psgc": "1908811000",
+      "name": "Gen. S.K. Pendatun",
+      "type": "municipality",
+      "slug": "gen-s-k-pendatun--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908812000": {
+      "psgc": "1908812000",
+      "name": "Guindulungan",
+      "type": "municipality",
+      "slug": "guindulungan--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908813000": {
+      "psgc": "1908813000",
+      "name": "Mamasapano",
+      "type": "municipality",
+      "slug": "mamasapano--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908814000": {
+      "psgc": "1908814000",
+      "name": "Mangudadatu",
+      "type": "municipality",
+      "slug": "mangudadatu--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908815000": {
+      "psgc": "1908815000",
+      "name": "Pagagawan",
+      "type": "municipality",
+      "slug": "pagagawan--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908816000": {
+      "psgc": "1908816000",
+      "name": "Pagalungan",
+      "type": "municipality",
+      "slug": "pagalungan--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908817000": {
+      "psgc": "1908817000",
+      "name": "Paglat",
+      "type": "municipality",
+      "slug": "paglat--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908818000": {
+      "psgc": "1908818000",
+      "name": "Pandag",
+      "type": "municipality",
+      "slug": "pandag--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908819000": {
+      "psgc": "1908819000",
+      "name": "Rajah Buayan",
+      "type": "municipality",
+      "slug": "rajah-buayan--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908820000": {
+      "psgc": "1908820000",
+      "name": "Shariff Aguak",
+      "type": "municipality",
+      "slug": "shariff-aguak--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908821000": {
+      "psgc": "1908821000",
+      "name": "Shariff Saydona Mustapha",
+      "type": "municipality",
+      "slug": "shariff-saydona-mustapha--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908822000": {
+      "psgc": "1908822000",
+      "name": "South Upi",
+      "type": "municipality",
+      "slug": "south-upi--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908823000": {
+      "psgc": "1908823000",
+      "name": "Sultan Sa Barongis",
+      "type": "municipality",
+      "slug": "sultan-sa-barongis--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1908824000": {
+      "psgc": "1908824000",
+      "name": "Talayan",
+      "type": "municipality",
+      "slug": "talayan--maguindanao-del-sur",
+      "contacts": []
+    },
+    "1999901000": {
+      "psgc": "1999901000",
+      "name": "Kapalawan",
+      "type": "municipality",
+      "slug": "kapalawan--bangsamoro-autonomous-region-in-muslim-mindanao-barmm",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1999902000": {
+      "psgc": "1999902000",
+      "name": "Old Kaabakan",
+      "type": "municipality",
+      "slug": "old-kaabakan--bangsamoro-autonomous-region-in-muslim-mindanao-barmm",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1999903000": {
+      "psgc": "1999903000",
+      "name": "Kadayangan",
+      "type": "municipality",
+      "slug": "kadayangan--bangsamoro-autonomous-region-in-muslim-mindanao-barmm",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1999904000": {
+      "psgc": "1999904000",
+      "name": "Nabalawag",
+      "type": "municipality",
+      "slug": "nabalawag--bangsamoro-autonomous-region-in-muslim-mindanao-barmm",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1999905000": {
+      "psgc": "1999905000",
+      "name": "Pahamuddin",
+      "type": "municipality",
+      "slug": "pahamuddin--bangsamoro-autonomous-region-in-muslim-mindanao-barmm",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1999906000": {
+      "psgc": "1999906000",
+      "name": "Malidegao",
+      "type": "municipality",
+      "slug": "malidegao--bangsamoro-autonomous-region-in-muslim-mindanao-barmm",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1999907000": {
+      "psgc": "1999907000",
+      "name": "Ligawasan",
+      "type": "municipality",
+      "slug": "ligawasan--bangsamoro-autonomous-region-in-muslim-mindanao-barmm",
+      "skipProvinceFallback": true,
+      "contacts": []
+    },
+    "1999908000": {
+      "psgc": "1999908000",
+      "name": "Tugunan",
+      "type": "municipality",
+      "slug": "tugunan--bangsamoro-autonomous-region-in-muslim-mindanao-barmm",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

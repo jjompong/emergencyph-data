@@ -1,0 +1,101 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0501600000",
+  "provinceName": "Camarines Norte",
+  "regionPsgc": "0500000000",
+  "regionName": "Region V (Bicol Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0501600000": {
+      "psgc": "0501600000",
+      "name": "Camarines Norte",
+      "type": "province",
+      "slug": "camarines-norte",
+      "contacts": []
+    },
+    "0501601000": {
+      "psgc": "0501601000",
+      "name": "Basud",
+      "type": "municipality",
+      "slug": "basud--camarines-norte",
+      "contacts": []
+    },
+    "0501602000": {
+      "psgc": "0501602000",
+      "name": "Capalonga",
+      "type": "municipality",
+      "slug": "capalonga--camarines-norte",
+      "contacts": []
+    },
+    "0501603000": {
+      "psgc": "0501603000",
+      "name": "Daet",
+      "type": "municipality",
+      "slug": "daet--camarines-norte",
+      "contacts": []
+    },
+    "0501604000": {
+      "psgc": "0501604000",
+      "name": "San Lorenzo Ruiz",
+      "type": "municipality",
+      "slug": "san-lorenzo-ruiz--camarines-norte",
+      "contacts": []
+    },
+    "0501605000": {
+      "psgc": "0501605000",
+      "name": "Jose Panganiban",
+      "type": "municipality",
+      "slug": "jose-panganiban--camarines-norte",
+      "contacts": []
+    },
+    "0501606000": {
+      "psgc": "0501606000",
+      "name": "Labo",
+      "type": "municipality",
+      "slug": "labo--camarines-norte",
+      "contacts": []
+    },
+    "0501607000": {
+      "psgc": "0501607000",
+      "name": "Mercedes",
+      "type": "municipality",
+      "slug": "mercedes--camarines-norte",
+      "contacts": []
+    },
+    "0501608000": {
+      "psgc": "0501608000",
+      "name": "Paracale",
+      "type": "municipality",
+      "slug": "paracale--camarines-norte",
+      "contacts": []
+    },
+    "0501609000": {
+      "psgc": "0501609000",
+      "name": "San Vicente",
+      "type": "municipality",
+      "slug": "san-vicente--camarines-norte",
+      "contacts": []
+    },
+    "0501610000": {
+      "psgc": "0501610000",
+      "name": "Santa Elena",
+      "type": "municipality",
+      "slug": "santa-elena--camarines-norte",
+      "contacts": []
+    },
+    "0501611000": {
+      "psgc": "0501611000",
+      "name": "Talisay",
+      "type": "municipality",
+      "slug": "talisay--camarines-norte",
+      "contacts": []
+    },
+    "0501612000": {
+      "psgc": "0501612000",
+      "name": "Vinzons",
+      "type": "municipality",
+      "slug": "vinzons--camarines-norte",
+      "contacts": []
+    }
+  }
+}

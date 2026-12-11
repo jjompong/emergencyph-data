@@ -1,0 +1,214 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0907300000",
+  "provinceName": "Zamboanga del Sur",
+  "regionPsgc": "0900000000",
+  "regionName": "Region IX (Zamboanga Peninsula)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0907300000": {
+      "psgc": "0907300000",
+      "name": "Zamboanga del Sur",
+      "type": "province",
+      "slug": "zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907302000": {
+      "psgc": "0907302000",
+      "name": "Aurora",
+      "type": "municipality",
+      "slug": "aurora--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907303000": {
+      "psgc": "0907303000",
+      "name": "Bayog",
+      "type": "municipality",
+      "slug": "bayog--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907305000": {
+      "psgc": "0907305000",
+      "name": "Dimataling",
+      "type": "municipality",
+      "slug": "dimataling--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907306000": {
+      "psgc": "0907306000",
+      "name": "Dinas",
+      "type": "municipality",
+      "slug": "dinas--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907307000": {
+      "psgc": "0907307000",
+      "name": "Dumalinao",
+      "type": "municipality",
+      "slug": "dumalinao--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907308000": {
+      "psgc": "0907308000",
+      "name": "Dumingag",
+      "type": "municipality",
+      "slug": "dumingag--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907311000": {
+      "psgc": "0907311000",
+      "name": "Kumalarang",
+      "type": "municipality",
+      "slug": "kumalarang--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907312000": {
+      "psgc": "0907312000",
+      "name": "Labangan",
+      "type": "municipality",
+      "slug": "labangan--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907313000": {
+      "psgc": "0907313000",
+      "name": "Lapuyan",
+      "type": "municipality",
+      "slug": "lapuyan--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907315000": {
+      "psgc": "0907315000",
+      "name": "Mahayag",
+      "type": "municipality",
+      "slug": "mahayag--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907317000": {
+      "psgc": "0907317000",
+      "name": "Margosatubig",
+      "type": "municipality",
+      "slug": "margosatubig--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907318000": {
+      "psgc": "0907318000",
+      "name": "Midsalip",
+      "type": "municipality",
+      "slug": "midsalip--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907319000": {
+      "psgc": "0907319000",
+      "name": "Molave",
+      "type": "municipality",
+      "slug": "molave--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907322000": {
+      "psgc": "0907322000",
+      "name": "City of Pagadian",
+      "type": "city",
+      "slug": "city-of-pagadian--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907323000": {
+      "psgc": "0907323000",
+      "name": "Ramon Magsaysay",
+      "type": "municipality",
+      "slug": "ramon-magsaysay--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907324000": {
+      "psgc": "0907324000",
+      "name": "San Miguel",
+      "type": "municipality",
+      "slug": "san-miguel--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907325000": {
+      "psgc": "0907325000",
+      "name": "San Pablo",
+      "type": "municipality",
+      "slug": "san-pablo--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907327000": {
+      "psgc": "0907327000",
+      "name": "Tabina",
+      "type": "municipality",
+      "slug": "tabina--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907328000": {
+      "psgc": "0907328000",
+      "name": "Tambulig",
+      "type": "municipality",
+      "slug": "tambulig--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907330000": {
+      "psgc": "0907330000",
+      "name": "Tukuran",
+      "type": "municipality",
+      "slug": "tukuran--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907333000": {
+      "psgc": "0907333000",
+      "name": "Lakewood",
+      "type": "municipality",
+      "slug": "lakewood--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907337000": {
+      "psgc": "0907337000",
+      "name": "Josefina",
+      "type": "municipality",
+      "slug": "josefina--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907338000": {
+      "psgc": "0907338000",
+      "name": "Pitogo",
+      "type": "municipality",
+      "slug": "pitogo--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907340000": {
+      "psgc": "0907340000",
+      "name": "Sominot",
+      "type": "municipality",
+      "slug": "sominot--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907341000": {
+      "psgc": "0907341000",
+      "name": "Vincenzo A. Sagun",
+      "type": "municipality",
+      "slug": "vincenzo-a-sagun--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907343000": {
+      "psgc": "0907343000",
+      "name": "Guipos",
+      "type": "municipality",
+      "slug": "guipos--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0907344000": {
+      "psgc": "0907344000",
+      "name": "Tigbao",
+      "type": "municipality",
+      "slug": "tigbao--zamboanga-del-sur",
+      "contacts": []
+    },
+    "0931700000": {
+      "psgc": "0931700000",
+      "name": "City of Zamboanga",
+      "type": "huc",
+      "slug": "city-of-zamboanga--zamboanga-del-sur",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

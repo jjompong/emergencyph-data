@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0200900000",
+  "provinceName": "Batanes",
+  "regionPsgc": "0200000000",
+  "regionName": "Region II (Cagayan Valley)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0200900000": {
+      "psgc": "0200900000",
+      "name": "Batanes",
+      "type": "province",
+      "slug": "batanes",
+      "contacts": []
+    },
+    "0200901000": {
+      "psgc": "0200901000",
+      "name": "Basco",
+      "type": "municipality",
+      "slug": "basco--batanes",
+      "contacts": []
+    },
+    "0200902000": {
+      "psgc": "0200902000",
+      "name": "Itbayat",
+      "type": "municipality",
+      "slug": "itbayat--batanes",
+      "contacts": []
+    },
+    "0200903000": {
+      "psgc": "0200903000",
+      "name": "Ivana",
+      "type": "municipality",
+      "slug": "ivana--batanes",
+      "contacts": []
+    },
+    "0200904000": {
+      "psgc": "0200904000",
+      "name": "Mahatao",
+      "type": "municipality",
+      "slug": "mahatao--batanes",
+      "contacts": []
+    },
+    "0200905000": {
+      "psgc": "0200905000",
+      "name": "Sabtang",
+      "type": "municipality",
+      "slug": "sabtang--batanes",
+      "contacts": []
+    },
+    "0200906000": {
+      "psgc": "0200906000",
+      "name": "Uyugan",
+      "type": "municipality",
+      "slug": "uyugan--batanes",
+      "contacts": []
+    }
+  }
+}

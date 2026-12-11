@@ -1,0 +1,178 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0402100000",
+  "provinceName": "Cavite",
+  "regionPsgc": "0400000000",
+  "regionName": "Region IV-A (CALABARZON)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0402100000": {
+      "psgc": "0402100000",
+      "name": "Cavite",
+      "type": "province",
+      "slug": "cavite",
+      "contacts": []
+    },
+    "0402101000": {
+      "psgc": "0402101000",
+      "name": "Alfonso",
+      "type": "municipality",
+      "slug": "alfonso--cavite",
+      "contacts": []
+    },
+    "0402102000": {
+      "psgc": "0402102000",
+      "name": "Amadeo",
+      "type": "municipality",
+      "slug": "amadeo--cavite",
+      "contacts": []
+    },
+    "0402103000": {
+      "psgc": "0402103000",
+      "name": "City of Bacoor",
+      "type": "city",
+      "slug": "city-of-bacoor--cavite",
+      "contacts": []
+    },
+    "0402104000": {
+      "psgc": "0402104000",
+      "name": "City of Carmona",
+      "type": "city",
+      "slug": "city-of-carmona--cavite",
+      "contacts": []
+    },
+    "0402105000": {
+      "psgc": "0402105000",
+      "name": "City of Cavite",
+      "type": "city",
+      "slug": "city-of-cavite--cavite",
+      "contacts": []
+    },
+    "0402106000": {
+      "psgc": "0402106000",
+      "name": "City of Dasmariñas",
+      "type": "city",
+      "slug": "city-of-dasmarinas--cavite",
+      "contacts": []
+    },
+    "0402107000": {
+      "psgc": "0402107000",
+      "name": "General Emilio Aguinaldo",
+      "type": "municipality",
+      "slug": "general-emilio-aguinaldo--cavite",
+      "contacts": []
+    },
+    "0402108000": {
+      "psgc": "0402108000",
+      "name": "City of General Trias",
+      "type": "city",
+      "slug": "city-of-general-trias--cavite",
+      "contacts": []
+    },
+    "0402109000": {
+      "psgc": "0402109000",
+      "name": "City of Imus",
+      "type": "city",
+      "slug": "city-of-imus--cavite",
+      "contacts": []
+    },
+    "0402110000": {
+      "psgc": "0402110000",
+      "name": "Indang",
+      "type": "municipality",
+      "slug": "indang--cavite",
+      "contacts": []
+    },
+    "0402111000": {
+      "psgc": "0402111000",
+      "name": "Kawit",
+      "type": "municipality",
+      "slug": "kawit--cavite",
+      "contacts": []
+    },
+    "0402112000": {
+      "psgc": "0402112000",
+      "name": "Magallanes",
+      "type": "municipality",
+      "slug": "magallanes--cavite",
+      "contacts": []
+    },
+    "0402113000": {
+      "psgc": "0402113000",
+      "name": "Maragondon",
+      "type": "municipality",
+      "slug": "maragondon--cavite",
+      "contacts": []
+    },
+    "0402114000": {
+      "psgc": "0402114000",
+      "name": "Mendez",
+      "type": "municipality",
+      "slug": "mendez--cavite",
+      "contacts": []
+    },
+    "0402115000": {
+      "psgc": "0402115000",
+      "name": "Naic",
+      "type": "municipality",
+      "slug": "naic--cavite",
+      "contacts": []
+    },
+    "0402116000": {
+      "psgc": "0402116000",
+      "name": "Noveleta",
+      "type": "municipality",
+      "slug": "noveleta--cavite",
+      "contacts": []
+    },
+    "0402117000": {
+      "psgc": "0402117000",
+      "name": "Rosario",
+      "type": "municipality",
+      "slug": "rosario--cavite",
+      "contacts": []
+    },
+    "0402118000": {
+      "psgc": "0402118000",
+      "name": "Silang",
+      "type": "municipality",
+      "slug": "silang--cavite",
+      "contacts": []
+    },
+    "0402119000": {
+      "psgc": "0402119000",
+      "name": "City of Tagaytay",
+      "type": "city",
+      "slug": "city-of-tagaytay--cavite",
+      "contacts": []
+    },
+    "0402120000": {
+      "psgc": "0402120000",
+      "name": "Tanza",
+      "type": "municipality",
+      "slug": "tanza--cavite",
+      "contacts": []
+    },
+    "0402121000": {
+      "psgc": "0402121000",
+      "name": "Ternate",
+      "type": "municipality",
+      "slug": "ternate--cavite",
+      "contacts": []
+    },
+    "0402122000": {
+      "psgc": "0402122000",
+      "name": "City of Trece Martires",
+      "type": "city",
+      "slug": "city-of-trece-martires--cavite",
+      "contacts": []
+    },
+    "0402123000": {
+      "psgc": "0402123000",
+      "name": "Gen. Mariano Alvarez",
+      "type": "municipality",
+      "slug": "gen-mariano-alvarez--cavite",
+      "contacts": []
+    }
+  }
+}

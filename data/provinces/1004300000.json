@@ -1,0 +1,200 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1004300000",
+  "provinceName": "Misamis Oriental",
+  "regionPsgc": "1000000000",
+  "regionName": "Region X (Northern Mindanao)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1004300000": {
+      "psgc": "1004300000",
+      "name": "Misamis Oriental",
+      "type": "province",
+      "slug": "misamis-oriental",
+      "contacts": []
+    },
+    "1004301000": {
+      "psgc": "1004301000",
+      "name": "Alubijid",
+      "type": "municipality",
+      "slug": "alubijid--misamis-oriental",
+      "contacts": []
+    },
+    "1004302000": {
+      "psgc": "1004302000",
+      "name": "Balingasag",
+      "type": "municipality",
+      "slug": "balingasag--misamis-oriental",
+      "contacts": []
+    },
+    "1004303000": {
+      "psgc": "1004303000",
+      "name": "Balingoan",
+      "type": "municipality",
+      "slug": "balingoan--misamis-oriental",
+      "contacts": []
+    },
+    "1004304000": {
+      "psgc": "1004304000",
+      "name": "Binuangan",
+      "type": "municipality",
+      "slug": "binuangan--misamis-oriental",
+      "contacts": []
+    },
+    "1004306000": {
+      "psgc": "1004306000",
+      "name": "Claveria",
+      "type": "municipality",
+      "slug": "claveria--misamis-oriental",
+      "contacts": []
+    },
+    "1004307000": {
+      "psgc": "1004307000",
+      "name": "City of El Salvador",
+      "type": "city",
+      "slug": "city-of-el-salvador--misamis-oriental",
+      "contacts": []
+    },
+    "1004308000": {
+      "psgc": "1004308000",
+      "name": "City of Gingoog",
+      "type": "city",
+      "slug": "city-of-gingoog--misamis-oriental",
+      "contacts": []
+    },
+    "1004309000": {
+      "psgc": "1004309000",
+      "name": "Gitagum",
+      "type": "municipality",
+      "slug": "gitagum--misamis-oriental",
+      "contacts": []
+    },
+    "1004310000": {
+      "psgc": "1004310000",
+      "name": "Initao",
+      "type": "municipality",
+      "slug": "initao--misamis-oriental",
+      "contacts": []
+    },
+    "1004311000": {
+      "psgc": "1004311000",
+      "name": "Jasaan",
+      "type": "municipality",
+      "slug": "jasaan--misamis-oriental",
+      "contacts": []
+    },
+    "1004312000": {
+      "psgc": "1004312000",
+      "name": "Kinoguitan",
+      "type": "municipality",
+      "slug": "kinoguitan--misamis-oriental",
+      "contacts": []
+    },
+    "1004313000": {
+      "psgc": "1004313000",
+      "name": "Lagonglong",
+      "type": "municipality",
+      "slug": "lagonglong--misamis-oriental",
+      "contacts": []
+    },
+    "1004314000": {
+      "psgc": "1004314000",
+      "name": "Laguindingan",
+      "type": "municipality",
+      "slug": "laguindingan--misamis-oriental",
+      "contacts": []
+    },
+    "1004315000": {
+      "psgc": "1004315000",
+      "name": "Libertad",
+      "type": "municipality",
+      "slug": "libertad--misamis-oriental",
+      "contacts": []
+    },
+    "1004316000": {
+      "psgc": "1004316000",
+      "name": "Lugait",
+      "type": "municipality",
+      "slug": "lugait--misamis-oriental",
+      "contacts": []
+    },
+    "1004317000": {
+      "psgc": "1004317000",
+      "name": "Magsaysay",
+      "type": "municipality",
+      "slug": "magsaysay--misamis-oriental",
+      "contacts": []
+    },
+    "1004318000": {
+      "psgc": "1004318000",
+      "name": "Manticao",
+      "type": "municipality",
+      "slug": "manticao--misamis-oriental",
+      "contacts": []
+    },
+    "1004319000": {
+      "psgc": "1004319000",
+      "name": "Medina",
+      "type": "municipality",
+      "slug": "medina--misamis-oriental",
+      "contacts": []
+    },
+    "1004320000": {
+      "psgc": "1004320000",
+      "name": "Naawan",
+      "type": "municipality",
+      "slug": "naawan--misamis-oriental",
+      "contacts": []
+    },
+    "1004321000": {
+      "psgc": "1004321000",
+      "name": "Opol",
+      "type": "municipality",
+      "slug": "opol--misamis-oriental",
+      "contacts": []
+    },
+    "1004322000": {
+      "psgc": "1004322000",
+      "name": "Salay",
+      "type": "municipality",
+      "slug": "salay--misamis-oriental",
+      "contacts": []
+    },
+    "1004323000": {
+      "psgc": "1004323000",
+      "name": "Sugbongcogon",
+      "type": "municipality",
+      "slug": "sugbongcogon--misamis-oriental",
+      "contacts": []
+    },
+    "1004324000": {
+      "psgc": "1004324000",
+      "name": "Tagoloan",
+      "type": "municipality",
+      "slug": "tagoloan--misamis-oriental",
+      "contacts": []
+    },
+    "1004325000": {
+      "psgc": "1004325000",
+      "name": "Talisayan",
+      "type": "municipality",
+      "slug": "talisayan--misamis-oriental",
+      "contacts": []
+    },
+    "1004326000": {
+      "psgc": "1004326000",
+      "name": "Villanueva",
+      "type": "municipality",
+      "slug": "villanueva--misamis-oriental",
+      "contacts": []
+    },
+    "1030500000": {
+      "psgc": "1030500000",
+      "name": "City of Cagayan De Oro",
+      "type": "huc",
+      "slug": "city-of-cagayan-de-oro--misamis-oriental",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

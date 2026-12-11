@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1102300000",
+  "provinceName": "Davao del Norte",
+  "regionPsgc": "1100000000",
+  "regionName": "Region XI (Davao Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1102300000": {
+      "psgc": "1102300000",
+      "name": "Davao del Norte",
+      "type": "province",
+      "slug": "davao-del-norte",
+      "contacts": []
+    },
+    "1102301000": {
+      "psgc": "1102301000",
+      "name": "Asuncion",
+      "type": "municipality",
+      "slug": "asuncion--davao-del-norte",
+      "contacts": []
+    },
+    "1102303000": {
+      "psgc": "1102303000",
+      "name": "Carmen",
+      "type": "municipality",
+      "slug": "carmen--davao-del-norte",
+      "contacts": []
+    },
+    "1102305000": {
+      "psgc": "1102305000",
+      "name": "Kapalong",
+      "type": "municipality",
+      "slug": "kapalong--davao-del-norte",
+      "contacts": []
+    },
+    "1102314000": {
+      "psgc": "1102314000",
+      "name": "New Corella",
+      "type": "municipality",
+      "slug": "new-corella--davao-del-norte",
+      "contacts": []
+    },
+    "1102315000": {
+      "psgc": "1102315000",
+      "name": "City of Panabo",
+      "type": "city",
+      "slug": "city-of-panabo--davao-del-norte",
+      "contacts": []
+    },
+    "1102317000": {
+      "psgc": "1102317000",
+      "name": "Island Garden City of Samal",
+      "type": "city",
+      "slug": "island-garden-city-of-samal--davao-del-norte",
+      "contacts": []
+    },
+    "1102318000": {
+      "psgc": "1102318000",
+      "name": "Santo Tomas",
+      "type": "municipality",
+      "slug": "santo-tomas--davao-del-norte",
+      "contacts": []
+    },
+    "1102319000": {
+      "psgc": "1102319000",
+      "name": "City of Tagum",
+      "type": "city",
+      "slug": "city-of-tagum--davao-del-norte",
+      "contacts": []
+    },
+    "1102322000": {
+      "psgc": "1102322000",
+      "name": "Talaingod",
+      "type": "municipality",
+      "slug": "talaingod--davao-del-norte",
+      "contacts": []
+    },
+    "1102323000": {
+      "psgc": "1102323000",
+      "name": "Braulio E. Dujali",
+      "type": "municipality",
+      "slug": "braulio-e-dujali--davao-del-norte",
+      "contacts": []
+    },
+    "1102324000": {
+      "psgc": "1102324000",
+      "name": "Sawata",
+      "type": "municipality",
+      "slug": "sawata--davao-del-norte",
+      "contacts": []
+    }
+  }
+}

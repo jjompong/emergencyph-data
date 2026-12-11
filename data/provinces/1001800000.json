@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1001800000",
+  "provinceName": "Camiguin",
+  "regionPsgc": "1000000000",
+  "regionName": "Region X (Northern Mindanao)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1001800000": {
+      "psgc": "1001800000",
+      "name": "Camiguin",
+      "type": "province",
+      "slug": "camiguin",
+      "contacts": []
+    },
+    "1001801000": {
+      "psgc": "1001801000",
+      "name": "Catarman",
+      "type": "municipality",
+      "slug": "catarman--camiguin",
+      "contacts": []
+    },
+    "1001802000": {
+      "psgc": "1001802000",
+      "name": "Guinsiliban",
+      "type": "municipality",
+      "slug": "guinsiliban--camiguin",
+      "contacts": []
+    },
+    "1001803000": {
+      "psgc": "1001803000",
+      "name": "Mahinog",
+      "type": "municipality",
+      "slug": "mahinog--camiguin",
+      "contacts": []
+    },
+    "1001804000": {
+      "psgc": "1001804000",
+      "name": "Mambajao",
+      "type": "municipality",
+      "slug": "mambajao--camiguin",
+      "contacts": []
+    },
+    "1001805000": {
+      "psgc": "1001805000",
+      "name": "Sagay",
+      "type": "municipality",
+      "slug": "sagay--camiguin",
+      "contacts": []
+    }
+  }
+}

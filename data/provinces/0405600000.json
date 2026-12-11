@@ -1,0 +1,305 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0405600000",
+  "provinceName": "Quezon",
+  "regionPsgc": "0400000000",
+  "regionName": "Region IV-A (CALABARZON)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0405600000": {
+      "psgc": "0405600000",
+      "name": "Quezon",
+      "type": "province",
+      "slug": "quezon",
+      "contacts": []
+    },
+    "0405601000": {
+      "psgc": "0405601000",
+      "name": "Agdangan",
+      "type": "municipality",
+      "slug": "agdangan--quezon",
+      "contacts": []
+    },
+    "0405602000": {
+      "psgc": "0405602000",
+      "name": "Alabat",
+      "type": "municipality",
+      "slug": "alabat--quezon",
+      "contacts": []
+    },
+    "0405603000": {
+      "psgc": "0405603000",
+      "name": "Atimonan",
+      "type": "municipality",
+      "slug": "atimonan--quezon",
+      "contacts": []
+    },
+    "0405605000": {
+      "psgc": "0405605000",
+      "name": "Buenavista",
+      "type": "municipality",
+      "slug": "buenavista--quezon",
+      "contacts": []
+    },
+    "0405606000": {
+      "psgc": "0405606000",
+      "name": "Burdeos",
+      "type": "municipality",
+      "slug": "burdeos--quezon",
+      "contacts": []
+    },
+    "0405607000": {
+      "psgc": "0405607000",
+      "name": "Calauag",
+      "type": "municipality",
+      "slug": "calauag--quezon",
+      "contacts": []
+    },
+    "0405608000": {
+      "psgc": "0405608000",
+      "name": "Candelaria",
+      "type": "municipality",
+      "slug": "candelaria--quezon",
+      "contacts": []
+    },
+    "0405610000": {
+      "psgc": "0405610000",
+      "name": "Catanauan",
+      "type": "municipality",
+      "slug": "catanauan--quezon",
+      "contacts": []
+    },
+    "0405615000": {
+      "psgc": "0405615000",
+      "name": "Dolores",
+      "type": "municipality",
+      "slug": "dolores--quezon",
+      "contacts": []
+    },
+    "0405616000": {
+      "psgc": "0405616000",
+      "name": "General Luna",
+      "type": "municipality",
+      "slug": "general-luna--quezon",
+      "contacts": []
+    },
+    "0405617000": {
+      "psgc": "0405617000",
+      "name": "General Nakar",
+      "type": "municipality",
+      "slug": "general-nakar--quezon",
+      "contacts": []
+    },
+    "0405618000": {
+      "psgc": "0405618000",
+      "name": "Guinayangan",
+      "type": "municipality",
+      "slug": "guinayangan--quezon",
+      "contacts": []
+    },
+    "0405619000": {
+      "psgc": "0405619000",
+      "name": "Gumaca",
+      "type": "municipality",
+      "slug": "gumaca--quezon",
+      "contacts": []
+    },
+    "0405620000": {
+      "psgc": "0405620000",
+      "name": "Infanta",
+      "type": "municipality",
+      "slug": "infanta--quezon",
+      "contacts": []
+    },
+    "0405621000": {
+      "psgc": "0405621000",
+      "name": "Jomalig",
+      "type": "municipality",
+      "slug": "jomalig--quezon",
+      "contacts": []
+    },
+    "0405622000": {
+      "psgc": "0405622000",
+      "name": "Lopez",
+      "type": "municipality",
+      "slug": "lopez--quezon",
+      "contacts": []
+    },
+    "0405623000": {
+      "psgc": "0405623000",
+      "name": "Lucban",
+      "type": "municipality",
+      "slug": "lucban--quezon",
+      "contacts": []
+    },
+    "0405625000": {
+      "psgc": "0405625000",
+      "name": "Macalelon",
+      "type": "municipality",
+      "slug": "macalelon--quezon",
+      "contacts": []
+    },
+    "0405627000": {
+      "psgc": "0405627000",
+      "name": "Mauban",
+      "type": "municipality",
+      "slug": "mauban--quezon",
+      "contacts": []
+    },
+    "0405628000": {
+      "psgc": "0405628000",
+      "name": "Mulanay",
+      "type": "municipality",
+      "slug": "mulanay--quezon",
+      "contacts": []
+    },
+    "0405629000": {
+      "psgc": "0405629000",
+      "name": "Padre Burgos",
+      "type": "municipality",
+      "slug": "padre-burgos--quezon",
+      "contacts": []
+    },
+    "0405630000": {
+      "psgc": "0405630000",
+      "name": "Pagbilao",
+      "type": "municipality",
+      "slug": "pagbilao--quezon",
+      "contacts": []
+    },
+    "0405631000": {
+      "psgc": "0405631000",
+      "name": "Panukulan",
+      "type": "municipality",
+      "slug": "panukulan--quezon",
+      "contacts": []
+    },
+    "0405632000": {
+      "psgc": "0405632000",
+      "name": "Patnanungan",
+      "type": "municipality",
+      "slug": "patnanungan--quezon",
+      "contacts": []
+    },
+    "0405633000": {
+      "psgc": "0405633000",
+      "name": "Perez",
+      "type": "municipality",
+      "slug": "perez--quezon",
+      "contacts": []
+    },
+    "0405634000": {
+      "psgc": "0405634000",
+      "name": "Pitogo",
+      "type": "municipality",
+      "slug": "pitogo--quezon",
+      "contacts": []
+    },
+    "0405635000": {
+      "psgc": "0405635000",
+      "name": "Plaridel",
+      "type": "municipality",
+      "slug": "plaridel--quezon",
+      "contacts": []
+    },
+    "0405636000": {
+      "psgc": "0405636000",
+      "name": "Polillo",
+      "type": "municipality",
+      "slug": "polillo--quezon",
+      "contacts": []
+    },
+    "0405637000": {
+      "psgc": "0405637000",
+      "name": "Quezon",
+      "type": "municipality",
+      "slug": "quezon--quezon",
+      "contacts": []
+    },
+    "0405638000": {
+      "psgc": "0405638000",
+      "name": "Real",
+      "type": "municipality",
+      "slug": "real--quezon",
+      "contacts": []
+    },
+    "0405639000": {
+      "psgc": "0405639000",
+      "name": "Sampaloc",
+      "type": "municipality",
+      "slug": "sampaloc--quezon",
+      "contacts": []
+    },
+    "0405640000": {
+      "psgc": "0405640000",
+      "name": "San Andres",
+      "type": "municipality",
+      "slug": "san-andres--quezon",
+      "contacts": []
+    },
+    "0405641000": {
+      "psgc": "0405641000",
+      "name": "San Antonio",
+      "type": "municipality",
+      "slug": "san-antonio--quezon",
+      "contacts": []
+    },
+    "0405642000": {
+      "psgc": "0405642000",
+      "name": "San Francisco",
+      "type": "municipality",
+      "slug": "san-francisco--quezon",
+      "contacts": []
+    },
+    "0405644000": {
+      "psgc": "0405644000",
+      "name": "San Narciso",
+      "type": "municipality",
+      "slug": "san-narciso--quezon",
+      "contacts": []
+    },
+    "0405645000": {
+      "psgc": "0405645000",
+      "name": "Sariaya",
+      "type": "municipality",
+      "slug": "sariaya--quezon",
+      "contacts": []
+    },
+    "0405646000": {
+      "psgc": "0405646000",
+      "name": "Tagkawayan",
+      "type": "municipality",
+      "slug": "tagkawayan--quezon",
+      "contacts": []
+    },
+    "0405647000": {
+      "psgc": "0405647000",
+      "name": "City of Tayabas",
+      "type": "city",
+      "slug": "city-of-tayabas--quezon",
+      "contacts": []
+    },
+    "0405648000": {
+      "psgc": "0405648000",
+      "name": "Tiaong",
+      "type": "municipality",
+      "slug": "tiaong--quezon",
+      "contacts": []
+    },
+    "0405649000": {
+      "psgc": "0405649000",
+      "name": "Unisan",
+      "type": "municipality",
+      "slug": "unisan--quezon",
+      "contacts": []
+    },
+    "0431200000": {
+      "psgc": "0431200000",
+      "name": "City of Lucena",
+      "type": "huc",
+      "slug": "city-of-lucena--quezon",
+      "skipProvinceFallback": true,
+      "contacts": []
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0201500000",
+  "provinceName": "Cagayan",
+  "regionPsgc": "0200000000",
+  "regionName": "Region II (Cagayan Valley)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0201500000": {
+      "psgc": "0201500000",
+      "name": "Cagayan",
+      "type": "province",
+      "slug": "cagayan",
+      "contacts": []
+    },
+    "0201501000": {
+      "psgc": "0201501000",
+      "name": "Abulug",
+      "type": "municipality",
+      "slug": "abulug--cagayan",
+      "contacts": []
+    },
+    "0201502000": {
+      "psgc": "0201502000",
+      "name": "Alcala",
+      "type": "municipality",
+      "slug": "alcala--cagayan",
+      "contacts": []
+    },
+    "0201503000": {
+      "psgc": "0201503000",
+      "name": "Allacapan",
+      "type": "municipality",
+      "slug": "allacapan--cagayan",
+      "contacts": []
+    },
+    "0201504000": {
+      "psgc": "0201504000",
+      "name": "Amulung",
+      "type": "municipality",
+      "slug": "amulung--cagayan",
+      "contacts": []
+    },
+    "0201505000": {
+      "psgc": "0201505000",
+      "name": "Aparri",
+      "type": "municipality",
+      "slug": "aparri--cagayan",
+      "contacts": []
+    },
+    "0201506000": {
+      "psgc": "0201506000",
+      "name": "Baggao",
+      "type": "municipality",
+      "slug": "baggao--cagayan",
+      "contacts": []
+    },
+    "0201507000": {
+      "psgc": "0201507000",
+      "name": "Ballesteros",
+      "type": "municipality",
+      "slug": "ballesteros--cagayan",
+      "contacts": []
+    },
+    "0201508000": {
+      "psgc": "0201508000",
+      "name": "Buguey",
+      "type": "municipality",
+      "slug": "buguey--cagayan",
+      "contacts": []
+    },
+    "0201509000": {
+      "psgc": "0201509000",
+      "name": "Calayan",
+      "type": "municipality",
+      "slug": "calayan--cagayan",
+      "contacts": []
+    },
+    "0201510000": {
+      "psgc": "0201510000",
+      "name": "Camalaniugan",
+      "type": "municipality",
+      "slug": "camalaniugan--cagayan",
+      "contacts": []
+    },
+    "0201511000": {
+      "psgc": "0201511000",
+      "name": "Claveria",
+      "type": "municipality",
+      "slug": "claveria--cagayan",
+      "contacts": []
+    },
+    "0201512000": {
+      "psgc": "0201512000",
+      "name": "Enrile",
+      "type": "municipality",
+      "slug": "enrile--cagayan",
+      "contacts": []
+    },
+    "0201513000": {
+      "psgc": "0201513000",
+      "name": "Gattaran",
+      "type": "municipality",
+      "slug": "gattaran--cagayan",
+      "contacts": []
+    },
+    "0201514000": {
+      "psgc": "0201514000",
+      "name": "Gonzaga",
+      "type": "municipality",
+      "slug": "gonzaga--cagayan",
+      "contacts": []
+    },
+    "0201515000": {
+      "psgc": "0201515000",
+      "name": "Iguig",
+      "type": "municipality",
+      "slug": "iguig--cagayan",
+      "contacts": []
+    },
+    "0201516000": {
+      "psgc": "0201516000",
+      "name": "Lal-Lo",
+      "type": "municipality",
+      "slug": "lal-lo--cagayan",
+      "contacts": []
+    },
+    "0201517000": {
+      "psgc": "0201517000",
+      "name": "Lasam",
+      "type": "municipality",
+      "slug": "lasam--cagayan",
+      "contacts": []
+    },
+    "0201518000": {
+      "psgc": "0201518000",
+      "name": "Pamplona",
+      "type": "municipality",
+      "slug": "pamplona--cagayan",
+      "contacts": []
+    },
+    "0201519000": {
+      "psgc": "0201519000",
+      "name": "Peñablanca",
+      "type": "municipality",
+      "slug": "penablanca--cagayan",
+      "contacts": []
+    },
+    "0201520000": {
+      "psgc": "0201520000",
+      "name": "Piat",
+      "type": "municipality",
+      "slug": "piat--cagayan",
+      "contacts": []
+    },
+    "0201521000": {
+      "psgc": "0201521000",
+      "name": "Rizal",
+      "type": "municipality",
+      "slug": "rizal--cagayan",
+      "contacts": []
+    },
+    "0201522000": {
+      "psgc": "0201522000",
+      "name": "Sanchez Mira",
+      "type": "municipality",
+      "slug": "sanchez-mira--cagayan",
+      "contacts": []
+    },
+    "0201523000": {
+      "psgc": "0201523000",
+      "name": "Santa Ana",
+      "type": "municipality",
+      "slug": "santa-ana--cagayan",
+      "contacts": []
+    },
+    "0201524000": {
+      "psgc": "0201524000",
+      "name": "Santa Praxedes",
+      "type": "municipality",
+      "slug": "santa-praxedes--cagayan",
+      "contacts": []
+    },
+    "0201525000": {
+      "psgc": "0201525000",
+      "name": "Santa Teresita",
+      "type": "municipality",
+      "slug": "santa-teresita--cagayan",
+      "contacts": []
+    },
+    "0201526000": {
+      "psgc": "0201526000",
+      "name": "Santo Niño",
+      "type": "municipality",
+      "slug": "santo-nino--cagayan",
+      "contacts": []
+    },
+    "0201527000": {
+      "psgc": "0201527000",
+      "name": "Solana",
+      "type": "municipality",
+      "slug": "solana--cagayan",
+      "contacts": []
+    },
+    "0201528000": {
+      "psgc": "0201528000",
+      "name": "Tuao",
+      "type": "municipality",
+      "slug": "tuao--cagayan",
+      "contacts": []
+    },
+    "0201529000": {
+      "psgc": "0201529000",
+      "name": "Tuguegarao City",
+      "type": "city",
+      "slug": "tuguegarao-city--cagayan",
+      "contacts": []
+    }
+  }
+}

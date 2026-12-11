@@ -1,0 +1,136 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0600400000",
+  "provinceName": "Aklan",
+  "regionPsgc": "0600000000",
+  "regionName": "Region VI (Western Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0600400000": {
+      "psgc": "0600400000",
+      "name": "Aklan",
+      "type": "province",
+      "slug": "aklan",
+      "contacts": []
+    },
+    "0600401000": {
+      "psgc": "0600401000",
+      "name": "Altavas",
+      "type": "municipality",
+      "slug": "altavas--aklan",
+      "contacts": []
+    },
+    "0600402000": {
+      "psgc": "0600402000",
+      "name": "Balete",
+      "type": "municipality",
+      "slug": "balete--aklan",
+      "contacts": []
+    },
+    "0600403000": {
+      "psgc": "0600403000",
+      "name": "Banga",
+      "type": "municipality",
+      "slug": "banga--aklan",
+      "contacts": []
+    },
+    "0600404000": {
+      "psgc": "0600404000",
+      "name": "Batan",
+      "type": "municipality",
+      "slug": "batan--aklan",
+      "contacts": []
+    },
+    "0600405000": {
+      "psgc": "0600405000",
+      "name": "Buruanga",
+      "type": "municipality",
+      "slug": "buruanga--aklan",
+      "contacts": []
+    },
+    "0600406000": {
+      "psgc": "0600406000",
+      "name": "Ibajay",
+      "type": "municipality",
+      "slug": "ibajay--aklan",
+      "contacts": []
+    },
+    "0600407000": {
+      "psgc": "0600407000",
+      "name": "Kalibo",
+      "type": "municipality",
+      "slug": "kalibo--aklan",
+      "contacts": []
+    },
+    "0600408000": {
+      "psgc": "0600408000",
+      "name": "Lezo",
+      "type": "municipality",
+      "slug": "lezo--aklan",
+      "contacts": []
+    },
+    "0600409000": {
+      "psgc": "0600409000",
+      "name": "Libacao",
+      "type": "municipality",
+      "slug": "libacao--aklan",
+      "contacts": []
+    },
+    "0600410000": {
+      "psgc": "0600410000",
+      "name": "Madalag",
+      "type": "municipality",
+      "slug": "madalag--aklan",
+      "contacts": []
+    },
+    "0600411000": {
+      "psgc": "0600411000",
+      "name": "Makato",
+      "type": "municipality",
+      "slug": "makato--aklan",
+      "contacts": []
+    },
+    "0600412000": {
+      "psgc": "0600412000",
+      "name": "Malay",
+      "type": "municipality",
+      "slug": "malay--aklan",
+      "contacts": []
+    },
+    "0600413000": {
+      "psgc": "0600413000",
+      "name": "Malinao",
+      "type": "municipality",
+      "slug": "malinao--aklan",
+      "contacts": []
+    },
+    "0600414000": {
+      "psgc": "0600414000",
+      "name": "Nabas",
+      "type": "municipality",
+      "slug": "nabas--aklan",
+      "contacts": []
+    },
+    "0600415000": {
+      "psgc": "0600415000",
+      "name": "New Washington",
+      "type": "municipality",
+      "slug": "new-washington--aklan",
+      "contacts": []
+    },
+    "0600416000": {
+      "psgc": "0600416000",
+      "name": "Numancia",
+      "type": "municipality",
+      "slug": "numancia--aklan",
+      "contacts": []
+    },
+    "0600417000": {
+      "psgc": "0600417000",
+      "name": "Tangalan",
+      "type": "municipality",
+      "slug": "tangalan--aklan",
+      "contacts": []
+    }
+  }
+}

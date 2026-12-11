@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://emergencyph.org/schemas/hotlines.schema.json",
+  "title": "EmergencyPH Hotlines Dataset Schema",
+  "description": "Draft 2020-12 JSON Schema covering national, regional, NCR, and provincial Philippine emergency hotline data files.",
+  "oneOf": [
+    { "$ref": "#/$defs/NationalFile" },
+    { "$ref": "#/$defs/RegionsFile" },
+    { "$ref": "#/$defs/ShardFile" }
+  ],
+  "$defs": {
+    "PsgcCode": {
+      "type": "string",
+      "pattern": "^\\d{10}$"
+    },
+    "IsoDate": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "Category": {
+      "type": "string",
+      "enum": [
+        "drrmo",
+        "fire",
+        "police",
+        "medical",
+        "coast_guard",
+        "utilities",
+        "crisis"
+      ]
+    },
+    "PhoneType": {
+      "type": "string",
+      "enum": ["landline", "mobile", "short_code", "toll_free"]
+    },
+    "Carrier": {
+      "type": ["string", "null"],
+      "enum": ["smart", "globe", "dito", "pldt", null]
+    },
+    "Hours": {
+      "type": "string",
+      "enum": ["24/7", "office_hours", "unknown"]
+    },
+    "Channel": {
+      "type": "string",
+      "enum": ["voice", "sms", "viber", "whatsapp"]
+    },
+    "LocationType": {
+      "type": "string",
+      "enum": ["province", "huc", "city", "municipality"]
+    },
+    "PhoneEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["display", "dial", "type", "verified_at", "source_url"],
+      "properties": {
+        "display": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 40
+        },
+        "dial": {
+          "type": "string",
+          "pattern": "^(?:\\+63\\d{9,10}|\\d{3,5}|1800\\d{7,8}|#[0-9]{3,6}|\\*[0-9]{3,6})$"
+        },
+        "type": { "$ref": "#/$defs/PhoneType" },
+        "carrier": { "$ref": "#/$defs/Carrier" },
+        "hours": { "$ref": "#/$defs/Hours" },
+        "channels": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/Channel" },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "verified_at": { "$ref": "#/$defs/IsoDate" },
+        "source_url": {
+          "type": "string",
+          "pattern": "^https?://[^\\s/$.?#].[^\\s]*$",
+          "maxLength": 500
+        }
+      }
+    },
+    "ContactAgency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "agency", "category", "numbers"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,80}$"
+        },
+        "agency": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 160
+        },
+        "category": { "$ref": "#/$defs/Category" },
+        "coverage_note": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "numbers": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/PhoneEntry" },
+          "minItems": 1
+        }
+      }
+    },
+    "LocationRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["psgc", "name", "type", "slug", "contacts"],
+      "properties": {
+        "psgc": { "$ref": "#/$defs/PsgcCode" },
+        "name": { "type": "string", "minLength": 1 },
+        "type": { "$ref": "#/$defs/LocationType" },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*(?:--[a-z0-9]+(?:-[a-z0-9]+)*)?$",
+          "maxLength": 180
+        },
+        "skipProvinceFallback": { "type": "boolean" },
+        "contacts": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/ContactAgency" }
+        }
+      }
+    },
+    "RegionRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["psgc", "name", "contacts"],
+      "properties": {
+        "psgc": { "$ref": "#/$defs/PsgcCode" },
+        "name": { "type": "string", "minLength": 1 },
+        "updated_at": { "$ref": "#/$defs/IsoDate" },
+        "contacts": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/ContactAgency" }
+        }
+      }
+    },
+    "NationalFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["psgc", "name", "updated_at", "contacts"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "psgc": { "const": "0000000000" },
+        "name": { "const": "Philippines" },
+        "updated_at": { "$ref": "#/$defs/IsoDate" },
+        "contacts": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/ContactAgency" },
+          "minItems": 1
+        }
+      }
+    },
+    "RegionsFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["updated_at", "regions"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "updated_at": { "$ref": "#/$defs/IsoDate" },
+        "regions": {
+          "type": "object",
+          "propertyNames": { "$ref": "#/$defs/PsgcCode" },
+          "additionalProperties": { "$ref": "#/$defs/RegionRecord" },
+          "minProperties": 18
+        }
+      }
+    },
+    "ShardFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shardId",
+        "provinceName",
+        "regionPsgc",
+        "regionName",
+        "updated_at",
+        "locations"
+      ],
+      "properties": {
+        "$schema": { "type": "string" },
+        "shardId": { "$ref": "#/$defs/PsgcCode" },
+        "provinceName": { "type": "string", "minLength": 1 },
+        "regionPsgc": { "$ref": "#/$defs/PsgcCode" },
+        "regionName": { "type": "string", "minLength": 1 },
+        "updated_at": { "$ref": "#/$defs/IsoDate" },
+        "locations": {
+          "type": "object",
+          "propertyNames": { "$ref": "#/$defs/PsgcCode" },
+          "additionalProperties": { "$ref": "#/$defs/LocationRecord" },
+          "minProperties": 1
+        }
+      }
+    }
+  }
+}

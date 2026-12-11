@@ -1,0 +1,185 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0804800000",
+  "provinceName": "Northern Samar",
+  "regionPsgc": "0800000000",
+  "regionName": "Region VIII (Eastern Visayas)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0804800000": {
+      "psgc": "0804800000",
+      "name": "Northern Samar",
+      "type": "province",
+      "slug": "northern-samar",
+      "contacts": []
+    },
+    "0804801000": {
+      "psgc": "0804801000",
+      "name": "Allen",
+      "type": "municipality",
+      "slug": "allen--northern-samar",
+      "contacts": []
+    },
+    "0804802000": {
+      "psgc": "0804802000",
+      "name": "Biri",
+      "type": "municipality",
+      "slug": "biri--northern-samar",
+      "contacts": []
+    },
+    "0804803000": {
+      "psgc": "0804803000",
+      "name": "Bobon",
+      "type": "municipality",
+      "slug": "bobon--northern-samar",
+      "contacts": []
+    },
+    "0804804000": {
+      "psgc": "0804804000",
+      "name": "Capul",
+      "type": "municipality",
+      "slug": "capul--northern-samar",
+      "contacts": []
+    },
+    "0804805000": {
+      "psgc": "0804805000",
+      "name": "Catarman",
+      "type": "municipality",
+      "slug": "catarman--northern-samar",
+      "contacts": []
+    },
+    "0804806000": {
+      "psgc": "0804806000",
+      "name": "Catubig",
+      "type": "municipality",
+      "slug": "catubig--northern-samar",
+      "contacts": []
+    },
+    "0804807000": {
+      "psgc": "0804807000",
+      "name": "Gamay",
+      "type": "municipality",
+      "slug": "gamay--northern-samar",
+      "contacts": []
+    },
+    "0804808000": {
+      "psgc": "0804808000",
+      "name": "Laoang",
+      "type": "municipality",
+      "slug": "laoang--northern-samar",
+      "contacts": []
+    },
+    "0804809000": {
+      "psgc": "0804809000",
+      "name": "Lapinig",
+      "type": "municipality",
+      "slug": "lapinig--northern-samar",
+      "contacts": []
+    },
+    "0804810000": {
+      "psgc": "0804810000",
+      "name": "Las Navas",
+      "type": "municipality",
+      "slug": "las-navas--northern-samar",
+      "contacts": []
+    },
+    "0804811000": {
+      "psgc": "0804811000",
+      "name": "Lavezares",
+      "type": "municipality",
+      "slug": "lavezares--northern-samar",
+      "contacts": []
+    },
+    "0804812000": {
+      "psgc": "0804812000",
+      "name": "Mapanas",
+      "type": "municipality",
+      "slug": "mapanas--northern-samar",
+      "contacts": []
+    },
+    "0804813000": {
+      "psgc": "0804813000",
+      "name": "Mondragon",
+      "type": "municipality",
+      "slug": "mondragon--northern-samar",
+      "contacts": []
+    },
+    "0804814000": {
+      "psgc": "0804814000",
+      "name": "Palapag",
+      "type": "municipality",
+      "slug": "palapag--northern-samar",
+      "contacts": []
+    },
+    "0804815000": {
+      "psgc": "0804815000",
+      "name": "Pambujan",
+      "type": "municipality",
+      "slug": "pambujan--northern-samar",
+      "contacts": []
+    },
+    "0804816000": {
+      "psgc": "0804816000",
+      "name": "Rosario",
+      "type": "municipality",
+      "slug": "rosario--northern-samar",
+      "contacts": []
+    },
+    "0804817000": {
+      "psgc": "0804817000",
+      "name": "San Antonio",
+      "type": "municipality",
+      "slug": "san-antonio--northern-samar",
+      "contacts": []
+    },
+    "0804818000": {
+      "psgc": "0804818000",
+      "name": "San Isidro",
+      "type": "municipality",
+      "slug": "san-isidro--northern-samar",
+      "contacts": []
+    },
+    "0804819000": {
+      "psgc": "0804819000",
+      "name": "San Jose",
+      "type": "municipality",
+      "slug": "san-jose--northern-samar",
+      "contacts": []
+    },
+    "0804820000": {
+      "psgc": "0804820000",
+      "name": "San Roque",
+      "type": "municipality",
+      "slug": "san-roque--northern-samar",
+      "contacts": []
+    },
+    "0804821000": {
+      "psgc": "0804821000",
+      "name": "San Vicente",
+      "type": "municipality",
+      "slug": "san-vicente--northern-samar",
+      "contacts": []
+    },
+    "0804822000": {
+      "psgc": "0804822000",
+      "name": "Silvino Lobos",
+      "type": "municipality",
+      "slug": "silvino-lobos--northern-samar",
+      "contacts": []
+    },
+    "0804823000": {
+      "psgc": "0804823000",
+      "name": "Victoria",
+      "type": "municipality",
+      "slug": "victoria--northern-samar",
+      "contacts": []
+    },
+    "0804824000": {
+      "psgc": "0804824000",
+      "name": "Lope De Vega",
+      "type": "municipality",
+      "slug": "lope-de-vega--northern-samar",
+      "contacts": []
+    }
+  }
+}

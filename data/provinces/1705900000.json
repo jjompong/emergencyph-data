@@ -1,0 +1,136 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1705900000",
+  "provinceName": "Romblon",
+  "regionPsgc": "1700000000",
+  "regionName": "MIMAROPA Region",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1705900000": {
+      "psgc": "1705900000",
+      "name": "Romblon",
+      "type": "province",
+      "slug": "romblon",
+      "contacts": []
+    },
+    "1705901000": {
+      "psgc": "1705901000",
+      "name": "Alcantara",
+      "type": "municipality",
+      "slug": "alcantara--romblon",
+      "contacts": []
+    },
+    "1705902000": {
+      "psgc": "1705902000",
+      "name": "Banton",
+      "type": "municipality",
+      "slug": "banton--romblon",
+      "contacts": []
+    },
+    "1705903000": {
+      "psgc": "1705903000",
+      "name": "Cajidiocan",
+      "type": "municipality",
+      "slug": "cajidiocan--romblon",
+      "contacts": []
+    },
+    "1705904000": {
+      "psgc": "1705904000",
+      "name": "Calatrava",
+      "type": "municipality",
+      "slug": "calatrava--romblon",
+      "contacts": []
+    },
+    "1705905000": {
+      "psgc": "1705905000",
+      "name": "Concepcion",
+      "type": "municipality",
+      "slug": "concepcion--romblon",
+      "contacts": []
+    },
+    "1705906000": {
+      "psgc": "1705906000",
+      "name": "Corcuera",
+      "type": "municipality",
+      "slug": "corcuera--romblon",
+      "contacts": []
+    },
+    "1705907000": {
+      "psgc": "1705907000",
+      "name": "Looc",
+      "type": "municipality",
+      "slug": "looc--romblon",
+      "contacts": []
+    },
+    "1705908000": {
+      "psgc": "1705908000",
+      "name": "Magdiwang",
+      "type": "municipality",
+      "slug": "magdiwang--romblon",
+      "contacts": []
+    },
+    "1705909000": {
+      "psgc": "1705909000",
+      "name": "Odiongan",
+      "type": "municipality",
+      "slug": "odiongan--romblon",
+      "contacts": []
+    },
+    "1705910000": {
+      "psgc": "1705910000",
+      "name": "Romblon",
+      "type": "municipality",
+      "slug": "romblon--romblon",
+      "contacts": []
+    },
+    "1705911000": {
+      "psgc": "1705911000",
+      "name": "San Agustin",
+      "type": "municipality",
+      "slug": "san-agustin--romblon",
+      "contacts": []
+    },
+    "1705912000": {
+      "psgc": "1705912000",
+      "name": "San Andres",
+      "type": "municipality",
+      "slug": "san-andres--romblon",
+      "contacts": []
+    },
+    "1705913000": {
+      "psgc": "1705913000",
+      "name": "San Fernando",
+      "type": "municipality",
+      "slug": "san-fernando--romblon",
+      "contacts": []
+    },
+    "1705914000": {
+      "psgc": "1705914000",
+      "name": "San Jose",
+      "type": "municipality",
+      "slug": "san-jose--romblon",
+      "contacts": []
+    },
+    "1705915000": {
+      "psgc": "1705915000",
+      "name": "Santa Fe",
+      "type": "municipality",
+      "slug": "santa-fe--romblon",
+      "contacts": []
+    },
+    "1705916000": {
+      "psgc": "1705916000",
+      "name": "Ferrol",
+      "type": "municipality",
+      "slug": "ferrol--romblon",
+      "contacts": []
+    },
+    "1705917000": {
+      "psgc": "1705917000",
+      "name": "Santa Maria",
+      "type": "municipality",
+      "slug": "santa-maria--romblon",
+      "contacts": []
+    }
+  }
+}

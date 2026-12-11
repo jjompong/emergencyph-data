@@ -1,0 +1,73 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0307700000",
+  "provinceName": "Aurora",
+  "regionPsgc": "0300000000",
+  "regionName": "Region III (Central Luzon)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0307700000": {
+      "psgc": "0307700000",
+      "name": "Aurora",
+      "type": "province",
+      "slug": "aurora",
+      "contacts": []
+    },
+    "0307701000": {
+      "psgc": "0307701000",
+      "name": "Baler",
+      "type": "municipality",
+      "slug": "baler--aurora",
+      "contacts": []
+    },
+    "0307702000": {
+      "psgc": "0307702000",
+      "name": "Casiguran",
+      "type": "municipality",
+      "slug": "casiguran--aurora",
+      "contacts": []
+    },
+    "0307703000": {
+      "psgc": "0307703000",
+      "name": "Dilasag",
+      "type": "municipality",
+      "slug": "dilasag--aurora",
+      "contacts": []
+    },
+    "0307704000": {
+      "psgc": "0307704000",
+      "name": "Dinalungan",
+      "type": "municipality",
+      "slug": "dinalungan--aurora",
+      "contacts": []
+    },
+    "0307705000": {
+      "psgc": "0307705000",
+      "name": "Dingalan",
+      "type": "municipality",
+      "slug": "dingalan--aurora",
+      "contacts": []
+    },
+    "0307706000": {
+      "psgc": "0307706000",
+      "name": "Dipaculao",
+      "type": "municipality",
+      "slug": "dipaculao--aurora",
+      "contacts": []
+    },
+    "0307707000": {
+      "psgc": "0307707000",
+      "name": "Maria Aurora",
+      "type": "municipality",
+      "slug": "maria-aurora--aurora",
+      "contacts": []
+    },
+    "0307708000": {
+      "psgc": "0307708000",
+      "name": "San Luis",
+      "type": "municipality",
+      "slug": "san-luis--aurora",
+      "contacts": []
+    }
+  }
+}

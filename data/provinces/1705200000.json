@@ -1,0 +1,122 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1705200000",
+  "provinceName": "Oriental Mindoro",
+  "regionPsgc": "1700000000",
+  "regionName": "MIMAROPA Region",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1705200000": {
+      "psgc": "1705200000",
+      "name": "Oriental Mindoro",
+      "type": "province",
+      "slug": "oriental-mindoro",
+      "contacts": []
+    },
+    "1705201000": {
+      "psgc": "1705201000",
+      "name": "Baco",
+      "type": "municipality",
+      "slug": "baco--oriental-mindoro",
+      "contacts": []
+    },
+    "1705202000": {
+      "psgc": "1705202000",
+      "name": "Bansud",
+      "type": "municipality",
+      "slug": "bansud--oriental-mindoro",
+      "contacts": []
+    },
+    "1705203000": {
+      "psgc": "1705203000",
+      "name": "Bongabong",
+      "type": "municipality",
+      "slug": "bongabong--oriental-mindoro",
+      "contacts": []
+    },
+    "1705204000": {
+      "psgc": "1705204000",
+      "name": "Bulalacao",
+      "type": "municipality",
+      "slug": "bulalacao--oriental-mindoro",
+      "contacts": []
+    },
+    "1705205000": {
+      "psgc": "1705205000",
+      "name": "City of Calapan",
+      "type": "city",
+      "slug": "city-of-calapan--oriental-mindoro",
+      "contacts": []
+    },
+    "1705206000": {
+      "psgc": "1705206000",
+      "name": "Gloria",
+      "type": "municipality",
+      "slug": "gloria--oriental-mindoro",
+      "contacts": []
+    },
+    "1705207000": {
+      "psgc": "1705207000",
+      "name": "Mansalay",
+      "type": "municipality",
+      "slug": "mansalay--oriental-mindoro",
+      "contacts": []
+    },
+    "1705208000": {
+      "psgc": "1705208000",
+      "name": "Naujan",
+      "type": "municipality",
+      "slug": "naujan--oriental-mindoro",
+      "contacts": []
+    },
+    "1705209000": {
+      "psgc": "1705209000",
+      "name": "Pinamalayan",
+      "type": "municipality",
+      "slug": "pinamalayan--oriental-mindoro",
+      "contacts": []
+    },
+    "1705210000": {
+      "psgc": "1705210000",
+      "name": "Pola",
+      "type": "municipality",
+      "slug": "pola--oriental-mindoro",
+      "contacts": []
+    },
+    "1705211000": {
+      "psgc": "1705211000",
+      "name": "Puerto Galera",
+      "type": "municipality",
+      "slug": "puerto-galera--oriental-mindoro",
+      "contacts": []
+    },
+    "1705212000": {
+      "psgc": "1705212000",
+      "name": "Roxas",
+      "type": "municipality",
+      "slug": "roxas--oriental-mindoro",
+      "contacts": []
+    },
+    "1705213000": {
+      "psgc": "1705213000",
+      "name": "San Teodoro",
+      "type": "municipality",
+      "slug": "san-teodoro--oriental-mindoro",
+      "contacts": []
+    },
+    "1705214000": {
+      "psgc": "1705214000",
+      "name": "Socorro",
+      "type": "municipality",
+      "slug": "socorro--oriental-mindoro",
+      "contacts": []
+    },
+    "1705215000": {
+      "psgc": "1705215000",
+      "name": "Victoria",
+      "type": "municipality",
+      "slug": "victoria--oriental-mindoro",
+      "contacts": []
+    }
+  }
+}

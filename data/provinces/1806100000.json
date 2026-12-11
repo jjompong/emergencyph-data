@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1806100000",
+  "provinceName": "Siquijor",
+  "regionPsgc": "1800000000",
+  "regionName": "Negros Island Region (NIR)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1806100000": {
+      "psgc": "1806100000",
+      "name": "Siquijor",
+      "type": "province",
+      "slug": "siquijor",
+      "contacts": []
+    },
+    "1806101000": {
+      "psgc": "1806101000",
+      "name": "Enrique Villanueva",
+      "type": "municipality",
+      "slug": "enrique-villanueva--siquijor",
+      "contacts": []
+    },
+    "1806102000": {
+      "psgc": "1806102000",
+      "name": "Larena",
+      "type": "municipality",
+      "slug": "larena--siquijor",
+      "contacts": []
+    },
+    "1806103000": {
+      "psgc": "1806103000",
+      "name": "Lazi",
+      "type": "municipality",
+      "slug": "lazi--siquijor",
+      "contacts": []
+    },
+    "1806104000": {
+      "psgc": "1806104000",
+      "name": "Maria",
+      "type": "municipality",
+      "slug": "maria--siquijor",
+      "contacts": []
+    },
+    "1806105000": {
+      "psgc": "1806105000",
+      "name": "San Juan",
+      "type": "municipality",
+      "slug": "san-juan--siquijor",
+      "contacts": []
+    },
+    "1806106000": {
+      "psgc": "1806106000",
+      "name": "Siquijor",
+      "type": "municipality",
+      "slug": "siquijor--siquijor",
+      "contacts": []
+    }
+  }
+}

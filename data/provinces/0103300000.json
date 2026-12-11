@@ -1,0 +1,157 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "0103300000",
+  "provinceName": "La Union",
+  "regionPsgc": "0100000000",
+  "regionName": "Region I (Ilocos Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "0103300000": {
+      "psgc": "0103300000",
+      "name": "La Union",
+      "type": "province",
+      "slug": "la-union",
+      "contacts": []
+    },
+    "0103301000": {
+      "psgc": "0103301000",
+      "name": "Agoo",
+      "type": "municipality",
+      "slug": "agoo--la-union",
+      "contacts": []
+    },
+    "0103302000": {
+      "psgc": "0103302000",
+      "name": "Aringay",
+      "type": "municipality",
+      "slug": "aringay--la-union",
+      "contacts": []
+    },
+    "0103303000": {
+      "psgc": "0103303000",
+      "name": "Bacnotan",
+      "type": "municipality",
+      "slug": "bacnotan--la-union",
+      "contacts": []
+    },
+    "0103304000": {
+      "psgc": "0103304000",
+      "name": "Bagulin",
+      "type": "municipality",
+      "slug": "bagulin--la-union",
+      "contacts": []
+    },
+    "0103305000": {
+      "psgc": "0103305000",
+      "name": "Balaoan",
+      "type": "municipality",
+      "slug": "balaoan--la-union",
+      "contacts": []
+    },
+    "0103306000": {
+      "psgc": "0103306000",
+      "name": "Bangar",
+      "type": "municipality",
+      "slug": "bangar--la-union",
+      "contacts": []
+    },
+    "0103307000": {
+      "psgc": "0103307000",
+      "name": "Bauang",
+      "type": "municipality",
+      "slug": "bauang--la-union",
+      "contacts": []
+    },
+    "0103308000": {
+      "psgc": "0103308000",
+      "name": "Burgos",
+      "type": "municipality",
+      "slug": "burgos--la-union",
+      "contacts": []
+    },
+    "0103309000": {
+      "psgc": "0103309000",
+      "name": "Caba",
+      "type": "municipality",
+      "slug": "caba--la-union",
+      "contacts": []
+    },
+    "0103310000": {
+      "psgc": "0103310000",
+      "name": "Luna",
+      "type": "municipality",
+      "slug": "luna--la-union",
+      "contacts": []
+    },
+    "0103311000": {
+      "psgc": "0103311000",
+      "name": "Naguilian",
+      "type": "municipality",
+      "slug": "naguilian--la-union",
+      "contacts": []
+    },
+    "0103312000": {
+      "psgc": "0103312000",
+      "name": "Pugo",
+      "type": "municipality",
+      "slug": "pugo--la-union",
+      "contacts": []
+    },
+    "0103313000": {
+      "psgc": "0103313000",
+      "name": "Rosario",
+      "type": "municipality",
+      "slug": "rosario--la-union",
+      "contacts": []
+    },
+    "0103314000": {
+      "psgc": "0103314000",
+      "name": "City of San Fernando",
+      "type": "city",
+      "slug": "city-of-san-fernando--la-union",
+      "contacts": []
+    },
+    "0103315000": {
+      "psgc": "0103315000",
+      "name": "San Gabriel",
+      "type": "municipality",
+      "slug": "san-gabriel--la-union",
+      "contacts": []
+    },
+    "0103316000": {
+      "psgc": "0103316000",
+      "name": "San Juan",
+      "type": "municipality",
+      "slug": "san-juan--la-union",
+      "contacts": []
+    },
+    "0103317000": {
+      "psgc": "0103317000",
+      "name": "Santo Tomas",
+      "type": "municipality",
+      "slug": "santo-tomas--la-union",
+      "contacts": []
+    },
+    "0103318000": {
+      "psgc": "0103318000",
+      "name": "Santol",
+      "type": "municipality",
+      "slug": "santol--la-union",
+      "contacts": []
+    },
+    "0103319000": {
+      "psgc": "0103319000",
+      "name": "Sudipen",
+      "type": "municipality",
+      "slug": "sudipen--la-union",
+      "contacts": []
+    },
+    "0103320000": {
+      "psgc": "0103320000",
+      "name": "Tubao",
+      "type": "municipality",
+      "slug": "tubao--la-union",
+      "contacts": []
+    }
+  }
+}

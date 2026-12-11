@@ -1,0 +1,136 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1004200000",
+  "provinceName": "Misamis Occidental",
+  "regionPsgc": "1000000000",
+  "regionName": "Region X (Northern Mindanao)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1004200000": {
+      "psgc": "1004200000",
+      "name": "Misamis Occidental",
+      "type": "province",
+      "slug": "misamis-occidental",
+      "contacts": []
+    },
+    "1004201000": {
+      "psgc": "1004201000",
+      "name": "Aloran",
+      "type": "municipality",
+      "slug": "aloran--misamis-occidental",
+      "contacts": []
+    },
+    "1004202000": {
+      "psgc": "1004202000",
+      "name": "Baliangao",
+      "type": "municipality",
+      "slug": "baliangao--misamis-occidental",
+      "contacts": []
+    },
+    "1004203000": {
+      "psgc": "1004203000",
+      "name": "Bonifacio",
+      "type": "municipality",
+      "slug": "bonifacio--misamis-occidental",
+      "contacts": []
+    },
+    "1004204000": {
+      "psgc": "1004204000",
+      "name": "Calamba",
+      "type": "municipality",
+      "slug": "calamba--misamis-occidental",
+      "contacts": []
+    },
+    "1004205000": {
+      "psgc": "1004205000",
+      "name": "Clarin",
+      "type": "municipality",
+      "slug": "clarin--misamis-occidental",
+      "contacts": []
+    },
+    "1004206000": {
+      "psgc": "1004206000",
+      "name": "Concepcion",
+      "type": "municipality",
+      "slug": "concepcion--misamis-occidental",
+      "contacts": []
+    },
+    "1004207000": {
+      "psgc": "1004207000",
+      "name": "Jimenez",
+      "type": "municipality",
+      "slug": "jimenez--misamis-occidental",
+      "contacts": []
+    },
+    "1004208000": {
+      "psgc": "1004208000",
+      "name": "Lopez Jaena",
+      "type": "municipality",
+      "slug": "lopez-jaena--misamis-occidental",
+      "contacts": []
+    },
+    "1004209000": {
+      "psgc": "1004209000",
+      "name": "City of Oroquieta",
+      "type": "city",
+      "slug": "city-of-oroquieta--misamis-occidental",
+      "contacts": []
+    },
+    "1004210000": {
+      "psgc": "1004210000",
+      "name": "City of Ozamiz",
+      "type": "city",
+      "slug": "city-of-ozamiz--misamis-occidental",
+      "contacts": []
+    },
+    "1004211000": {
+      "psgc": "1004211000",
+      "name": "Panaon",
+      "type": "municipality",
+      "slug": "panaon--misamis-occidental",
+      "contacts": []
+    },
+    "1004212000": {
+      "psgc": "1004212000",
+      "name": "Plaridel",
+      "type": "municipality",
+      "slug": "plaridel--misamis-occidental",
+      "contacts": []
+    },
+    "1004213000": {
+      "psgc": "1004213000",
+      "name": "Sapang Dalaga",
+      "type": "municipality",
+      "slug": "sapang-dalaga--misamis-occidental",
+      "contacts": []
+    },
+    "1004214000": {
+      "psgc": "1004214000",
+      "name": "Sinacaban",
+      "type": "municipality",
+      "slug": "sinacaban--misamis-occidental",
+      "contacts": []
+    },
+    "1004215000": {
+      "psgc": "1004215000",
+      "name": "City of Tangub",
+      "type": "city",
+      "slug": "city-of-tangub--misamis-occidental",
+      "contacts": []
+    },
+    "1004216000": {
+      "psgc": "1004216000",
+      "name": "Tudela",
+      "type": "municipality",
+      "slug": "tudela--misamis-occidental",
+      "contacts": []
+    },
+    "1004217000": {
+      "psgc": "1004217000",
+      "name": "Don Victoriano",
+      "type": "municipality",
+      "slug": "don-victoriano--misamis-occidental",
+      "contacts": []
+    }
+  }
+}

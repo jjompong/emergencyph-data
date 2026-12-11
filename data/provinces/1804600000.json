@@ -1,0 +1,192 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1804600000",
+  "provinceName": "Negros Oriental",
+  "regionPsgc": "1800000000",
+  "regionName": "Negros Island Region (NIR)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1804600000": {
+      "psgc": "1804600000",
+      "name": "Negros Oriental",
+      "type": "province",
+      "slug": "negros-oriental",
+      "contacts": []
+    },
+    "1804601000": {
+      "psgc": "1804601000",
+      "name": "Amlan",
+      "type": "municipality",
+      "slug": "amlan--negros-oriental",
+      "contacts": []
+    },
+    "1804602000": {
+      "psgc": "1804602000",
+      "name": "Ayungon",
+      "type": "municipality",
+      "slug": "ayungon--negros-oriental",
+      "contacts": []
+    },
+    "1804603000": {
+      "psgc": "1804603000",
+      "name": "Bacong",
+      "type": "municipality",
+      "slug": "bacong--negros-oriental",
+      "contacts": []
+    },
+    "1804604000": {
+      "psgc": "1804604000",
+      "name": "City of Bais",
+      "type": "city",
+      "slug": "city-of-bais--negros-oriental",
+      "contacts": []
+    },
+    "1804605000": {
+      "psgc": "1804605000",
+      "name": "Basay",
+      "type": "municipality",
+      "slug": "basay--negros-oriental",
+      "contacts": []
+    },
+    "1804606000": {
+      "psgc": "1804606000",
+      "name": "City of Bayawan",
+      "type": "city",
+      "slug": "city-of-bayawan--negros-oriental",
+      "contacts": []
+    },
+    "1804607000": {
+      "psgc": "1804607000",
+      "name": "Bindoy",
+      "type": "municipality",
+      "slug": "bindoy--negros-oriental",
+      "contacts": []
+    },
+    "1804608000": {
+      "psgc": "1804608000",
+      "name": "City of Canlaon",
+      "type": "city",
+      "slug": "city-of-canlaon--negros-oriental",
+      "contacts": []
+    },
+    "1804609000": {
+      "psgc": "1804609000",
+      "name": "Dauin",
+      "type": "municipality",
+      "slug": "dauin--negros-oriental",
+      "contacts": []
+    },
+    "1804610000": {
+      "psgc": "1804610000",
+      "name": "City of Dumaguete",
+      "type": "city",
+      "slug": "city-of-dumaguete--negros-oriental",
+      "contacts": []
+    },
+    "1804611000": {
+      "psgc": "1804611000",
+      "name": "City of Guihulngan",
+      "type": "city",
+      "slug": "city-of-guihulngan--negros-oriental",
+      "contacts": []
+    },
+    "1804612000": {
+      "psgc": "1804612000",
+      "name": "Jimalalud",
+      "type": "municipality",
+      "slug": "jimalalud--negros-oriental",
+      "contacts": []
+    },
+    "1804613000": {
+      "psgc": "1804613000",
+      "name": "La Libertad",
+      "type": "municipality",
+      "slug": "la-libertad--negros-oriental",
+      "contacts": []
+    },
+    "1804614000": {
+      "psgc": "1804614000",
+      "name": "Mabinay",
+      "type": "municipality",
+      "slug": "mabinay--negros-oriental",
+      "contacts": []
+    },
+    "1804615000": {
+      "psgc": "1804615000",
+      "name": "Manjuyod",
+      "type": "municipality",
+      "slug": "manjuyod--negros-oriental",
+      "contacts": []
+    },
+    "1804616000": {
+      "psgc": "1804616000",
+      "name": "Pamplona",
+      "type": "municipality",
+      "slug": "pamplona--negros-oriental",
+      "contacts": []
+    },
+    "1804617000": {
+      "psgc": "1804617000",
+      "name": "San Jose",
+      "type": "municipality",
+      "slug": "san-jose--negros-oriental",
+      "contacts": []
+    },
+    "1804618000": {
+      "psgc": "1804618000",
+      "name": "Santa Catalina",
+      "type": "municipality",
+      "slug": "santa-catalina--negros-oriental",
+      "contacts": []
+    },
+    "1804619000": {
+      "psgc": "1804619000",
+      "name": "Siaton",
+      "type": "municipality",
+      "slug": "siaton--negros-oriental",
+      "contacts": []
+    },
+    "1804620000": {
+      "psgc": "1804620000",
+      "name": "Sibulan",
+      "type": "municipality",
+      "slug": "sibulan--negros-oriental",
+      "contacts": []
+    },
+    "1804621000": {
+      "psgc": "1804621000",
+      "name": "City of Tanjay",
+      "type": "city",
+      "slug": "city-of-tanjay--negros-oriental",
+      "contacts": []
+    },
+    "1804622000": {
+      "psgc": "1804622000",
+      "name": "Tayasan",
+      "type": "municipality",
+      "slug": "tayasan--negros-oriental",
+      "contacts": []
+    },
+    "1804623000": {
+      "psgc": "1804623000",
+      "name": "Valencia",
+      "type": "municipality",
+      "slug": "valencia--negros-oriental",
+      "contacts": []
+    },
+    "1804624000": {
+      "psgc": "1804624000",
+      "name": "Vallehermoso",
+      "type": "municipality",
+      "slug": "vallehermoso--negros-oriental",
+      "contacts": []
+    },
+    "1804625000": {
+      "psgc": "1804625000",
+      "name": "Zamboanguita",
+      "type": "municipality",
+      "slug": "zamboanguita--negros-oriental",
+      "contacts": []
+    }
+  }
+}

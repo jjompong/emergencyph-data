@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schemas/hotlines.schema.json",
+  "shardId": "1102500000",
+  "provinceName": "Davao Oriental",
+  "regionPsgc": "1100000000",
+  "regionName": "Region XI (Davao Region)",
+  "updated_at": "2026-12-11",
+  "locations": {
+    "1102500000": {
+      "psgc": "1102500000",
+      "name": "Davao Oriental",
+      "type": "province",
+      "slug": "davao-oriental",
+      "contacts": []
+    },
+    "1102501000": {
+      "psgc": "1102501000",
+      "name": "Baganga",
+      "type": "municipality",
+      "slug": "baganga--davao-oriental",
+      "contacts": []
+    },
+    "1102502000": {
+      "psgc": "1102502000",
+      "name": "Banaybanay",
+      "type": "municipality",
+      "slug": "banaybanay--davao-oriental",
+      "contacts": []
+    },
+    "1102503000": {
+      "psgc": "1102503000",
+      "name": "Boston",
+      "type": "municipality",
+      "slug": "boston--davao-oriental",
+      "contacts": []
+    },
+    "1102504000": {
+      "psgc": "1102504000",
+      "name": "Caraga",
+      "type": "municipality",
+      "slug": "caraga--davao-oriental",
+      "contacts": []
+    },
+    "1102505000": {
+      "psgc": "1102505000",
+      "name": "Cateel",
+      "type": "municipality",
+      "slug": "cateel--davao-oriental",
+      "contacts": []
+    },
+    "1102506000": {
+      "psgc": "1102506000",
+      "name": "Governor Generoso",
+      "type": "municipality",
+      "slug": "governor-generoso--davao-oriental",
+      "contacts": []
+    },
+    "1102507000": {
+      "psgc": "1102507000",
+      "name": "Lupon",
+      "type": "municipality",
+      "slug": "lupon--davao-oriental",
+      "contacts": []
+    },
+    "1102508000": {
+      "psgc": "1102508000",
+      "name": "Manay",
+      "type": "municipality",
+      "slug": "manay--davao-oriental",
+      "contacts": []
+    },
+    "1102509000": {
+      "psgc": "1102509000",
+      "name": "City of Mati",
+      "type": "city",
+      "slug": "city-of-mati--davao-oriental",
+      "contacts": []
+    },
+    "1102510000": {
+      "psgc": "1102510000",
+      "name": "San Isidro",
+      "type": "municipality",
+      "slug": "san-isidro--davao-oriental",
+      "contacts": []
+    },
+    "1102511000": {
+      "psgc": "1102511000",
+      "name": "Tarragona",
+      "type": "municipality",
+      "slug": "tarragona--davao-oriental",
+      "contacts": []
+    }
+  }
+}
