@@ -11,7 +11,68 @@
       "name": "Misamis Oriental",
       "type": "province",
       "slug": "misamis-oriental",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "pnp-10043-misor-ppo",
+          "agency": "Misamis Oriental Police Provincial Office (MOPPO)",
+          "category": "police",
+          "coverage_note": "Province-wide police tactical operations center for Misamis Oriental.",
+          "numbers": [
+            {
+              "display": "(088) 214-1706",
+              "dial": "+63882141706",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "(088) 579-1110",
+              "dial": "+63885791110",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Provincial Headquarters",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0998-598-6943",
+              "dial": "+639985986943",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0917-771-4068",
+              "dial": "+639177714068",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        }
+      ]
     },
     "1004301000": {
       "psgc": "1004301000",
@@ -194,7 +255,110 @@
       "type": "huc",
       "slug": "city-of-cagayan-de-oro--misamis-oriental",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-10305-cdo-cdrrmd",
+          "agency": "Cagayan de Oro CDRRMD — Oro Rescue",
+          "category": "drrmo",
+          "coverage_note": "Cagayan de Oro City disaster response and 24/7 emergency dispatch.",
+          "numbers": [
+            {
+              "display": "911",
+              "dial": "911",
+              "type": "short_code",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Cagayan de Oro 911 / Oro Rescue",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.cagayandeoro.gov.ph/index.php/the-city/the-city-hall/the-departments-and-offices/city-disaster-risk-reduction-and-management-department"
+            },
+            {
+              "display": "0917-770-5044",
+              "dial": "+639177705044",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "CDRRMD - Oro Rescue",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.cagayandeoro.gov.ph/index.php/the-city/the-city-hall/the-departments-and-offices/city-disaster-risk-reduction-and-management-department"
+            }
+          ]
+        },
+        {
+          "id": "pnp-10305-cdo-cpo",
+          "agency": "Cagayan de Oro City Police Office (COCPO)",
+          "category": "police",
+          "coverage_note": "Cagayan de Oro City 24/7 police tactical operations center.",
+          "numbers": [
+            {
+              "display": "(088) 858-3085",
+              "dial": "+63888583085",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0917-771-3663",
+              "dial": "+639177713663",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0936-401-7888",
+              "dial": "+639364017888",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "prc-10305-cdo-chapter",
+          "agency": "Philippine Red Cross — Misamis Oriental–Cagayan de Oro Chapter",
+          "category": "medical",
+          "coverage_note": "Mindanao Regional Blood Center and humanitarian response.",
+          "numbers": [
+            {
+              "display": "(088) 856-8855",
+              "dial": "+63888568855",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Mindanao Regional Blood Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

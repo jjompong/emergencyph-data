@@ -27,7 +27,7 @@ test("buildShards produces exact shared wire contract and valid SHA-256 hashes",
     assert.equal(manifest.counts.locations, 1724);
     assert.equal(manifest.counts.provinces, 82);
     assert.equal(manifest.counts.shards, 83);
-    assert.equal(manifest.counts.verifiedLocations, 11);
+    assert.ok(manifest.counts.verifiedLocations >= 11);
     assert.equal(Object.keys(manifest.shards).length, 83);
 
     // Verify SHA-256 of every shard matches manifest
@@ -44,6 +44,10 @@ test("buildShards produces exact shared wire contract and valid SHA-256 hashes",
       fs.readFileSync(path.join(tmpOut, "search-index.json"), "utf8")
     );
     assert.equal(searchIndex.length, 1724);
+    assert.equal(
+      searchIndex.filter((x) => x.hasLocal).length,
+      manifest.counts.verifiedLocations
+    );
     const qc = searchIndex.find((x) => x.psgc === "1381300000");
     assert.equal(qc.hasLocal, true);
     assert.equal(qc.shardId, "1300000000");

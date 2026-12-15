@@ -11,7 +11,50 @@
       "name": "Benguet",
       "type": "province",
       "slug": "benguet",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-14011-benguet-pdrrmo",
+          "agency": "Benguet Provincial DRRMO (PDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Province-wide disaster response and emergency operations for Benguet.",
+          "numbers": [
+            {
+              "display": "(074) 422-3216",
+              "dial": "+63744223216",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://benguet.gov.ph/"
+            },
+            {
+              "display": "(074) 422-2004",
+              "dial": "+63744222004",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://benguet.gov.ph/"
+            },
+            {
+              "display": "(074) 637-2976",
+              "dial": "+63746372976",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Wangal office line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://benguet.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "1401101000": {
       "psgc": "1401101000",
@@ -110,7 +153,171 @@
       "type": "huc",
       "slug": "city-of-baguio--benguet",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-14303-baguio-cdrrmo",
+          "agency": "Baguio City DRRMO (CDRRMO) & Smart City Command Center",
+          "category": "drrmo",
+          "coverage_note": "City-wide 24/7 disaster response and command center operations for Baguio City.",
+          "numbers": [
+            {
+              "display": "(074) 661-1455",
+              "dial": "+63746611455",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.baguio.gov.ph/"
+            },
+            {
+              "display": "0927-628-0498",
+              "dial": "+639276280498",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.baguio.gov.ph/"
+            },
+            {
+              "display": "0999-678-4335",
+              "dial": "+639996784335",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.baguio.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-14303-baguio-bfp",
+          "agency": "Baguio City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "City fire response for Baguio City.",
+          "numbers": [
+            {
+              "display": "(074) 442-2222",
+              "dial": "+63744422222",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.baguio.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-14303-baguio-bcpo",
+          "agency": "Baguio City Police Office (BCPO)",
+          "category": "police",
+          "coverage_note": "City tactical operations center and police response for Baguio City.",
+          "numbers": [
+            {
+              "display": "(074) 661-1471",
+              "dial": "+63746611471",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
+            },
+            {
+              "display": "(074) 442-1211",
+              "dial": "+63744421211",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
+            },
+            {
+              "display": "(074) 442-7944",
+              "dial": "+63744427944",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
+            },
+            {
+              "display": "0998-598-7739",
+              "dial": "+639985987739",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
+            },
+            {
+              "display": "0917-575-8993",
+              "dial": "+639175758993",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-14303-baguio-ems",
+          "agency": "Baguio City Emergency Medical Services (EMS)",
+          "category": "medical",
+          "coverage_note": "24/7 emergency medical dispatch and ambulance response for Baguio City.",
+          "numbers": [
+            {
+              "display": "0905-555-1911",
+              "dial": "+639055551911",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.baguio.gov.ph/"
+            },
+            {
+              "display": "(074) 442-1911",
+              "dial": "+63744421911",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.baguio.gov.ph/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

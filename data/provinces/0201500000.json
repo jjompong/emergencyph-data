@@ -11,7 +11,42 @@
       "name": "Cagayan",
       "type": "province",
       "slug": "cagayan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-02015-cagayan-pdrrmo",
+          "agency": "Cagayan Provincial DRRMO (PDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Province-wide disaster risk reduction and emergency response for Cagayan.",
+          "numbers": [
+            {
+              "display": "0975-434-8083",
+              "dial": "+639754348083",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.cagayan.gov.ph/"
+            },
+            {
+              "display": "0966-642-2340",
+              "dial": "+639666422340",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.cagayan.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0201501000": {
       "psgc": "0201501000",
@@ -214,7 +249,69 @@
       "name": "Tuguegarao City",
       "type": "city",
       "slug": "tuguegarao-city--cagayan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0201529-tuguegarao-command",
+          "agency": "Tuguegarao City Command Center",
+          "category": "drrmo",
+          "coverage_note": "City emergency command center for Tuguegarao City (provincial capital).",
+          "numbers": [
+            {
+              "display": "0916-887-2897",
+              "dial": "+639168872897",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://e.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0201529-cvmc",
+          "agency": "Cagayan Valley Medical Center (CVMC)",
+          "category": "medical",
+          "coverage_note": "DOH tertiary trauma and emergency hospital in Tuguegarao City.",
+          "numbers": [
+            {
+              "display": "(078) 301-0000",
+              "dial": "+63783010000",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0201529-cagelco1",
+          "agency": "CAGELCO I - Tuguegarao City Operations",
+          "category": "utilities",
+          "coverage_note": "Electric cooperative operations hotline for Tuguegarao City.",
+          "numbers": [
+            {
+              "display": "0917-578-2437",
+              "dial": "+639175782437",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.cagayan.gov.ph/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

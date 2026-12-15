@@ -12,7 +12,104 @@
       "type": "huc",
       "slug": "city-of-caloocan--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13801-caloocan-cdrrmo",
+          "agency": "Caloocan City Disaster Risk Reduction and Management Office (CDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Caloocan City emergency operations center and disaster response.",
+          "numbers": [
+            {
+              "display": "(02) 5310-6972",
+              "dial": "+63253106972",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "CDRRMO Emergency Operations Center landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://newsinfo.inquirer.net/1417537/novel-coronavirus-update"
+            },
+            {
+              "display": "0916-797-6365",
+              "dial": "+639167976365",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "CDRRMO Emergency Operations Center mobile",
+              "verified_at": "2026-12-11",
+              "source_url": "https://newsinfo.inquirer.net/1417537/novel-coronavirus-update"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13801-caloocan-police",
+          "agency": "Caloocan City Police Station (PNP-NPD)",
+          "category": "police",
+          "coverage_note": "Caloocan City local police station under Northern Police District.",
+          "numbers": [
+            {
+              "display": "0998-598-7862",
+              "dial": "+639985987862",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Caloocan Police Station mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://npd.ncrpo.pnp.gov.ph/"
+            },
+            {
+              "display": "(02) 8365-7230",
+              "dial": "+63283657230",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "Caloocan City Police Station desk",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "(02) 8362-3291",
+              "dial": "+63283623291",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "Caloocan City Police Station desk",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13801-caloocan-medical-center",
+          "agency": "Caloocan City Medical Center",
+          "category": "medical",
+          "coverage_note": "City-run hospital emergency and trunk lines (South and North campuses).",
+          "numbers": [
+            {
+              "display": "(02) 5310-7925",
+              "dial": "+63253107925",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "Caloocan City Medical Center (South)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://newsinfo.inquirer.net/1417537/novel-coronavirus-update"
+            },
+            {
+              "display": "(02) 8282-3397",
+              "dial": "+63282823397",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "Caloocan City Medical Center (North)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://newsinfo.inquirer.net/1417537/novel-coronavirus-update"
+            }
+          ]
+        }
+      ]
     },
     "1380200000": {
       "psgc": "1380200000",
@@ -20,7 +117,137 @@
       "type": "huc",
       "slug": "city-of-las-pinas--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13802-las-pinas-drrmo",
+          "agency": "Las Piñas City DRRMO",
+          "category": "drrmo",
+          "coverage_note": "Las Piñas City disaster risk reduction and emergency response.",
+          "numbers": [
+            {
+              "display": "(02) 8871-4343",
+              "dial": "+63288714343",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "Las Piñas DRRMO / Mayor's Office direct line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
+            },
+            {
+              "display": "(02) 8871-4344",
+              "dial": "+63288714344",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
+            },
+            {
+              "display": "(02) 8871-4345",
+              "dial": "+63288714345",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
+            },
+            {
+              "display": "(02) 8873-0765",
+              "dial": "+63288730765",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
+            },
+            {
+              "display": "(02) 8526-7056",
+              "dial": "+63285267056",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13802-las-pinas-bfp",
+          "agency": "Las Piñas City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "Bureau of Fire Protection Las Piñas station.",
+          "numbers": [
+            {
+              "display": "(02) 8874-6177",
+              "dial": "+63288746177",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Las Piñas Fire Station hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13802-las-pinas-police",
+          "agency": "Las Piñas City Police Station (PNP-SPD)",
+          "category": "police",
+          "coverage_note": "Las Piñas City Police Station under Southern Police District.",
+          "numbers": [
+            {
+              "display": "(02) 8874-9201",
+              "dial": "+63288749201",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Las Piñas City Police Station desk",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/PNP-TELEPHONE-DIRECTORY.pdf"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13802-lpghstc",
+          "agency": "Las Piñas General Hospital and Satellite Trauma Center",
+          "category": "medical",
+          "coverage_note": "DOH Level 3 hospital and satellite trauma center in Las Piñas City.",
+          "numbers": [
+            {
+              "display": "(02) 8873-0556",
+              "dial": "+63288730556",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Hospital trunk line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://lpghstc.doh.gov.ph/"
+            },
+            {
+              "display": "(02) 8824-9434",
+              "dial": "+63288249434",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Hospital trunk line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://lpghstc.doh.gov.ph/"
+            },
+            {
+              "display": "0995-629-7269",
+              "dial": "+639956297269",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "Hospital mobile contact",
+              "verified_at": "2026-12-11",
+              "source_url": "https://lpghstc.doh.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "1380300000": {
       "psgc": "1380300000",
@@ -46,6 +273,89 @@
               "notes": "Makati C3 emergency hotline",
               "verified_at": "2026-12-11",
               "source_url": "https://www.makati.gov.ph/"
+            },
+            {
+              "display": "(02) 8236-5790",
+              "dial": "+63282365790",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Makati C3 Operations Center (non-PLDT lines)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.makati.gov.ph/pages/hotlines/main"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13803-makati-police",
+          "agency": "Makati City Police Station (PNP-SPD)",
+          "category": "police",
+          "coverage_note": "Makati City police assistance and operations desk.",
+          "numbers": [
+            {
+              "display": "(02) 8887-1798",
+              "dial": "+63288871798",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Makati Police Department landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.makati.gov.ph/pages/hotlines/main"
+            },
+            {
+              "display": "0929-793-6525",
+              "dial": "+639297936525",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Makati Police mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.makati.gov.ph/pages/hotlines/main"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13803-makati-bfp",
+          "agency": "Makati City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "Makati Bureau of Fire Protection firefighting and fire response.",
+          "numbers": [
+            {
+              "display": "(02) 8818-5150",
+              "dial": "+63288185150",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.makati.gov.ph/pages/hotlines/main"
+            },
+            {
+              "display": "(02) 8816-2553",
+              "dial": "+63288162553",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.makati.gov.ph/pages/hotlines/main"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13803-ospital-ng-makati",
+          "agency": "Ospital ng Makati",
+          "category": "medical",
+          "coverage_note": "Makati City public hospital emergency and trunk line.",
+          "numbers": [
+            {
+              "display": "(02) 8882-6316",
+              "dial": "+63288826316",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Ospital ng Makati trunk line (8882-6316 to 36)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.makati.gov.ph/pages/hotlines/main"
             }
           ]
         }
@@ -57,7 +367,169 @@
       "type": "huc",
       "slug": "city-of-malabon--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13804-malabon-drrmo",
+          "agency": "Malabon Command Center / MDRRMO",
+          "category": "drrmo",
+          "coverage_note": "Malabon City 24/7 command center and disaster response.",
+          "numbers": [
+            {
+              "display": "(02) 8921-6009",
+              "dial": "+63289216009",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Malabon Command Center landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/press-releases/2026/08/20/mayor-jeannie-assures-malabuenos-assistance-just-a-click-call-text-away"
+            },
+            {
+              "display": "(02) 8921-6029",
+              "dial": "+63289216029",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Malabon Command Center landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/press-releases/2026/08/20/mayor-jeannie-assures-malabuenos-assistance-just-a-click-call-text-away"
+            },
+            {
+              "display": "0942-372-9891",
+              "dial": "+639423729891",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Malabon Command Center mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/press-releases/2026/08/20/mayor-jeannie-assures-malabuenos-assistance-just-a-click-call-text-away"
+            },
+            {
+              "display": "0919-062-5588",
+              "dial": "+639190625588",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Malabon Command Center mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/press-releases/2026/08/20/mayor-jeannie-assures-malabuenos-assistance-just-a-click-call-text-away"
+            },
+            {
+              "display": "0917-689-8657",
+              "dial": "+639176898657",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice", "sms"],
+              "notes": "TXTMJS text hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/press-releases/2026/08/20/mayor-jeannie-assures-malabuenos-assistance-just-a-click-call-text-away"
+            },
+            {
+              "display": "(02) 8281-4999",
+              "dial": "+63282814999",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "City Hall trunk line (DRRMO locals 1017 & 1018)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://malabon.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13804-malabon-police",
+          "agency": "Malabon City Police Station (PNP-NPD)",
+          "category": "police",
+          "coverage_note": "Malabon City Police Station under Northern Police District.",
+          "numbers": [
+            {
+              "display": "(02) 8281-1133",
+              "dial": "+63282811133",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://malabon.gov.ph/"
+            },
+            {
+              "display": "(02) 8281-1135",
+              "dial": "+63282811135",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://malabon.gov.ph/"
+            },
+            {
+              "display": "(02) 8281-1137",
+              "dial": "+63282811137",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://malabon.gov.ph/"
+            },
+            {
+              "display": "(02) 8288-3895",
+              "dial": "+63282883895",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://malabon.gov.ph/"
+            },
+            {
+              "display": "0998-598-7864",
+              "dial": "+639985987864",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Malabon Police Station mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://npd.ncrpo.pnp.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13804-malabon-bfp",
+          "agency": "Malabon City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "Bureau of Fire Protection Malabon station.",
+          "numbers": [
+            {
+              "display": "(02) 8361-9712",
+              "dial": "+63283619712",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://malabon.gov.ph/"
+            },
+            {
+              "display": "(02) 8281-1141",
+              "dial": "+63282811141",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://malabon.gov.ph/"
+            },
+            {
+              "display": "(02) 8281-4607",
+              "dial": "+63282814607",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://malabon.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "1380500000": {
       "psgc": "1380500000",
@@ -65,7 +537,122 @@
       "type": "huc",
       "slug": "city-of-mandaluyong--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13805-mandaluyong-cdrrmo",
+          "agency": "Mandaluyong City DRRMO (Tiger C3)",
+          "category": "drrmo",
+          "coverage_note": "Mandaluyong City disaster risk reduction, rescue, and command center.",
+          "numbers": [
+            {
+              "display": "(02) 8533-2225",
+              "dial": "+63285332225",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Mandaluyong CDRRMO emergency hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+            },
+            {
+              "display": "(02) 8533-1897",
+              "dial": "+63285331897",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Mandaluyong CDRRMO direct line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13805-mandaluyong-police",
+          "agency": "Mandaluyong City Police Station (PNP-EPD)",
+          "category": "police",
+          "coverage_note": "Mandaluyong City Police Station under Eastern Police District.",
+          "numbers": [
+            {
+              "display": "(02) 8532-2145",
+              "dial": "+63285322145",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Mandaluyong Police emergency hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+            },
+            {
+              "display": "(02) 8532-5001",
+              "dial": "+63285325001",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "Mandaluyong City Hall & Police trunk line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13805-mandaluyong-bfp",
+          "agency": "Mandaluyong City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "Mandaluyong central fire station and substation lines.",
+          "numbers": [
+            {
+              "display": "(02) 8532-2189",
+              "dial": "+63285322189",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Mandaluyong Fire Station hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+            },
+            {
+              "display": "(02) 8532-2402",
+              "dial": "+63285322402",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Mandaluyong Fire Station hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+            },
+            {
+              "display": "(02) 8534-7450",
+              "dial": "+63285347450",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Hulo Fire Substation",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+            },
+            {
+              "display": "(02) 8531-7476",
+              "dial": "+63285317476",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Gen. Kalentong Fire Substation",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+            },
+            {
+              "display": "(02) 8634-2070",
+              "dial": "+63286342070",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Greenfield District Fire Substation",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+            }
+          ]
+        }
+      ]
     },
     "1380600000": {
       "psgc": "1380600000",
@@ -73,7 +660,124 @@
       "type": "huc",
       "slug": "city-of-manila--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13806-manila-meoc",
+          "agency": "Manila Emergency Operations Center (MEOC)",
+          "category": "drrmo",
+          "coverage_note": "City of Manila 24/7 emergency operations and disaster coordination.",
+          "numbers": [
+            {
+              "display": "(02) 8527-5174",
+              "dial": "+63285275174",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "24/7 Manila Emergency Operations Center landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://newsinfo.inquirer.net/1417537/novel-coronavirus-update"
+            },
+            {
+              "display": "0915-065-6335",
+              "dial": "+639150656335",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "MEOC mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://newsinfo.inquirer.net/1417537/novel-coronavirus-update"
+            },
+            {
+              "display": "0995-496-6176",
+              "dial": "+639954966176",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "MEOC mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://newsinfo.inquirer.net/1417537/novel-coronavirus-update"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13806-manila-mpd",
+          "agency": "Manila Police District (MPD - PNP)",
+          "category": "police",
+          "coverage_note": "Manila Police District Tactical Operations Center.",
+          "numbers": [
+            {
+              "display": "(02) 8523-3378",
+              "dial": "+63285233378",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "MPD Tactical Operations Intelligence Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/PNP-TELEPHONE-DIRECTORY.pdf"
+            },
+            {
+              "display": "(02) 8525-8738",
+              "dial": "+63285258738",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "MPD Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/PNP-TELEPHONE-DIRECTORY.pdf"
+            },
+            {
+              "display": "0917-899-2092",
+              "dial": "+639178992092",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "MPD mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/PNP-TELEPHONE-DIRECTORY.pdf"
+            },
+            {
+              "display": "0919-995-0976",
+              "dial": "+639199950976",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "MPD mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/PNP-TELEPHONE-DIRECTORY.pdf"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13806-ospital-ng-maynila",
+          "agency": "Ospital ng Maynila Medical Center (OMMC)",
+          "category": "medical",
+          "coverage_note": "City of Manila Level 3 government hospital.",
+          "numbers": [
+            {
+              "display": "(02) 8846-7629",
+              "dial": "+63288467629",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+            },
+            {
+              "display": "(02) 8525-5479",
+              "dial": "+63285255479",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+            }
+          ]
+        }
+      ]
     },
     "1380700000": {
       "psgc": "1380700000",
@@ -99,6 +803,129 @@
               "notes": "Marikina Rescue 161 hotline",
               "verified_at": "2026-12-11",
               "source_url": "https://www.marikina.gov.ph/"
+            },
+            {
+              "display": "(02) 8646-2436",
+              "dial": "+63286462436",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Rescue 161 trunk line (8646-2436 to 38)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.marikina.gov.ph/contact"
+            },
+            {
+              "display": "(02) 8646-0427",
+              "dial": "+63286460427",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.marikina.gov.ph/contact"
+            },
+            {
+              "display": "(02) 7116-5532",
+              "dial": "+63271165532",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.marikina.gov.ph/contact"
+            },
+            {
+              "display": "0917-584-2168",
+              "dial": "+639175842168",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.marikina.gov.ph/contact"
+            },
+            {
+              "display": "0928-559-3341",
+              "dial": "+639285593341",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.marikina.gov.ph/contact"
+            },
+            {
+              "display": "0998-997-0115",
+              "dial": "+639989970115",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.marikina.gov.ph/contact"
+            },
+            {
+              "display": "0998-579-6435",
+              "dial": "+639985796435",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.marikina.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13807-marikina-police",
+          "agency": "Marikina City Police Station (PNP-EPD)",
+          "category": "police",
+          "coverage_note": "Marikina City Police Station under Eastern Police District.",
+          "numbers": [
+            {
+              "display": "(02) 8646-1650",
+              "dial": "+63286461650",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "(02) 8646-1622",
+              "dial": "+63286461622",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "0998-967-4508",
+              "dial": "+639989674508",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Marikina Police Station mobile line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13807-armmc",
+          "agency": "Amang Rodriguez Memorial Medical Center (DOH)",
+          "category": "medical",
+          "coverage_note": "DOH Level 3 medical center serving Marikina City.",
+          "numbers": [
+            {
+              "display": "(02) 8422-6264",
+              "dial": "+63284226264",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Information trunk line (842-AMANG)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://armmc.doh.gov.ph/"
             }
           ]
         }
@@ -110,7 +937,104 @@
       "type": "huc",
       "slug": "city-of-muntinlupa--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13808-muntinlupa-drrmo",
+          "agency": "Muntinlupa City DRRMO",
+          "category": "drrmo",
+          "coverage_note": "Muntinlupa City Department of Disaster Resilience and Management (also reachable locally via 137-175).",
+          "numbers": [
+            {
+              "display": "(02) 8373-5165",
+              "dial": "+63283735165",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Muntinlupa DRRMO emergency landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://ddrm.muntinlupacity.gov.ph/services/"
+            },
+            {
+              "display": "0921-542-7123",
+              "dial": "+639215427123",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Muntinlupa DRRMO Smart hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://ddrm.muntinlupacity.gov.ph/services/"
+            },
+            {
+              "display": "0927-257-9322",
+              "dial": "+639272579322",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Muntinlupa DRRMO Globe hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://ddrm.muntinlupacity.gov.ph/services/"
+            },
+            {
+              "display": "(02) 8925-4382",
+              "dial": "+63289254382",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "DRRMO office direct line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://ddrm.muntinlupacity.gov.ph/services/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13808-muntinlupa-police",
+          "agency": "Muntinlupa City Police Station (PNP-SPD)",
+          "category": "police",
+          "coverage_note": "Muntinlupa City Police Station under Southern Police District.",
+          "numbers": [
+            {
+              "display": "(02) 8862-2611",
+              "dial": "+63288622611",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Station Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "(02) 8862-3778",
+              "dial": "+63288623778",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "Chief of Police / Operations",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13808-ospital-ng-muntinlupa",
+          "agency": "Ospital ng Muntinlupa (OsMun)",
+          "category": "medical",
+          "coverage_note": "City-run hospital in Alabang, Muntinlupa.",
+          "numbers": [
+            {
+              "display": "(02) 8771-0457",
+              "dial": "+63287710457",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Ospital ng Muntinlupa trunk line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://muntinlupacity.gov.ph/ospital-ng-muntinlupa/"
+            }
+          ]
+        }
+      ]
     },
     "1380900000": {
       "psgc": "1380900000",
@@ -118,7 +1042,139 @@
       "type": "huc",
       "slug": "city-of-navotas--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13809-navotas-drrmo",
+          "agency": "Navotas City Emergency / TXT JRT",
+          "category": "drrmo",
+          "coverage_note": "Navotas City rescue, disaster response, and TXT JRT reporting lines.",
+          "numbers": [
+            {
+              "display": "(02) 8281-1111",
+              "dial": "+63282811111",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Navotas emergency and rescue hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2024/07/24/223-families-rescued-in-navotas-city-amid-heavy-rains-flooding"
+            },
+            {
+              "display": "0917-521-8578",
+              "dial": "+639175218578",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice", "sms"],
+              "notes": "TXT JRT Globe hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2024/07/24/223-families-rescued-in-navotas-city-amid-heavy-rains-flooding"
+            },
+            {
+              "display": "0908-886-8578",
+              "dial": "+639088868578",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice", "sms"],
+              "notes": "TXT JRT Smart hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2024/07/24/223-families-rescued-in-navotas-city-amid-heavy-rains-flooding"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13809-navotas-police",
+          "agency": "Navotas City Police Station (PNP-NPD)",
+          "category": "police",
+          "coverage_note": "Navotas City Police Station under Northern Police District.",
+          "numbers": [
+            {
+              "display": "(02) 8281-9110",
+              "dial": "+63282819110",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "(02) 8281-8632",
+              "dial": "+63282818632",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "(02) 8281-9909",
+              "dial": "+63282819909",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "(02) 8281-9105",
+              "dial": "+63282819105",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "0999-904-4274",
+              "dial": "+639999044274",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "0998-598-7866",
+              "dial": "+639985987866",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Navotas Police Station mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://npd.ncrpo.pnp.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13809-navotas-city-hospital",
+          "agency": "Navotas City Hospital",
+          "category": "medical",
+          "coverage_note": "City-run public hospital in Navotas.",
+          "numbers": [
+            {
+              "display": "(02) 8374-0135",
+              "dial": "+63283740135",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+            },
+            {
+              "display": "(02) 8374-3463",
+              "dial": "+63283743463",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+            }
+          ]
+        }
+      ]
     },
     "1381000000": {
       "psgc": "1381000000",
@@ -126,7 +1182,48 @@
       "type": "huc",
       "slug": "city-of-paranaque--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13810-paranaque-drrmo",
+          "agency": "Parañaque Emergency Operations Center (ELO)",
+          "category": "drrmo",
+          "coverage_note": "Parañaque City emergency operations and disaster response lines.",
+          "numbers": [
+            {
+              "display": "(02) 8820-7783",
+              "dial": "+63288207783",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Parañaque local hotline (8820-PQUE)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2024/11/17/para-a-que-mayor-issues-pre-emptive-evacuation-order-due-to-st-pepito"
+            },
+            {
+              "display": "0961-096-6249",
+              "dial": "+639610966249",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Smart mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2024/11/17/para-a-que-mayor-issues-pre-emptive-evacuation-order-due-to-st-pepito"
+            },
+            {
+              "display": "0956-394-0176",
+              "dial": "+639563940176",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Globe mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://newsinfo.inquirer.net/1273574/complaints-and-abuses"
+            }
+          ]
+        }
+      ]
     },
     "1381100000": {
       "psgc": "1381100000",
@@ -134,7 +1231,116 @@
       "type": "huc",
       "slug": "pasay-city--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13811-pasay-cdrrmo",
+          "agency": "Pasay City DRRMO",
+          "category": "drrmo",
+          "coverage_note": "Pasay City Disaster Risk Reduction and Management Office emergency lines.",
+          "numbers": [
+            {
+              "display": "0905-493-9111",
+              "dial": "+639054939111",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Pasay DRRMO mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2026/08/29/pasay-main-roads-passable-despite-red-rainfall-warning"
+            },
+            {
+              "display": "(02) 8551-7777",
+              "dial": "+63285517777",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Pasay DRRMO emergency landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2026/08/29/pasay-main-roads-passable-despite-red-rainfall-warning"
+            },
+            {
+              "display": "(02) 8833-8512",
+              "dial": "+63288338512",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Pasay DRRMO emergency landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2026/08/29/pasay-main-roads-passable-despite-red-rainfall-warning"
+            },
+            {
+              "display": "(02) 8887-2729",
+              "dial": "+63288872729",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "888-PASAY trunkline (DRRMO locals 1371-1373)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2026/08/29/pasay-main-roads-passable-despite-red-rainfall-warning"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13811-pasay-police",
+          "agency": "Pasay City Police Station (PNP-SPD)",
+          "category": "police",
+          "coverage_note": "Pasay City Police Station Tactical Operations Center and sub-stations.",
+          "numbers": [
+            {
+              "display": "(02) 8831-1544",
+              "dial": "+63288311544",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Station Tactical Operations Center (STOC)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://spd.ncrpo.pnp.gov.ph/contact-us/"
+            },
+            {
+              "display": "0956-800-5277",
+              "dial": "+639568005277",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "STOC mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://spd.ncrpo.pnp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(02) 8353-1869",
+              "dial": "+63283531869",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Sub-Station 3 (Pasay Market)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "(02) 8550-1976",
+              "dial": "+63285501976",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Sub-Station 5 (Taft Ave)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "(02) 8852-6719",
+              "dial": "+63288526719",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Sub-Station 7 (Maricaban)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            }
+          ]
+        }
+      ]
     },
     "1381200000": {
       "psgc": "1381200000",
@@ -161,6 +1367,99 @@
               "notes": "Pasig City emergency hotline",
               "verified_at": "2026-12-11",
               "source_url": "https://www.pasigcity.gov.ph/"
+            },
+            {
+              "display": "0908-899-3333",
+              "dial": "+639088993333",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["sms"],
+              "notes": "Pasig Ka-TXT text-only emergency hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pasigcity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13812-pasig-police",
+          "agency": "Pasig City Police Station (PNP-EPD)",
+          "category": "police",
+          "coverage_note": "Pasig City Police Station under Eastern Police District.",
+          "numbers": [
+            {
+              "display": "(02) 8477-7953",
+              "dial": "+63284777953",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pasigcity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13812-pasig-bfp",
+          "agency": "Pasig City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "Bureau of Fire Protection Pasig City station.",
+          "numbers": [
+            {
+              "display": "0932-779-8621",
+              "dial": "+639327798621",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pasigcity.gov.ph/"
+            },
+            {
+              "display": "(02) 8641-2815",
+              "dial": "+63286412815",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pasigcity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13812-pasig-hospitals",
+          "agency": "Pasig City Public Hospitals (PCGH / Children's Hospital)",
+          "category": "medical",
+          "coverage_note": "Pasig City General Hospital and Pasig City Children's Hospital.",
+          "numbers": [
+            {
+              "display": "(02) 8642-7379",
+              "dial": "+63286427379",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Pasig City General Hospital",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pasigcity.gov.ph/"
+            },
+            {
+              "display": "(02) 8642-7381",
+              "dial": "+63286427381",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Pasig City General Hospital",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pasigcity.gov.ph/"
+            },
+            {
+              "display": "(02) 8643-2222",
+              "dial": "+63286432222",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Pasig City Children's Hospital",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pasigcity.gov.ph/"
             }
           ]
         }
@@ -177,7 +1476,7 @@
           "id": "lgu-13813-qc-helpline-122",
           "agency": "Quezon City Helpline 122 / QCDRRMO",
           "category": "drrmo",
-          "coverage_note": "Quezon City 24/7 emergency dispatch and city assistance helpline.",
+          "coverage_note": "Quezon City 24/7 emergency dispatch, EMS/SAR, and city assistance helpline.",
           "numbers": [
             {
               "display": "122",
@@ -190,6 +1489,142 @@
               "notes": "QC Helpline 122",
               "verified_at": "2026-12-11",
               "source_url": "https://quezoncity.gov.ph/"
+            },
+            {
+              "display": "(02) 8927-5914",
+              "dial": "+63289275914",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "QCDRRMO Emergency Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/contact-us/"
+            },
+            {
+              "display": "(02) 8928-4396",
+              "dial": "+63289284396",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "QCDRRMO / Emergency Medical Services & SAR",
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/contact-us/"
+            },
+            {
+              "display": "(02) 8988-4242",
+              "dial": "+63289884242",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "QC Hall trunk line (QCDRRMO locals 8038, 7245, 8416, 8407)",
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/contact-us/"
+            },
+            {
+              "display": "0977-031-2892",
+              "dial": "+639770312892",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "QCDRRMO Operations Center Globe line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/contact-us/"
+            },
+            {
+              "display": "0947-885-9929",
+              "dial": "+639478859929",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "QCDRRMO Operations Center Smart line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/contact-us/"
+            },
+            {
+              "display": "0947-884-7498",
+              "dial": "+639478847498",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "QC Emergency Medical Services / Search and Rescue",
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13813-qc-qcpd",
+          "agency": "Quezon City Police District (QCPD - PNP)",
+          "category": "police",
+          "coverage_note": "Quezon City Police District headquarters and emergency hotline.",
+          "numbers": [
+            {
+              "display": "(02) 8925-8326",
+              "dial": "+63289258326",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/"
+            },
+            {
+              "display": "0917-840-3925",
+              "dial": "+639178403925",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "QCPD emergency mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13813-qc-qcfd",
+          "agency": "Quezon City Fire District (QCFD - BFP)",
+          "category": "fire",
+          "coverage_note": "Bureau of Fire Protection Quezon City Fire District.",
+          "numbers": [
+            {
+              "display": "(02) 8928-8363",
+              "dial": "+63289288363",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/departments/quezon-city-fire-district/"
+            },
+            {
+              "display": "(02) 8330-2344",
+              "dial": "+63283302344",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Cougar Base",
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/departments/quezon-city-fire-district/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13813-qcgh",
+          "agency": "Quezon City General Hospital (QCGH)",
+          "category": "medical",
+          "coverage_note": "City-run Level 3 hospital in Quezon City.",
+          "numbers": [
+            {
+              "display": "(02) 8863-0800",
+              "dial": "+63288630800",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "QCGH trunk line",
+              "verified_at": "2026-12-11",
+              "source_url": "https://quezoncity.gov.ph/hospitals/quezon-city-general-hospital/"
             }
           ]
         }
@@ -201,7 +1636,112 @@
       "type": "huc",
       "slug": "city-of-san-juan--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13814-san-juan-police",
+          "agency": "San Juan City Police Station (PNP-EPD)",
+          "category": "police",
+          "coverage_note": "San Juan City Police Station under Eastern Police District (city CEDOC hotline is 137-135).",
+          "numbers": [
+            {
+              "display": "(02) 8724-2515",
+              "dial": "+63287242515",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Station Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "(02) 8724-3744",
+              "dial": "+63287243744",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "Chief of Police office",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "(02) 8721-6485",
+              "dial": "+63287216485",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "Station Operations",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            },
+            {
+              "display": "0998-967-4511",
+              "dial": "+639989674511",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/wp-content/uploads/2022/03/PNP-Telephone-Directory-As-of-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13814-san-juan-bfp",
+          "agency": "San Juan City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "Bureau of Fire Protection San Juan station and crisis hotline.",
+          "numbers": [
+            {
+              "display": "0995-910-1474",
+              "dial": "+639959101474",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "San Juan Fire Station mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.sanjuancity.gov.ph/department_files/BFP/BUREAU%20OF%20FIRE%20PROTECTION.html"
+            },
+            {
+              "display": "0962-458-4237",
+              "dial": "+639624584237",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "unknown",
+              "channels": ["voice"],
+              "notes": "Kalingang Bumbero mental health crisis hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.sanjuancity.gov.ph/department_files/BFP/BUREAU%20OF%20FIRE%20PROTECTION.html"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13814-san-juan-medical-center",
+          "agency": "San Juan Medical Center",
+          "category": "medical",
+          "coverage_note": "City public hospital in San Juan.",
+          "numbers": [
+            {
+              "display": "(02) 8536-9573",
+              "dial": "+63285369573",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+            },
+            {
+              "display": "(02) 8725-3765",
+              "dial": "+63287253765",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+            }
+          ]
+        }
+      ]
     },
     "1381500000": {
       "psgc": "1381500000",
@@ -209,7 +1749,100 @@
       "type": "huc",
       "slug": "city-of-taguig--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13815-taguig-command",
+          "agency": "Taguig Command Center / Taguig Rescue",
+          "category": "drrmo",
+          "coverage_note": "Taguig City 24/7 emergency dispatch and rescue hotline.",
+          "numbers": [
+            {
+              "display": "(02) 8789-3200",
+              "dial": "+63287893200",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Taguig Command Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/news/taguig-upgrades-command-center-with-2000-ai-surveillance-cameras-to-boost-public-safety"
+            },
+            {
+              "display": "0919-070-3112",
+              "dial": "+639190703112",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Taguig Rescue",
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2024/11/10/classes-in-taguig-suspended-for-nov-11"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13815-taguig-police",
+          "agency": "Taguig City Police Station (PNP-SPD)",
+          "category": "police",
+          "coverage_note": "Taguig City Police Station under Southern Police District.",
+          "numbers": [
+            {
+              "display": "(02) 8642-3582",
+              "dial": "+63286423582",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2024/11/10/classes-in-taguig-suspended-for-nov-11"
+            },
+            {
+              "display": "0998-598-7932",
+              "dial": "+639985987932",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2024/11/10/classes-in-taguig-suspended-for-nov-11"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13815-taguig-bfp",
+          "agency": "Taguig City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "Bureau of Fire Protection Taguig City station.",
+          "numbers": [
+            {
+              "display": "(02) 8837-0740",
+              "dial": "+63288370740",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2024/11/10/classes-in-taguig-suspended-for-nov-11"
+            },
+            {
+              "display": "(02) 8837-4496",
+              "dial": "+63288374496",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2024/11/10/classes-in-taguig-suspended-for-nov-11"
+            },
+            {
+              "display": "0906-211-0919",
+              "dial": "+639062110919",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://mb.com.ph/2024/11/10/classes-in-taguig-suspended-for-nov-11"
+            }
+          ]
+        }
+      ]
     },
     "1381600000": {
       "psgc": "1381600000",
@@ -217,7 +1850,125 @@
       "type": "huc",
       "slug": "city-of-valenzuela--metropolitan-manila",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13816-valenzuela-vcdrrmo",
+          "agency": "Valenzuela City DRRMO / Rescue Unit",
+          "category": "drrmo",
+          "coverage_note": "Valenzuela City Disaster Risk Reduction and Management Office.",
+          "numbers": [
+            {
+              "display": "(02) 8352-5000",
+              "dial": "+63283525000",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://valenzuela.gov.ph/index.php/emergency-hotlines/"
+            },
+            {
+              "display": "(02) 8292-1405",
+              "dial": "+63282921405",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://valenzuela.gov.ph/index.php/emergency-hotlines/"
+            },
+            {
+              "display": "0919-009-4045",
+              "dial": "+639190094045",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://valenzuela.gov.ph/index.php/emergency-hotlines/"
+            },
+            {
+              "display": "0917-881-1639",
+              "dial": "+639178811639",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://valenzuela.gov.ph/index.php/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13816-valenzuela-police",
+          "agency": "Valenzuela City Police Station (PNP-NPD)",
+          "category": "police",
+          "coverage_note": "Valenzuela City Police Station under Northern Police District.",
+          "numbers": [
+            {
+              "display": "(02) 8352-4000",
+              "dial": "+63283524000",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://valenzuela.gov.ph/index.php/emergency-hotlines/"
+            },
+            {
+              "display": "(02) 8294-0656",
+              "dial": "+63282940656",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://valenzuela.gov.ph/index.php/emergency-hotlines/"
+            },
+            {
+              "display": "0998-598-7868",
+              "dial": "+639985987868",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "notes": "Valenzuela Police Station mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://npd.ncrpo.pnp.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13816-valenzuela-bfp",
+          "agency": "Valenzuela City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "Bureau of Fire Protection Valenzuela City station.",
+          "numbers": [
+            {
+              "display": "(02) 8292-3519",
+              "dial": "+63282923519",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://valenzuela.gov.ph/index.php/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-13816-valenzuela-hospital",
+          "agency": "Valenzuela City Emergency Hospital",
+          "category": "medical",
+          "coverage_note": "City-run emergency hospital in Valenzuela.",
+          "numbers": [
+            {
+              "display": "(02) 8352-6000",
+              "dial": "+63283526000",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://valenzuela.gov.ph/index.php/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "1381701000": {
       "psgc": "1381701000",
@@ -225,7 +1976,45 @@
       "type": "municipality",
       "slug": "pateros--national-capital-region-ncr",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-13817-pateros-drrmo",
+          "agency": "Pateros Municipal DRRMO / Rescue",
+          "category": "drrmo",
+          "coverage_note": "Municipality of Pateros disaster risk reduction and emergency rescue.",
+          "numbers": [
+            {
+              "display": "(02) 8642-5159",
+              "dial": "+63286425159",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/news/evacuation-centers-nakahanda-na-sa-pasig-pateros"
+            },
+            {
+              "display": "0949-811-5332",
+              "dial": "+639498115332",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/news/evacuation-centers-nakahanda-na-sa-pasig-pateros"
+            },
+            {
+              "display": "0995-021-1699",
+              "dial": "+639950211699",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": ["voice"],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pia.gov.ph/news/evacuation-centers-nakahanda-na-sa-pasig-pateros"
+            }
+          ]
+        }
+      ]
     }
   }
 }

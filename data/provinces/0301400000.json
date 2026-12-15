@@ -41,6 +41,53 @@
               ],
               "verified_at": "2026-12-11",
               "source_url": "https://pdrrmo.bulacan.gov.ph/"
+            },
+            {
+              "display": "(044) 794-9853",
+              "dial": "+63447949853",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "PDRRMO telefax",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pdrrmo.bulacan.gov.ph/"
+            },
+            {
+              "display": "0942-367-1455",
+              "dial": "+639423671455",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Sun mobile hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://pdrrmo.bulacan.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "prov-03014-bulacan-ppo",
+          "agency": "Bulacan Police Provincial Office (PNP)",
+          "category": "police",
+          "coverage_note": "Province-wide police tactical operations center for Bulacan.",
+          "numbers": [
+            {
+              "display": "0998-598-5372",
+              "dial": "+639985985372",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
             }
           ]
         }
@@ -114,7 +161,48 @@
       "name": "City of Malolos",
       "type": "city",
       "slug": "city-of-malolos--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301410-malolos-cdrrmo",
+          "agency": "Malolos City DRRMO (CDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "City rescue and disaster operations for Malolos (provincial capital).",
+          "numbers": [
+            {
+              "display": "(044) 760-5160",
+              "dial": "+63447605160",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://maloloscity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0301410-malolos-pnp",
+          "agency": "Malolos City Police Station (PNP)",
+          "category": "police",
+          "coverage_note": "City police station hotline for City of Malolos.",
+          "numbers": [
+            {
+              "display": "0998-598-5383",
+              "dial": "+639985985383",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0301411000": {
       "psgc": "0301411000",
@@ -184,7 +272,29 @@
       "name": "City of San Jose Del Monte",
       "type": "city",
       "slug": "city-of-san-jose-del-monte--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301420-sjdm-pnp",
+          "agency": "San Jose del Monte City Police Station (PNP)",
+          "category": "police",
+          "coverage_note": "City police station hotline for City of San Jose del Monte.",
+          "numbers": [
+            {
+              "display": "0998-598-5395",
+              "dial": "+639985985395",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://pnp.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0301421000": {
       "psgc": "0301421000",

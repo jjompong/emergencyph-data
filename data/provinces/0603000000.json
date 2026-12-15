@@ -11,7 +11,74 @@
       "name": "Iloilo",
       "type": "province",
       "slug": "iloilo",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-06030-iloilo-pdrrmo",
+          "agency": "Iloilo Provincial Disaster Risk Reduction and Management Office (PDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Province of Iloilo disaster risk reduction and management office.",
+          "numbers": [
+            {
+              "display": "(033) 328-7920",
+              "dial": "+63333287920",
+              "type": "landline",
+              "hours": "office_hours",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Mon–Fri 8:00 AM–5:00 PM",
+              "verified_at": "2026-12-11",
+              "source_url": "https://iloilo.gov.ph/en/office-provincial-disaster-risk-reduction-and-management-officer"
+            },
+            {
+              "display": "(033) 328-7900",
+              "dial": "+63333287900",
+              "type": "landline",
+              "hours": "office_hours",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Local 120; Mon–Fri 8:00 AM–5:00 PM",
+              "verified_at": "2026-12-11",
+              "source_url": "https://iloilo.gov.ph/en/office-provincial-disaster-risk-reduction-and-management-officer"
+            }
+          ]
+        },
+        {
+          "id": "pnp-06030-iloilo-ppo",
+          "agency": "Iloilo Police Provincial Office (IPPO)",
+          "category": "police",
+          "coverage_note": "Province-wide police tactical operations center for Iloilo.",
+          "numbers": [
+            {
+              "display": "(033) 325-1556",
+              "dial": "+63333251556",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0999-529-8131",
+              "dial": "+639995298131",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Provincial Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        }
+      ]
     },
     "0603001000": {
       "psgc": "0603001000",
@@ -348,6 +415,86 @@
               ],
               "verified_at": "2026-12-11",
               "source_url": "https://iloilocity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "pnp-06310-iloilo-cpo",
+          "agency": "Iloilo City Police Office (ICPO)",
+          "category": "police",
+          "coverage_note": "Iloilo City 24/7 police tactical operations center.",
+          "numbers": [
+            {
+              "display": "(033) 335-0299",
+              "dial": "+63333350299",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0998-598-6241",
+              "dial": "+639985986241",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "City Tactical Operations Center",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            },
+            {
+              "display": "0998-967-3766",
+              "dial": "+639989673766",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "unknown",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Office of the City Director",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "prc-06310-iloilo-chapter",
+          "agency": "Philippine Red Cross — Iloilo Chapter",
+          "category": "medical",
+          "coverage_note": "Western Visayas Regional Blood Center and humanitarian response in Iloilo.",
+          "numbers": [
+            {
+              "display": "(033) 337-2359",
+              "dial": "+63333372359",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Western Visayas Regional Blood Center / Iloilo Chapter",
+              "verified_at": "2026-12-11",
+              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
+            },
+            {
+              "display": "(033) 337-3088",
+              "dial": "+63333373088",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Western Visayas Regional Blood Center / Iloilo Chapter",
+              "verified_at": "2026-12-11",
+              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
             }
           ]
         }

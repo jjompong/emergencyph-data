@@ -11,7 +11,49 @@
       "name": "Batangas",
       "type": "province",
       "slug": "batangas",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-04010-batangas-pdrrmo",
+          "agency": "Batangas Provincial DRRMO (PDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Province-wide disaster response and emergency operations for Batangas.",
+          "numbers": [
+            {
+              "display": "(043) 786-0693",
+              "dial": "+63437860693",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangas.gov.ph/"
+            },
+            {
+              "display": "(043) 706-8753",
+              "dial": "+63437068753",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangas.gov.ph/"
+            },
+            {
+              "display": "(043) 723-9350",
+              "dial": "+63437239350",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangas.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0401001000": {
       "psgc": "0401001000",
@@ -46,7 +88,194 @@
       "name": "Batangas City",
       "type": "city",
       "slug": "batangas-city--batangas",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0401005-batangas-city-cdrrmo",
+          "agency": "Batangas City DRRMO (CDRRMO) & Mayor's Action Center",
+          "category": "drrmo",
+          "coverage_note": "City disaster response and 24/7 action center for Batangas City (provincial capital).",
+          "numbers": [
+            {
+              "display": "(043) 702-3902",
+              "dial": "+63437023902",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Batangas City CDRRMO landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            },
+            {
+              "display": "0999-222-6626",
+              "dial": "+639992226626",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "notes": "Mayor's Action Center (MAC) 24/7 & EBD health hotline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            },
+            {
+              "display": "(043) 786-1920",
+              "dial": "+63437861920",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Mayor's Action Center landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            },
+            {
+              "display": "(043) 723-1511",
+              "dial": "+63437231511",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Mayor's Action Center landline",
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401005-batangas-city-bfp",
+          "agency": "Batangas City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "City fire response for Batangas City.",
+          "numbers": [
+            {
+              "display": "(043) 425-7163",
+              "dial": "+63434257163",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            },
+            {
+              "display": "0915-602-1984",
+              "dial": "+639156021984",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401005-batangas-city-pnp",
+          "agency": "Batangas City Police Station (PNP)",
+          "category": "police",
+          "coverage_note": "City police response for Batangas City.",
+          "numbers": [
+            {
+              "display": "(043) 702-1974",
+              "dial": "+63437021974",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            },
+            {
+              "display": "(043) 723-2030",
+              "dial": "+63437232030",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            },
+            {
+              "display": "0916-429-1515",
+              "dial": "+639164291515",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            },
+            {
+              "display": "0999-694-6805",
+              "dial": "+639996946805",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401005-batangas-medical-center",
+          "agency": "Batangas Medical Center (BatMC)",
+          "category": "medical",
+          "coverage_note": "Regional government tertiary hospital in Batangas City.",
+          "numbers": [
+            {
+              "display": "(043) 723-0911",
+              "dial": "+63437230911",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401005-batangas-city-redcross",
+          "agency": "Philippine Red Cross - Batangas Chapter",
+          "category": "medical",
+          "coverage_note": "Emergency medical, rescue, and blood services in Batangas City.",
+          "numbers": [
+            {
+              "display": "0951-282-0000",
+              "dial": "+639512820000",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.batangascity.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0401006000": {
       "psgc": "0401006000",

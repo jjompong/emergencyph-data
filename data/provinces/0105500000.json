@@ -11,7 +11,97 @@
       "name": "Pangasinan",
       "type": "province",
       "slug": "pangasinan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-01055-pangasinan-pdrrmo",
+          "agency": "Pangasinan Provincial DRRMO (PDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Province-wide disaster response and emergency operations for Pangasinan.",
+          "numbers": [
+            {
+              "display": "0918-934-5754",
+              "dial": "+639189345754",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pangasinan.gov.ph/"
+            },
+            {
+              "display": "0917-150-5754",
+              "dial": "+639171505754",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.pangasinan.gov.ph/"
+            },
+            {
+              "display": "0998-584-6867",
+              "dial": "+639985846867",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://lingayen.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "prov-01055-pangasinan-ppo",
+          "agency": "Pangasinan Police Provincial Office (PNP)",
+          "category": "police",
+          "coverage_note": "Province-wide police operations for Pangasinan.",
+          "numbers": [
+            {
+              "display": "0998-598-5092",
+              "dial": "+639985985092",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://lingayen.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "prov-01055-pangasinan-bfp",
+          "agency": "Bureau of Fire Protection (BFP) - Pangasinan",
+          "category": "fire",
+          "coverage_note": "Provincial fire protection hotline for Pangasinan.",
+          "numbers": [
+            {
+              "display": "0917-186-1611",
+              "dial": "+639171861611",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://lingayen.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0105501000": {
       "psgc": "0105501000",
@@ -137,7 +227,162 @@
       "name": "City of Dagupan",
       "type": "city",
       "slug": "city-of-dagupan--pangasinan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0105518-dagupan-cdrrmo",
+          "agency": "Dagupan City DRRMO (CDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "City-wide disaster response and emergency rescue for Dagupan City.",
+          "numbers": [
+            {
+              "display": "(075) 540-0363",
+              "dial": "+63755400363",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dagupan.gov.ph/"
+            },
+            {
+              "display": "0968-444-9598",
+              "dial": "+639684449598",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dagupan.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0105518-dagupan-pnp",
+          "agency": "Dagupan City Police Office (PNP)",
+          "category": "police",
+          "coverage_note": "City police response for Dagupan City.",
+          "numbers": [
+            {
+              "display": "(075) 529-5604",
+              "dial": "+63755295604",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dagupan.gov.ph/"
+            },
+            {
+              "display": "0916-525-6802",
+              "dial": "+639165256802",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dagupan.gov.ph/"
+            },
+            {
+              "display": "0933-502-4899",
+              "dial": "+639335024899",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dagupan.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0105518-dagupan-bfp",
+          "agency": "Dagupan City Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "Fire response for Dagupan City.",
+          "numbers": [
+            {
+              "display": "(075) 522-2772",
+              "dial": "+63755222772",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dagupan.gov.ph/"
+            },
+            {
+              "display": "0917-184-2611",
+              "dial": "+639171842611",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dagupan.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0105518-dagupan-cho",
+          "agency": "Dagupan City Health Office (CHO)",
+          "category": "medical",
+          "coverage_note": "City medical and health emergency response for Dagupan City.",
+          "numbers": [
+            {
+              "display": "(075) 522-8206",
+              "dial": "+63755228206",
+              "type": "landline",
+              "hours": "office_hours",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dagupan.gov.ph/"
+            },
+            {
+              "display": "0933-861-6088",
+              "dial": "+639338616088",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dagupan.gov.ph/"
+            },
+            {
+              "display": "0997-840-1377",
+              "dial": "+639978401377",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://www.dagupan.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0105519000": {
       "psgc": "0105519000",
@@ -165,7 +410,89 @@
       "name": "Lingayen",
       "type": "municipality",
       "slug": "lingayen--pangasinan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0105522-lingayen-ldrrmo",
+          "agency": "Lingayen Municipal DRRMO (LDRRMO)",
+          "category": "drrmo",
+          "coverage_note": "Municipal disaster response and rescue for Lingayen (provincial capital).",
+          "numbers": [
+            {
+              "display": "(075) 653-7515",
+              "dial": "+63756537515",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://lingayen.gov.ph/"
+            },
+            {
+              "display": "(075) 633-5702",
+              "dial": "+63756335702",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://lingayen.gov.ph/"
+            },
+            {
+              "display": "0919-099-2230",
+              "dial": "+639190992230",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "24/7",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://lingayen.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0105522-lingayen-pnp",
+          "agency": "Lingayen Municipal Police Station (PNP)",
+          "category": "police",
+          "coverage_note": "Municipal police response for Lingayen.",
+          "numbers": [
+            {
+              "display": "(075) 206-0042",
+              "dial": "+63752060042",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://lingayen.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0105522-lingayen-bfp",
+          "agency": "Lingayen Fire Station (BFP)",
+          "category": "fire",
+          "coverage_note": "Municipal fire response for Lingayen.",
+          "numbers": [
+            {
+              "display": "(075) 542-7080",
+              "dial": "+63755427080",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-11",
+              "source_url": "https://lingayen.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0105523000": {
       "psgc": "0105523000",
