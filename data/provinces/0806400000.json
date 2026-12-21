@@ -4,7 +4,7 @@
   "provinceName": "Southern Leyte",
   "regionPsgc": "0800000000",
   "regionName": "Region VIII (Eastern Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0806400000": {
       "psgc": "0806400000",
@@ -60,7 +60,80 @@
       "name": "City of Maasin",
       "type": "city",
       "slug": "city-of-maasin--southern-leyte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0806407000-police",
+          "agency": "Maasin City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0995 061 1081",
+              "dial": "+639950611081",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://maasincity.gov.ph/index.php/2-uncategorised"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806407000-fire",
+          "agency": "Maasin City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0907 598 9255",
+              "dial": "+639075989255",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://maasincity.gov.ph/index.php/2-uncategorised"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806407000-drrmo",
+          "agency": "Maasin City CDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0970 452 2222",
+              "dial": "+639704522222",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://maasincity.gov.ph/index.php/2-uncategorised"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806407000-medical",
+          "agency": "Maasin City Red Cross",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0936 735 1579",
+              "dial": "+639367351579",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://maasincity.gov.ph/index.php/2-uncategorised"
+            }
+          ]
+        }
+      ]
     },
     "0806408000": {
       "psgc": "0806408000",

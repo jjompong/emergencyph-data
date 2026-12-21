@@ -4,7 +4,7 @@
   "provinceName": "Rizal",
   "regionPsgc": "0400000000",
   "regionName": "Region IV-A (CALABARZON)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "0405800000": {
       "psgc": "0405800000",
@@ -207,14 +207,135 @@
       "name": "Taytay",
       "type": "municipality",
       "slug": "taytay--rizal",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405813000-drrmo-sagip",
+          "agency": "SAGIP Taytay Command and Emergency Operations Center",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0985 488 3352",
+              "dial": "+639854883352",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.taytayrizal.gov.ph/emergency-hotlines"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0405813000-drrmo",
+          "agency": "Taytay MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0952 619 9511",
+              "dial": "+639526199511",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.taytayrizal.gov.ph/emergency-hotlines"
+            },
+            {
+              "display": "0970 884 3791",
+              "dial": "+639708843791",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.taytayrizal.gov.ph/emergency-hotlines"
+            }
+          ]
+        }
+      ]
     },
     "0405814000": {
       "psgc": "0405814000",
       "name": "Teresa",
       "type": "municipality",
       "slug": "teresa--rizal",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405814000-drrmo",
+          "agency": "Teresa MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0945 113 7077",
+              "dial": "+639451137077",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://teresarizal.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0405814000-fire",
+          "agency": "Teresa Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 771 0706",
+              "dial": "+639177710706",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://teresarizal.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0405814000-police",
+          "agency": "Teresa Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5731",
+              "dial": "+639985985731",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://teresarizal.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0405814000-drrmo-rescue",
+          "agency": "Teresa TOPSS Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0960 382 5645",
+              "dial": "+639603825645",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://teresarizal.gov.ph/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

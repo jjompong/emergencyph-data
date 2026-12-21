@@ -4,7 +4,7 @@
   "provinceName": "Laguna",
   "regionPsgc": "0400000000",
   "regionName": "Region IV-A (CALABARZON)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0403400000": {
       "psgc": "0403400000",
@@ -280,7 +280,44 @@
       "name": "City of San Pablo",
       "type": "city",
       "slug": "city-of-san-pablo--laguna",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0403424000-drrmo",
+          "agency": "San Pablo City CDRRMO Emergency",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0998 540 7171",
+              "dial": "+639985407171",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sanpablocity.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0403424000-drrmo-office",
+          "agency": "San Pablo City CDRRM Office",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(049) 800-0405",
+              "dial": "+63498000405",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sanpablocity.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0403425000": {
       "psgc": "0403425000",
@@ -347,7 +384,211 @@
       "name": "Siniloan",
       "type": "municipality",
       "slug": "siniloan--laguna",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0403429000-drrmo",
+          "agency": "Siniloan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0929 630 3715",
+              "dial": "+639296303715",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            },
+            {
+              "display": "(049) 548-4073",
+              "dial": "+63495484073",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0403429000-fire",
+          "agency": "Siniloan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(049) 501-5230",
+              "dial": "+63495015230",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            },
+            {
+              "display": "0930 710 7167",
+              "dial": "+639307107167",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            },
+            {
+              "display": "0915 603 4231",
+              "dial": "+639156034231",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0403429000-police",
+          "agency": "Siniloan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0906 543 1340",
+              "dial": "+639065431340",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0403429000-medical",
+          "agency": "Siniloan Municipal Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0951 126 8569",
+              "dial": "+639511268569",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            },
+            {
+              "display": "0917 831 4590",
+              "dial": "+639178314590",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0403429000-medical-infirmary",
+          "agency": "Siniloan Infirmary Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0968 169 9292",
+              "dial": "+639681699292",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0403429000-utilities",
+          "agency": "Siniloan Water District",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "(049) 501-6656",
+              "dial": "+63495016656",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            },
+            {
+              "display": "(049) 501-3620",
+              "dial": "+63495013620",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0403429000-utilities-power",
+          "agency": "First Laguna Electric Cooperative (FLECO)",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "(049) 501-4478",
+              "dial": "+63495014478",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            },
+            {
+              "display": "0951 570 4206",
+              "dial": "+639515704206",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            },
+            {
+              "display": "0933 816 8117",
+              "dial": "+639338168117",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://siniloanlaguna.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0403430000": {
       "psgc": "0403430000",

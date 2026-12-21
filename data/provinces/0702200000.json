@@ -4,7 +4,7 @@
   "provinceName": "Cebu",
   "regionPsgc": "0700000000",
   "regionName": "Region VII (Central Visayas)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "0702200000": {
       "psgc": "0702200000",
@@ -86,7 +86,98 @@
       "name": "Alcoy",
       "type": "municipality",
       "slug": "alcoy--cebu",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0702202000-police",
+          "agency": "Alcoy Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6346",
+              "dial": "+639985986346",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://alcoycebu.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702202000-fire",
+          "agency": "Alcoy Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0962 923 5629",
+              "dial": "+639629235629",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://alcoycebu.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702202000-medical",
+          "agency": "Alcoy Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0945 293 8773",
+              "dial": "+639452938773",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://alcoycebu.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702202000-drrmo",
+          "agency": "Alcoy MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0962 157 3117",
+              "dial": "+639621573117",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://alcoycebu.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702202000-medical-ambulance",
+          "agency": "Alcoy Ambulance",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0943 898 7565",
+              "dial": "+639438987565",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://alcoycebu.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0702203000": {
       "psgc": "0702203000",
@@ -246,7 +337,62 @@
       "name": "Cordova",
       "type": "municipality",
       "slug": "cordova--cebu",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0702220000-police",
+          "agency": "Cordova Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6392",
+              "dial": "+639985986392",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.cordova.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702220000-fire",
+          "agency": "Cordova Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0933 394 9073",
+              "dial": "+639333949073",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.cordova.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702220000-medical",
+          "agency": "Cordova Medical Emergency",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0967 491 5579",
+              "dial": "+639674915579",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.cordova.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0702221000": {
       "psgc": "0702221000",
@@ -330,7 +476,62 @@
       "name": "City of Naga",
       "type": "city",
       "slug": "city-of-naga--cebu",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0702234000-police",
+          "agency": "Naga City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6338",
+              "dial": "+639985986338",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cityofnagacebu.gov.ph/wp-content/uploads/2025/02/City-of-Naga-Brochure-About-the-City.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702234000-fire",
+          "agency": "Naga City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0969 410 6706",
+              "dial": "+639694106706",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cityofnagacebu.gov.ph/wp-content/uploads/2025/02/City-of-Naga-Brochure-About-the-City.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702234000-drrmo",
+          "agency": "Naga City CDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0908 413 7220",
+              "dial": "+639084137220",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cityofnagacebu.gov.ph/wp-content/uploads/2025/02/City-of-Naga-Brochure-About-the-City.pdf#page=2"
+            }
+          ]
+        }
+      ]
     },
     "0702235000": {
       "psgc": "0702235000",

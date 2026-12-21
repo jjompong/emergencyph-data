@@ -4,7 +4,7 @@
   "provinceName": "Batangas",
   "regionPsgc": "0400000000",
   "regionName": "Region IV-A (CALABARZON)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0401000000": {
       "psgc": "0401000000",
@@ -67,14 +67,218 @@
       "name": "Alitagtag",
       "type": "municipality",
       "slug": "alitagtag--batangas",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0401002000-drrmo",
+          "agency": "Alitagtag MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(043) 772-0005",
+              "dial": "+63437720005",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mdrrmo.alitagtag.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401002000-fire",
+          "agency": "Alitagtag Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(043) 774-0331",
+              "dial": "+63437740331",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mdrrmo.alitagtag.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401002000-medical",
+          "agency": "Alitagtag Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(043) 727-4716",
+              "dial": "+63437274716",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mdrrmo.alitagtag.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401002000-police",
+          "agency": "Alitagtag Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "(043) 772-3058",
+              "dial": "+63437723058",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mdrrmo.alitagtag.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401002000-utilities-power",
+          "agency": "BATELEC II – Alitagtag",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "(043) 772-0079",
+              "dial": "+63437720079",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mdrrmo.alitagtag.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401002000-utilities-water",
+          "agency": "Alitagtag Water District",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "(043) 772-0116",
+              "dial": "+63437720116",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mdrrmo.alitagtag.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0401003000": {
       "psgc": "0401003000",
       "name": "Balayan",
       "type": "municipality",
       "slug": "balayan--batangas",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0401003000-police",
+          "agency": "Balayan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0927 434 8008",
+              "dial": "+639274348008",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://balayan.gov.ph/contacts/"
+            },
+            {
+              "display": "0998 598 5683",
+              "dial": "+639985985683",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://balayan.gov.ph/contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401003000-fire",
+          "agency": "Balayan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0915 602 2053",
+              "dial": "+639156022053",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://balayan.gov.ph/contacts/"
+            },
+            {
+              "display": "(043) 407-3512",
+              "dial": "+63434073512",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://balayan.gov.ph/contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401003000-medical",
+          "agency": "Balayan Health Center",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0945 691 9858",
+              "dial": "+639456919858",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://balayan.gov.ph/contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401003000-drrmo",
+          "agency": "Balayan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0906 636 4019",
+              "dial": "+639066364019",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://balayan.gov.ph/contacts/"
+            }
+          ]
+        }
+      ]
     },
     "0401004000": {
       "psgc": "0401004000",
@@ -282,7 +486,189 @@
       "name": "Bauan",
       "type": "municipality",
       "slug": "bauan--batangas",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0401006000-drrmo",
+          "agency": "Bauan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(043) 727-2362",
+              "dial": "+63437272362",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            },
+            {
+              "display": "0917 837 7608",
+              "dial": "+639178377608",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            },
+            {
+              "display": "0929 724 0784",
+              "dial": "+639297240784",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401006000-police",
+          "agency": "Bauan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0916 462 0308",
+              "dial": "+639164620308",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            },
+            {
+              "display": "0998 598 5686",
+              "dial": "+639985985686",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401006000-fire",
+          "agency": "Bauan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(043) 727-1140",
+              "dial": "+63437271140",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401006000-medical-rhu1",
+          "agency": "Bauan Rural Health Unit I",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(043) 786-0982",
+              "dial": "+63437860982",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401006000-medical-rhu2",
+          "agency": "Bauan Rural Health Unit II",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(043) 980-9147",
+              "dial": "+63439809147",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            },
+            {
+              "display": "0906 438 3919",
+              "dial": "+639064383919",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401006000-medical-general",
+          "agency": "Bauan General Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(043) 727-4124",
+              "dial": "+63437274124",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0401006000-medical-doctors",
+          "agency": "Bauan Doctors Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(043) 727-4019",
+              "dial": "+63437274019",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            },
+            {
+              "display": "(043) 727-3527",
+              "dial": "+63437273527",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bauan.gov.ph/pdra/"
+            }
+          ]
+        }
+      ]
     },
     "0401007000": {
       "psgc": "0401007000",

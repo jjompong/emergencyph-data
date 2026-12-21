@@ -4,7 +4,7 @@
   "provinceName": "Catanduanes",
   "regionPsgc": "0500000000",
   "regionName": "Region V (Bicol Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0502000000": {
       "psgc": "0502000000",
@@ -32,7 +32,138 @@
       "name": "Bato",
       "type": "municipality",
       "slug": "bato--catanduanes",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0502003000-drrmo",
+          "agency": "Bato MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0977 631 1351",
+              "dial": "+639776311351",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/"
+            },
+            {
+              "display": "0968 658 2037",
+              "dial": "+639686582037",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502003000-fire",
+          "agency": "Bato Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0946 868 4696",
+              "dial": "+639468684696",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/"
+            },
+            {
+              "display": "0917 176 2717",
+              "dial": "+639171762717",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502003000-police",
+          "agency": "Bato Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0920 586 2583",
+              "dial": "+639205862583",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502003000-medical",
+          "agency": "Bato Maternity and Children’s Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0948 199 5885",
+              "dial": "+639481995885",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502003000-utilities",
+          "agency": "Bato Water District",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0998 391 4622",
+              "dial": "+639983914622",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502003000-utilities-power",
+          "agency": "FICELCO Customer Service",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0950 676 1798",
+              "dial": "+639506761798",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0502004000": {
       "psgc": "0502004000",
@@ -67,7 +198,138 @@
       "name": "San Andres",
       "type": "municipality",
       "slug": "san-andres--catanduanes",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0502008000-drrmo",
+          "agency": "San Andres MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0929 889 9120",
+              "dial": "+639298899120",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanandrescat.gov.ph/"
+            },
+            {
+              "display": "(052) 741-5604",
+              "dial": "+63527415604",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanandrescat.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502008000-medical-hospital",
+          "agency": "JMA District Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0951 404 2045",
+              "dial": "+639514042045",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanandrescat.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502008000-medical",
+          "agency": "San Andres Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0921 580 2495",
+              "dial": "+639215802495",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanandrescat.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502008000-fire",
+          "agency": "San Andres Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0918 325 2033",
+              "dial": "+639183252033",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanandrescat.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502008000-police",
+          "agency": "San Andres Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6024",
+              "dial": "+639985986024",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanandrescat.gov.ph/"
+            },
+            {
+              "display": "0949 137 1367",
+              "dial": "+639491371367",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanandrescat.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502008000-police-maritime",
+          "agency": "San Andres PNP Maritime",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0977 329 9034",
+              "dial": "+639773299034",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanandrescat.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0502009000": {
       "psgc": "0502009000",

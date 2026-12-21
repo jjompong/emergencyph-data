@@ -4,7 +4,7 @@
   "provinceName": "Leyte",
   "regionPsgc": "0800000000",
   "regionName": "Region VIII (Eastern Visayas)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "0803700000": {
       "psgc": "0803700000",
@@ -223,7 +223,113 @@
       "name": "Hindang",
       "type": "municipality",
       "slug": "hindang--leyte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0803720000-drrmo",
+          "agency": "Hindang MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0910 469 6225",
+              "dial": "+639104696225",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://hindang.gov.ph/index.php/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0803720000-fire",
+          "agency": "Hindang Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0939 264 1280",
+              "dial": "+639392641280",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://hindang.gov.ph/index.php/contact-us/"
+            },
+            {
+              "display": "0995 002 5561",
+              "dial": "+639950025561",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://hindang.gov.ph/index.php/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0803720000-police",
+          "agency": "Hindang Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6495",
+              "dial": "+639985986495",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://hindang.gov.ph/index.php/contact-us/"
+            },
+            {
+              "display": "0998 847 9608",
+              "dial": "+639988479608",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://hindang.gov.ph/index.php/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0803720000-medical",
+          "agency": "Hindang Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0961 760 9229",
+              "dial": "+639617609229",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://hindang.gov.ph/index.php/contact-us/"
+            },
+            {
+              "display": "(053) 832-8314",
+              "dial": "+63538328314",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://hindang.gov.ph/index.php/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0803721000": {
       "psgc": "0803721000",

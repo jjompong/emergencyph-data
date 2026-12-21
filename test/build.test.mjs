@@ -55,8 +55,13 @@ test("buildShards produces exact shared wire contract and valid SHA-256 hashes",
 
     const alcoy = searchIndex.find((x) => x.slug === "alcoy--cebu");
     assert.ok(alcoy);
-    assert.equal(alcoy.hasLocal, false);
     assert.equal(alcoy.shardId, "0702200000");
+    const cebuSource = JSON.parse(
+      fs.readFileSync(new URL("../data/provinces/0702200000.json", import.meta.url), "utf8")
+    );
+    for (const place of searchIndex.filter((row) => row.shardId === alcoy.shardId)) {
+      assert.equal(place.hasLocal, cebuSource.locations[place.psgc].contacts.length > 0, place.slug);
+    }
 
     // Verify national.json
     const national = JSON.parse(

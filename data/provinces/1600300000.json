@@ -4,112 +4,631 @@
   "provinceName": "Agusan del Sur",
   "regionPsgc": "1600000000",
   "regionName": "Region XIII (Caraga)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1600300000": {
       "psgc": "1600300000",
       "name": "Agusan del Sur",
       "type": "province",
       "slug": "agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1600300000-police",
+          "agency": "Agusan del Sur Provincial Police Office",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7304",
+              "dial": "+639985987304",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "prov-1600300000-drrmo",
+          "agency": "Agusan del Sur PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0948 679 8454",
+              "dial": "+639486798454",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600301000": {
       "psgc": "1600301000",
       "name": "City of Bayugan",
       "type": "city",
       "slug": "city-of-bayugan--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600301000-police",
+          "agency": "Bayugan City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7308",
+              "dial": "+639985987308",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600301000-fire",
+          "agency": "Bayugan City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 214 8567",
+              "dial": "+639552148567",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600302000": {
       "psgc": "1600302000",
       "name": "Bunawan",
       "type": "municipality",
       "slug": "bunawan--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600302000-police",
+          "agency": "Bunawan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7310",
+              "dial": "+639985987310",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600302000-fire",
+          "agency": "Bunawan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 214 8570",
+              "dial": "+639552148570",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600303000": {
       "psgc": "1600303000",
       "name": "Esperanza",
       "type": "municipality",
       "slug": "esperanza--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600303000-police",
+          "agency": "Esperanza Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7311",
+              "dial": "+639985987311",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600303000-fire",
+          "agency": "Esperanza Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 214 8592",
+              "dial": "+639552148592",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600304000": {
       "psgc": "1600304000",
       "name": "La Paz",
       "type": "municipality",
       "slug": "la-paz--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600304000-police",
+          "agency": "La Paz Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7312",
+              "dial": "+639985987312",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600304000-fire",
+          "agency": "La Paz Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 214 8593",
+              "dial": "+639552148593",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600305000": {
       "psgc": "1600305000",
       "name": "Loreto",
       "type": "municipality",
       "slug": "loreto--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600305000-police",
+          "agency": "Loreto Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7313",
+              "dial": "+639985987313",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600305000-fire",
+          "agency": "Loreto Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0935 579 4759",
+              "dial": "+639355794759",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600306000": {
       "psgc": "1600306000",
       "name": "Prosperidad",
       "type": "municipality",
       "slug": "prosperidad--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600306000-police",
+          "agency": "Prosperidad Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0910 284 6139",
+              "dial": "+639102846139",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600306000-fire",
+          "agency": "Prosperidad Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 214 8607",
+              "dial": "+639552148607",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600307000": {
       "psgc": "1600307000",
       "name": "Rosario",
       "type": "municipality",
       "slug": "rosario--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600307000-police",
+          "agency": "Rosario Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7315",
+              "dial": "+639985987315",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600307000-fire",
+          "agency": "Rosario Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 214 8622",
+              "dial": "+639552148622",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600308000": {
       "psgc": "1600308000",
       "name": "San Francisco",
       "type": "municipality",
       "slug": "san-francisco--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600308000-police",
+          "agency": "San Francisco Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 976 3071",
+              "dial": "+639989763071",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600309000": {
       "psgc": "1600309000",
       "name": "San Luis",
       "type": "municipality",
       "slug": "san-luis--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600309000-police",
+          "agency": "San Luis Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7317",
+              "dial": "+639985987317",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600310000": {
       "psgc": "1600310000",
       "name": "Santa Josefa",
       "type": "municipality",
       "slug": "santa-josefa--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600310000-police",
+          "agency": "Santa Josefa Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0909 539 6856",
+              "dial": "+639095396856",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600310000-fire",
+          "agency": "Santa Josefa Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 214 8638",
+              "dial": "+639552148638",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600311000": {
       "psgc": "1600311000",
       "name": "Talacogon",
       "type": "municipality",
       "slug": "talacogon--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600311000-police",
+          "agency": "Talacogon Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7320",
+              "dial": "+639985987320",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600311000-fire",
+          "agency": "Talacogon Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 214 8646",
+              "dial": "+639552148646",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600312000": {
       "psgc": "1600312000",
       "name": "Trento",
       "type": "municipality",
       "slug": "trento--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600312000-police",
+          "agency": "Trento Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7321",
+              "dial": "+639985987321",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600312000-fire",
+          "agency": "Trento Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 214 8647",
+              "dial": "+639552148647",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600313000": {
       "psgc": "1600313000",
       "name": "Veruela",
       "type": "municipality",
       "slug": "veruela--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600313000-police",
+          "agency": "Veruela Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0929 184 3120",
+              "dial": "+639291843120",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600313000-fire",
+          "agency": "Veruela Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 214 8648",
+              "dial": "+639552148648",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "1600314000": {
       "psgc": "1600314000",
       "name": "Sibagat",
       "type": "municipality",
       "slug": "sibagat--agusan-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1600314000-police",
+          "agency": "Sibagat Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7319",
+              "dial": "+639985987319",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600314000-fire",
+          "agency": "Sibagat Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 214 8635",
+              "dial": "+639552148635",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://agusandelsur.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

@@ -304,5 +304,65 @@
       "evidence_url": "https://www.cagayandeoro.gov.ph/index.php/news/the-city-hall/the-departments-and-offices.html?id=14",
       "checked_at": "2026-12-22"
     }
+  ],
+  "0502008000": [
+    {
+      "agency": "San Andres Police Station, Catanduanes",
+      "page_url": "https://www.facebook.com/sanandres.mpscatppo",
+      "evidence_url": "https://sanandrescat.gov.ph/",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "agency": "San Andres MDRRMO, Catanduanes",
+      "page_url": "https://www.facebook.com/SanAndresDRRMOffice",
+      "evidence_url": "https://sanandrescat.gov.ph/",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "0402116000": [
+    {
+      "agency": "Municipal Government of Noveleta",
+      "page_url": "https://www.facebook.com/noveletalgu",
+      "evidence_url": "https://www.noveleta.gov.ph/Home/DepartmentDetails/19",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "0405814000": [
+    {
+      "agency": "Municipal Government of Teresa",
+      "page_url": "https://www.facebook.com/lguteresarizal",
+      "evidence_url": "https://teresarizal.gov.ph/",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "0702202000": [
+    {
+      "agency": "Municipal Government of Alcoy",
+      "page_url": "https://www.facebook.com/lgualcoy",
+      "evidence_url": "https://alcoycebu.gov.ph/?page_id=3620",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "0702234000": [
+    {
+      "agency": "City Government of Naga, Cebu",
+      "page_url": "https://www.facebook.com/CityGovernmentOfNagaCebu",
+      "evidence_url": "https://cityofnagacebu.gov.ph/wp-content/uploads/2025/02/City-of-Naga-Brochure-About-the-City.pdf#page=2",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "1130700000": [
+    {
+      "agency": "Davao City Public Safety and Security Office",
+      "page_url": "https://www.facebook.com/PSSODavao",
+      "evidence_url": "https://davaocity.gov.ph/public-safety-and-security-office/",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "agency": "Davao City Peace 911",
+      "page_url": "https://www.facebook.com/peace911official",
+      "evidence_url": "https://davaocity.gov.ph/peace-911/",
+      "checked_at": "2026-12-22"
+    }
   ]
 }

@@ -4,7 +4,7 @@
   "provinceName": "Camarines Sur",
   "regionPsgc": "0500000000",
   "regionName": "Region V (Bicol Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0501700000": {
       "psgc": "0501700000",
@@ -79,7 +79,80 @@
       "name": "Baao",
       "type": "municipality",
       "slug": "baao--camarines-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0501701000-police",
+          "agency": "Baao Police",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0929 108 4883",
+              "dial": "+639291084883",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://baao.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501701000-fire",
+          "agency": "Baao Fire",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0918 515 3517",
+              "dial": "+639185153517",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://baao.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501701000-drrmo",
+          "agency": "Baao Disaster Management",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0912 780 3605",
+              "dial": "+639127803605",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://baao.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501701000-medical",
+          "agency": "Baao Health Emergency",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0910 860 5537",
+              "dial": "+639108605537",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://baao.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0501702000": {
       "psgc": "0501702000",
@@ -114,7 +187,120 @@
       "name": "Bula",
       "type": "municipality",
       "slug": "bula--camarines-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0501706000-drrmo",
+          "agency": "Bula MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0920 949 9219",
+              "dial": "+639209499219",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://municipalityofbula.gov.ph/updated-emergency-hotlines-bula-camarines-sur/"
+            },
+            {
+              "display": "0917 166 9155",
+              "dial": "+639171669155",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://municipalityofbula.gov.ph/updated-emergency-hotlines-bula-camarines-sur/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501706000-rhu-1",
+          "agency": "Bula Rural Health Unit I",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0948 569 2350",
+              "dial": "+639485692350",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://municipalityofbula.gov.ph/updated-emergency-hotlines-bula-camarines-sur/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501706000-rhu-2",
+          "agency": "Bula Rural Health Unit II",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0997 688 4809",
+              "dial": "+639976884809",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://municipalityofbula.gov.ph/updated-emergency-hotlines-bula-camarines-sur/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501706000-police",
+          "agency": "Bula Police",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6010",
+              "dial": "+639985986010",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://municipalityofbula.gov.ph/updated-emergency-hotlines-bula-camarines-sur/"
+            },
+            {
+              "display": "0930 749 1557",
+              "dial": "+639307491557",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://municipalityofbula.gov.ph/updated-emergency-hotlines-bula-camarines-sur/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501706000-fire",
+          "agency": "Bula Fire",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0920 983 8905",
+              "dial": "+639209838905",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://municipalityofbula.gov.ph/updated-emergency-hotlines-bula-camarines-sur/"
+            }
+          ]
+        }
+      ]
     },
     "0501707000": {
       "psgc": "0501707000",
@@ -128,7 +314,80 @@
       "name": "Calabanga",
       "type": "municipality",
       "slug": "calabanga--camarines-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0501708000-drrmo",
+          "agency": "Calabanga MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0998 549 5020",
+              "dial": "+639985495020",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calabanga.gov.ph/contacts"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501708000-police",
+          "agency": "Calabanga Police",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5984",
+              "dial": "+639985985984",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calabanga.gov.ph/contacts"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501708000-fire",
+          "agency": "Calabanga Fire",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0930 231 8101",
+              "dial": "+639302318101",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calabanga.gov.ph/contacts"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501708000-medical",
+          "agency": "Calabanga Ambulance",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0919 548 9199",
+              "dial": "+639195489199",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calabanga.gov.ph/contacts"
+            }
+          ]
+        }
+      ]
     },
     "0501709000": {
       "psgc": "0501709000",
@@ -321,7 +580,80 @@
       "name": "Pasacao",
       "type": "municipality",
       "slug": "pasacao--camarines-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0501727000-police",
+          "agency": "Pasacao Police",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 967 3563",
+              "dial": "+639989673563",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasacao.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501727000-fire",
+          "agency": "Pasacao Fire",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0999 550 6848",
+              "dial": "+639995506848",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasacao.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501727000-medical",
+          "agency": "Pasacao Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0999 521 7745",
+              "dial": "+639995217745",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasacao.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501727000-drrmo",
+          "agency": "Pasacao LDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0908 188 2665",
+              "dial": "+639081882665",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasacao.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0501728000": {
       "psgc": "0501728000",
@@ -391,7 +723,91 @@
       "name": "Tinambac",
       "type": "municipality",
       "slug": "tinambac--camarines-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0501737000-drrmo",
+          "agency": "Tinambac MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0998 553 1617",
+              "dial": "+639985531617",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tinambac.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501737000-medical",
+          "agency": "Tinambac Municipal Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0995 907 3052",
+              "dial": "+639959073052",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tinambac.gov.ph/contact-us/"
+            },
+            {
+              "display": "0909 562 2599",
+              "dial": "+639095622599",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tinambac.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501737000-police",
+          "agency": "Tinambac Police",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0946 829 8885",
+              "dial": "+639468298885",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tinambac.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0501737000-fire",
+          "agency": "Tinambac Fire",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0977 810 5301",
+              "dial": "+639778105301",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tinambac.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

@@ -4,7 +4,7 @@
   "provinceName": "Albay",
   "regionPsgc": "0500000000",
   "regionName": "Region V (Bicol Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0500500000": {
       "psgc": "0500500000",
@@ -137,7 +137,91 @@
       "name": "Malilipot",
       "type": "municipality",
       "slug": "malilipot--albay",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0500509000-police",
+          "agency": "Malilipot Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5934",
+              "dial": "+639985985934",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://malilipot.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0500509000-fire",
+          "agency": "Malilipot Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0998 595 4374",
+              "dial": "+639985954374",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://malilipot.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0500509000-medical",
+          "agency": "Malilipot Ambulance",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0985 119 9847",
+              "dial": "+639851199847",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://malilipot.gov.ph/"
+            },
+            {
+              "display": "0981 036 3264",
+              "dial": "+639810363264",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://malilipot.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0500509000-drrmo",
+          "agency": "Malilipot MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0981 674 1107",
+              "dial": "+639816741107",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://malilipot.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0500510000": {
       "psgc": "0500510000",

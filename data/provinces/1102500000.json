@@ -4,7 +4,7 @@
   "provinceName": "Davao Oriental",
   "regionPsgc": "1100000000",
   "regionName": "Region XI (Davao Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1102500000": {
       "psgc": "1102500000",
@@ -67,7 +67,55 @@
       "name": "Manay",
       "type": "municipality",
       "slug": "manay--davao-oriental",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1102508000-drrmo",
+          "agency": "Manay Emergency Hotlines",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0916 468 0534",
+              "dial": "+639164680534",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://manay.gov.ph/"
+            },
+            {
+              "display": "0938 381 3726",
+              "dial": "+639383813726",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://manay.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1102508000-medical",
+          "agency": "Manay Municipal Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0917 112 7330",
+              "dial": "+639171127330",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://manay.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "1102509000": {
       "psgc": "1102509000",

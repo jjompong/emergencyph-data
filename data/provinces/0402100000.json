@@ -4,7 +4,7 @@
   "provinceName": "Cavite",
   "regionPsgc": "0400000000",
   "regionName": "Region IV-A (CALABARZON)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0402100000": {
       "psgc": "0402100000",
@@ -404,7 +404,138 @@
       "name": "Noveleta",
       "type": "municipality",
       "slug": "noveleta--cavite",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0402116000-drrmo",
+          "agency": "Noveleta LDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(046) 434-2564",
+              "dial": "+63464342564",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.noveleta.gov.ph/Home/DepartmentDetails/12"
+            },
+            {
+              "display": "0926 127 4207",
+              "dial": "+639261274207",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.noveleta.gov.ph/Home/DepartmentDetails/12"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0402116000-fire",
+          "agency": "Noveleta Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(046) 438-5684",
+              "dial": "+63464385684",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.noveleta.gov.ph/Home/DepartmentDetails/12"
+            },
+            {
+              "display": "0926 747 1859",
+              "dial": "+639267471859",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.noveleta.gov.ph/Home/DepartmentDetails/12"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0402116000-police",
+          "agency": "Noveleta Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "(046) 438-1669",
+              "dial": "+63464381669",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.noveleta.gov.ph/Home/DepartmentDetails/12"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0402116000-police-hpg",
+          "agency": "Highway Patrol Group",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0916 738 5522",
+              "dial": "+639167385522",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.noveleta.gov.ph/Home/DepartmentDetails/12"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0402116000-coast-guard",
+          "agency": "Philippine Coast Guard",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0929 703 1057",
+              "dial": "+639297031057",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.noveleta.gov.ph/Home/DepartmentDetails/12"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0402116000-coast-guard-auxiliary",
+          "agency": "Philippine Coast Guard Auxiliary",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0917 815 6646",
+              "dial": "+639178156646",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.noveleta.gov.ph/Home/DepartmentDetails/12"
+            }
+          ]
+        }
+      ]
     },
     "0402117000": {
       "psgc": "0402117000",
