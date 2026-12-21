@@ -4,7 +4,7 @@
   "provinceName": "Romblon",
   "regionPsgc": "1700000000",
   "regionName": "MIMAROPA Region",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1705900000": {
       "psgc": "1705900000",
@@ -39,7 +39,98 @@
       "name": "Calatrava",
       "type": "municipality",
       "slug": "calatrava--romblon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705904000-drrmo",
+          "agency": "Calatrava Emergency Command Center",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0930 326 4161",
+              "dial": "+639303264161",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calatravaromblon.gov.ph/lgu/contact.html"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705904000-police",
+          "agency": "Calatrava Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5883",
+              "dial": "+639985985883",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calatravaromblon.gov.ph/lgu/contact.html"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705904000-fire",
+          "agency": "Calatrava Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0999 433 3661",
+              "dial": "+639994333661",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calatravaromblon.gov.ph/lgu/contact.html"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705904000-medical",
+          "agency": "Calatrava Health Department",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0907 237 1460",
+              "dial": "+639072371460",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calatravaromblon.gov.ph/lgu/contact.html"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705904000-coast-guard",
+          "agency": "Calatrava Coast Guard",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0995 660 2401",
+              "dial": "+639956602401",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calatravaromblon.gov.ph/lgu/contact.html"
+            }
+          ]
+        }
+      ]
     },
     "1705905000": {
       "psgc": "1705905000",
@@ -95,7 +186,113 @@
       "name": "San Andres",
       "type": "municipality",
       "slug": "san-andres--romblon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705912000-drrmo",
+          "agency": "San Andres MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0921 463 1698",
+              "dial": "+639214631698",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://lgusanandresromblon.gov.ph/directory/"
+            },
+            {
+              "display": "0948 106 7323",
+              "dial": "+639481067323",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://lgusanandresromblon.gov.ph/directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705912000-police",
+          "agency": "San Andres Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5894",
+              "dial": "+639985985894",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://lgusanandresromblon.gov.ph/directory/"
+            },
+            {
+              "display": "0948 415 9142",
+              "dial": "+639484159142",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://lgusanandresromblon.gov.ph/directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705912000-fire",
+          "agency": "San Andres Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0998 589 5795",
+              "dial": "+639985895795",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://lgusanandresromblon.gov.ph/directory/"
+            },
+            {
+              "display": "0967 405 0890",
+              "dial": "+639674050890",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://lgusanandresromblon.gov.ph/directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705912000-medical",
+          "agency": "San Andres Municipal Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0928 238 7672",
+              "dial": "+639282387672",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://lgusanandresromblon.gov.ph/directory/"
+            }
+          ]
+        }
+      ]
     },
     "1705913000": {
       "psgc": "1705913000",

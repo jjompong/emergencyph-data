@@ -364,5 +364,57 @@
       "evidence_url": "https://davaocity.gov.ph/peace-911/",
       "checked_at": "2026-12-22"
     }
+  ],
+  "0105514000": [
+    {
+      "agency": "Bolinao MDRRMO",
+      "page_url": "https://www.facebook.com/bolinaodrrmc",
+      "evidence_url": "https://bolinaopangasinan.gov.ph/contact-us-2/",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "agency": "Municipal Government of Bolinao",
+      "page_url": "https://www.facebook.com/municipalityofbolinaopangasinan",
+      "evidence_url": "https://bolinaopangasinan.gov.ph/contact-us-2/",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "agency": "Bolinao Waterworks System",
+      "page_url": "https://www.facebook.com/bolinaowaterworkssystem",
+      "evidence_url": "https://bolinaopangasinan.gov.ph/contact-us-2/",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "0105511000": [
+    {
+      "agency": "Bayambang MDRRMO",
+      "page_url": "https://www.facebook.com/MDRRMO400",
+      "evidence_url": "https://www.bayambang.gov.ph/wp-content/uploads/2024/07/SOMA-BOOK-2024_compressed.pdf#page=191",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "0701215000": [
+    {
+      "agency": "Corella DRRM Office",
+      "page_url": "https://www.facebook.com/Corella.DRRM",
+      "evidence_url": "https://corella-bohol.gov.ph/wp-content/uploads/2024/10/EQUIPMENT-REQUEST-FORM.pdf#page=1",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "0701244000": [
+    {
+      "agency": "Municipal Government of Trinidad, Bohol",
+      "page_url": "https://www.facebook.com/trinidadbohol",
+      "evidence_url": "https://trinidad-bohol.gov.ph/wp-content/uploads/2025/09/OFFICE-OF-THE-MUNICIPAL-DISASTER-RISK-REDUCTION-AND-MANAGEMENT-OFFICER.pdf#page=8",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "0405646000": [
+    {
+      "agency": "Tagkawayan MDRRMO",
+      "page_url": "https://www.facebook.com/DRRMOTagkawayan",
+      "evidence_url": "https://tagkawayan.gov.ph/contact-us-2/",
+      "checked_at": "2026-12-22"
+    }
   ]
 }

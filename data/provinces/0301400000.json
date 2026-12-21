@@ -4,7 +4,7 @@
   "provinceName": "Bulacan",
   "regionPsgc": "0300000000",
   "regionName": "Region III (Central Luzon)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "0301400000": {
       "psgc": "0301400000",
@@ -98,14 +98,52 @@
       "name": "Angat",
       "type": "municipality",
       "slug": "angat--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301401000-fire",
+          "agency": "Angat Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 308-1421",
+              "dial": "+63443081421",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301402000": {
       "psgc": "0301402000",
       "name": "Balagtas",
       "type": "municipality",
       "slug": "balagtas--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301402000-fire",
+          "agency": "Balagtas Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 308-2439",
+              "dial": "+63443082439",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301403000": {
       "psgc": "0301403000",
@@ -119,35 +157,130 @@
       "name": "Bocaue",
       "type": "municipality",
       "slug": "bocaue--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301404000-fire",
+          "agency": "Bocaue Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 244-6332",
+              "dial": "+63442446332",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301405000": {
       "psgc": "0301405000",
       "name": "Bulacan",
       "type": "municipality",
       "slug": "bulacan--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301405000-fire",
+          "agency": "Bulacan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 792-1407",
+              "dial": "+63447921407",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301406000": {
       "psgc": "0301406000",
       "name": "Bustos",
       "type": "municipality",
       "slug": "bustos--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301406000-fire",
+          "agency": "Bustos Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 617-1066",
+              "dial": "+63446171066",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301407000": {
       "psgc": "0301407000",
       "name": "Calumpit",
       "type": "municipality",
       "slug": "calumpit--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301407000-fire",
+          "agency": "Calumpit Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 913-7289",
+              "dial": "+63449137289",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301408000": {
       "psgc": "0301408000",
       "name": "Guiguinto",
       "type": "municipality",
       "slug": "guiguinto--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301408000-fire",
+          "agency": "Guiguinto Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 794-9037",
+              "dial": "+63447949037",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301409000": {
       "psgc": "0301409000",
@@ -209,7 +342,26 @@
       "name": "Marilao",
       "type": "municipality",
       "slug": "marilao--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301411000-fire",
+          "agency": "Marilao Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 248-9167",
+              "dial": "+63442489167",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301412000": {
       "psgc": "0301412000",
@@ -223,7 +375,26 @@
       "name": "Norzagaray",
       "type": "municipality",
       "slug": "norzagaray--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301413000-fire",
+          "agency": "Norzagaray Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 234-4657",
+              "dial": "+63442344657",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301414000": {
       "psgc": "0301414000",
@@ -244,21 +415,78 @@
       "name": "Paombong",
       "type": "municipality",
       "slug": "paombong--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301416000-fire",
+          "agency": "Paombong Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 802-5015",
+              "dial": "+63448025015",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301417000": {
       "psgc": "0301417000",
       "name": "Plaridel",
       "type": "municipality",
       "slug": "plaridel--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301417000-fire",
+          "agency": "Plaridel Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 812-5805",
+              "dial": "+63448125805",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301418000": {
       "psgc": "0301418000",
       "name": "Pulilan",
       "type": "municipality",
       "slug": "pulilan--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301418000-fire",
+          "agency": "Pulilan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 720-1092",
+              "dial": "+63447201092",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301419000": {
       "psgc": "0301419000",
@@ -301,21 +529,78 @@
       "name": "San Miguel",
       "type": "municipality",
       "slug": "san-miguel--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301421000-fire",
+          "agency": "San Miguel Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 762-0038",
+              "dial": "+63447620038",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301422000": {
       "psgc": "0301422000",
       "name": "San Rafael",
       "type": "municipality",
       "slug": "san-rafael--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301422000-fire",
+          "agency": "San Rafael Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 761-5562",
+              "dial": "+63447615562",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301423000": {
       "psgc": "0301423000",
       "name": "Santa Maria",
       "type": "municipality",
       "slug": "santa-maria--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301423000-fire",
+          "agency": "Santa Maria Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(044) 328-2107",
+              "dial": "+63443282107",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0301424000": {
       "psgc": "0301424000",

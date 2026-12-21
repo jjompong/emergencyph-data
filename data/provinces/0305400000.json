@@ -4,7 +4,7 @@
   "provinceName": "Pampanga",
   "regionPsgc": "0300000000",
   "regionName": "Region III (Central Luzon)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0305400000": {
       "psgc": "0305400000",
@@ -152,7 +152,26 @@
       "name": "Guagua",
       "type": "municipality",
       "slug": "guagua--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305407000-fire",
+          "agency": "Guagua Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(045) 458-1988",
+              "dial": "+63454581988",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0305408000": {
       "psgc": "0305408000",
@@ -195,7 +214,26 @@
       "name": "Macabebe",
       "type": "municipality",
       "slug": "macabebe--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305410000-fire",
+          "agency": "Macabebe Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(045) 435-1968",
+              "dial": "+63454351968",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0305411000": {
       "psgc": "0305411000",
@@ -216,21 +254,78 @@
       "name": "Mexico",
       "type": "municipality",
       "slug": "mexico--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305413000-fire",
+          "agency": "Mexico Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(045) 966-3292",
+              "dial": "+63459663292",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0305414000": {
       "psgc": "0305414000",
       "name": "Minalin",
       "type": "municipality",
       "slug": "minalin--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305414000-fire",
+          "agency": "Minalin Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(045) 301-0600",
+              "dial": "+63453010600",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0305415000": {
       "psgc": "0305415000",
       "name": "Porac",
       "type": "municipality",
       "slug": "porac--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305415000-fire",
+          "agency": "Porac Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(045) 329-2110",
+              "dial": "+63453292110",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0305416000": {
       "psgc": "0305416000",
@@ -296,14 +391,52 @@
       "name": "Santa Rita",
       "type": "municipality",
       "slug": "santa-rita--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305420000-fire",
+          "agency": "Santa Rita Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(045) 497-0250",
+              "dial": "+63454970250",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0305421000": {
       "psgc": "0305421000",
       "name": "Sto. Tomas",
       "type": "municipality",
       "slug": "sto-tomas--pampanga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0305421000-fire",
+          "agency": "Sto. Tomas Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(045) 860-0901",
+              "dial": "+63458600901",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0305422000": {
       "psgc": "0305422000",

@@ -75,7 +75,62 @@
       "name": "Daraga",
       "type": "municipality",
       "slug": "daraga--albay",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0500503000-police",
+          "agency": "Daraga Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 967 3523",
+              "dial": "+639989673523",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://daraga.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0500503000-fire",
+          "agency": "Daraga Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0906 564 8793",
+              "dial": "+639065648793",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://daraga.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0500503000-drrmo",
+          "agency": "Daraga MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0921 414 1927",
+              "dial": "+639214141927",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://daraga.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0500504000": {
       "psgc": "0500504000",

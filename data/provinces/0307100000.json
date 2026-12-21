@@ -4,7 +4,7 @@
   "provinceName": "Zambales",
   "regionPsgc": "0300000000",
   "regionName": "Region III (Central Luzon)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "0307100000": {
       "psgc": "0307100000",
@@ -18,91 +18,392 @@
       "name": "Botolan",
       "type": "municipality",
       "slug": "botolan--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307101000-fire",
+          "agency": "Botolan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0908 941 2913",
+              "dial": "+639089412913",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307102000": {
       "psgc": "0307102000",
       "name": "Cabangan",
       "type": "municipality",
       "slug": "cabangan--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307102000-fire",
+          "agency": "Cabangan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0951 017 2199",
+              "dial": "+639510172199",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307103000": {
       "psgc": "0307103000",
       "name": "Candelaria",
       "type": "municipality",
       "slug": "candelaria--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307103000-fire",
+          "agency": "Candelaria Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0961 460 5472",
+              "dial": "+639614605472",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307104000": {
       "psgc": "0307104000",
       "name": "Castillejos",
       "type": "municipality",
       "slug": "castillejos--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307104000-fire",
+          "agency": "Castillejos Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0908 243 2825",
+              "dial": "+639082432825",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307105000": {
       "psgc": "0307105000",
       "name": "Iba",
       "type": "municipality",
       "slug": "iba--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307105000-fire",
+          "agency": "Iba Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0999 177 7660",
+              "dial": "+639991777660",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307106000": {
       "psgc": "0307106000",
       "name": "Masinloc",
       "type": "municipality",
       "slug": "masinloc--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307106000-fire",
+          "agency": "Masinloc Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0961 460 0793",
+              "dial": "+639614600793",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307108000": {
       "psgc": "0307108000",
       "name": "Palauig",
       "type": "municipality",
       "slug": "palauig--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307108000-fire",
+          "agency": "Palauig Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0950 071 4394",
+              "dial": "+639500714394",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307109000": {
       "psgc": "0307109000",
       "name": "San Antonio",
       "type": "municipality",
       "slug": "san-antonio--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307109000-fire",
+          "agency": "San Antonio Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0929 683 5810",
+              "dial": "+639296835810",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307110000": {
       "psgc": "0307110000",
       "name": "San Felipe",
       "type": "municipality",
       "slug": "san-felipe--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307110000-fire",
+          "agency": "San Felipe Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0946 451 2121",
+              "dial": "+639464512121",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307111000": {
       "psgc": "0307111000",
       "name": "San Marcelino",
       "type": "municipality",
       "slug": "san-marcelino--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307111000-fire",
+          "agency": "San Marcelino Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0951 118 6269",
+              "dial": "+639511186269",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307112000": {
       "psgc": "0307112000",
       "name": "San Narciso",
       "type": "municipality",
       "slug": "san-narciso--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307112000-fire",
+          "agency": "San Narciso Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0961 286 3884",
+              "dial": "+639612863884",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0307112000-police",
+          "agency": "San Narciso Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5508",
+              "dial": "+639985985508",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sannarcisozamb.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0307112000-medical",
+          "agency": "San Narciso Ambulance",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0947 330 2300",
+              "dial": "+639473302300",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sannarcisozamb.gov.ph/emergency-hotline/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0307112000-drrmo",
+          "agency": "San Narciso Disaster Response",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0950 856 2297",
+              "dial": "+639508562297",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sannarcisozamb.gov.ph/emergency-hotline/"
+            }
+          ]
+        }
+      ]
     },
     "0307113000": {
       "psgc": "0307113000",
       "name": "Santa Cruz",
       "type": "municipality",
       "slug": "santa-cruz--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307113000-fire",
+          "agency": "Santa Cruz Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0919 443 7592",
+              "dial": "+639194437592",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307114000": {
       "psgc": "0307114000",
       "name": "Subic",
       "type": "municipality",
       "slug": "subic--zambales",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307114000-fire",
+          "agency": "Subic Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0999 368 7858",
+              "dial": "+639993687858",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0331400000": {
       "psgc": "0331400000",

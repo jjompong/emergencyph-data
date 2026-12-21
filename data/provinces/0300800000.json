@@ -4,7 +4,7 @@
   "provinceName": "Bataan",
   "regionPsgc": "0300000000",
   "regionName": "Region III (Central Luzon)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0300800000": {
       "psgc": "0300800000",
@@ -18,14 +18,52 @@
       "name": "Abucay",
       "type": "municipality",
       "slug": "abucay--bataan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0300801000-fire",
+          "agency": "Abucay Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0950 929 4437",
+              "dial": "+639509294437",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0300802000": {
       "psgc": "0300802000",
       "name": "Bagac",
       "type": "municipality",
       "slug": "bagac--bataan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0300802000-fire",
+          "agency": "Bagac Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0949 405 4058",
+              "dial": "+639494054058",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0300803000": {
       "psgc": "0300803000",
@@ -39,63 +77,256 @@
       "name": "Dinalupihan",
       "type": "municipality",
       "slug": "dinalupihan--bataan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0300804000-fire",
+          "agency": "Dinalupihan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0933 550 7373",
+              "dial": "+639335507373",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0300805000": {
       "psgc": "0300805000",
       "name": "Hermosa",
       "type": "municipality",
       "slug": "hermosa--bataan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0300805000-fire",
+          "agency": "Hermosa Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0943 224 4643",
+              "dial": "+639432244643",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0300806000": {
       "psgc": "0300806000",
       "name": "Limay",
       "type": "municipality",
       "slug": "limay--bataan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0300806000-fire",
+          "agency": "Limay Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0999 579 3288",
+              "dial": "+639995793288",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0300807000": {
       "psgc": "0300807000",
       "name": "Mariveles",
       "type": "municipality",
       "slug": "mariveles--bataan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0300807000-fire",
+          "agency": "Mariveles Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0967 265 6657",
+              "dial": "+639672656657",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "0998 482 6065",
+              "dial": "+639984826065",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0300808000": {
       "psgc": "0300808000",
       "name": "Morong",
       "type": "municipality",
       "slug": "morong--bataan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0300808000-fire",
+          "agency": "Morong Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0918 201 5230",
+              "dial": "+639182015230",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0300809000": {
       "psgc": "0300809000",
       "name": "Orani",
       "type": "municipality",
       "slug": "orani--bataan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0300809000-fire",
+          "agency": "Orani Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0922 388 5123",
+              "dial": "+639223885123",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0300810000": {
       "psgc": "0300810000",
       "name": "Orion",
       "type": "municipality",
       "slug": "orion--bataan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0300810000-fire",
+          "agency": "Orion Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0956 054 5834",
+              "dial": "+639560545834",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "0938 070 0619",
+              "dial": "+639380700619",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0300811000": {
       "psgc": "0300811000",
       "name": "Pilar",
       "type": "municipality",
       "slug": "pilar--bataan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0300811000-fire",
+          "agency": "Pilar Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0932 518 0215",
+              "dial": "+639325180215",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0300812000": {
       "psgc": "0300812000",
       "name": "Samal",
       "type": "municipality",
       "slug": "samal--bataan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0300812000-fire",
+          "agency": "Samal Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0912 218 4050",
+              "dial": "+639122184050",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

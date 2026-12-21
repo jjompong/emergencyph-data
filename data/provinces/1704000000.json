@@ -4,7 +4,7 @@
   "provinceName": "Marinduque",
   "regionPsgc": "1700000000",
   "regionName": "MIMAROPA Region",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1704000000": {
       "psgc": "1704000000",
@@ -18,42 +18,318 @@
       "name": "Boac",
       "type": "municipality",
       "slug": "boac--marinduque",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1704001000-fire",
+          "agency": "Boac Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(042) 332-0255",
+              "dial": "+63423320255",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1704001000-police",
+          "agency": "Boac Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "(042) 332-0166",
+              "dial": "+63423320166",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        }
+      ]
     },
     "1704002000": {
       "psgc": "1704002000",
       "name": "Buenavista",
       "type": "municipality",
       "slug": "buenavista--marinduque",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1704002000-drrmo",
+          "agency": "Buenavista MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0918 441 0544",
+              "dial": "+639184410544",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1704002000-fire",
+          "agency": "Buenavista Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(042) 704-0095",
+              "dial": "+63427040095",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1704002000-police",
+          "agency": "Buenavista Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "(042) 704-0028",
+              "dial": "+63427040028",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        }
+      ]
     },
     "1704003000": {
       "psgc": "1704003000",
       "name": "Gasan",
       "type": "municipality",
       "slug": "gasan--marinduque",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1704003000-drrmo",
+          "agency": "Gasan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(042) 332-0833",
+              "dial": "+63423320833",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1704003000-fire",
+          "agency": "Gasan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(042) 332-0477",
+              "dial": "+63423320477",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        }
+      ]
     },
     "1704004000": {
       "psgc": "1704004000",
       "name": "Mogpog",
       "type": "municipality",
       "slug": "mogpog--marinduque",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1704004000-drrmo",
+          "agency": "Mogpog MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 813 7880",
+              "dial": "+639178137880",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1704004000-fire",
+          "agency": "Mogpog Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(042) 332-0810",
+              "dial": "+63423320810",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        }
+      ]
     },
     "1704005000": {
       "psgc": "1704005000",
       "name": "Santa Cruz",
       "type": "municipality",
       "slug": "santa-cruz--marinduque",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1704005000-drrmo",
+          "agency": "Santa Cruz MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0949 996 7911",
+              "dial": "+639499967911",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1704005000-fire",
+          "agency": "Santa Cruz Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0915 603 1487",
+              "dial": "+639156031487",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1704005000-police",
+          "agency": "Santa Cruz Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5806",
+              "dial": "+639985985806",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        }
+      ]
     },
     "1704006000": {
       "psgc": "1704006000",
       "name": "Torrijos",
       "type": "municipality",
       "slug": "torrijos--marinduque",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1704006000-drrmo",
+          "agency": "Torrijos MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0919 523 7119",
+              "dial": "+639195237119",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1704006000-fire",
+          "agency": "Torrijos Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0948 633 1549",
+              "dial": "+639486331549",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1704006000-police",
+          "agency": "Torrijos Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0948 473 8803",
+              "dial": "+639484738803",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://marinduque.gov.ph/emergency-contacts/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

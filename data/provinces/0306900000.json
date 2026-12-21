@@ -4,7 +4,7 @@
   "provinceName": "Tarlac",
   "regionPsgc": "0300000000",
   "regionName": "Region III (Central Luzon)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "0306900000": {
       "psgc": "0306900000",
@@ -18,56 +18,352 @@
       "name": "Anao",
       "type": "municipality",
       "slug": "anao--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306901000-drrmo",
+          "agency": "Anao Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0939 349 0551",
+              "dial": "+639393490551",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306901000-fire",
+          "agency": "Anao Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0942 353 6068",
+              "dial": "+639423536068",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306902000": {
       "psgc": "0306902000",
       "name": "Bamban",
       "type": "municipality",
       "slug": "bamban--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306902000-drrmo",
+          "agency": "Bamban Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0933 819 9485",
+              "dial": "+639338199485",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306902000-fire",
+          "agency": "Bamban Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0943 137 6354",
+              "dial": "+639431376354",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306903000": {
       "psgc": "0306903000",
       "name": "Camiling",
       "type": "municipality",
       "slug": "camiling--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306903000-drrmo",
+          "agency": "Camiling Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0939 117 3553",
+              "dial": "+639391173553",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306903000-fire",
+          "agency": "Camiling Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0946 886 4624",
+              "dial": "+639468864624",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306904000": {
       "psgc": "0306904000",
       "name": "Capas",
       "type": "municipality",
       "slug": "capas--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306904000-drrmo",
+          "agency": "Capas Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0951 127 9465",
+              "dial": "+639511279465",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306904000-fire",
+          "agency": "Capas Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0923 280 8254",
+              "dial": "+639232808254",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306905000": {
       "psgc": "0306905000",
       "name": "Concepcion",
       "type": "municipality",
       "slug": "concepcion--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306905000-drrmo",
+          "agency": "Concepcion Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 890 5652",
+              "dial": "+639178905652",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306905000-fire",
+          "agency": "Concepcion Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0943 678 8407",
+              "dial": "+639436788407",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306906000": {
       "psgc": "0306906000",
       "name": "Gerona",
       "type": "municipality",
       "slug": "gerona--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306906000-drrmo",
+          "agency": "Gerona Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0921 924 0035",
+              "dial": "+639219240035",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306906000-fire",
+          "agency": "Gerona Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0932 133 9523",
+              "dial": "+639321339523",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306907000": {
       "psgc": "0306907000",
       "name": "La Paz",
       "type": "municipality",
       "slug": "la-paz--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306907000-drrmo",
+          "agency": "La Paz Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0998 414 6421",
+              "dial": "+639984146421",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306907000-fire",
+          "agency": "La Paz Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0925 812 1725",
+              "dial": "+639258121725",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306908000": {
       "psgc": "0306908000",
       "name": "Mayantoc",
       "type": "municipality",
       "slug": "mayantoc--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306908000-drrmo",
+          "agency": "Mayantoc Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0966 008 4699",
+              "dial": "+639660084699",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306908000-fire",
+          "agency": "Mayantoc Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0942 200 2143",
+              "dial": "+639422002143",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306909000": {
       "psgc": "0306909000",
@@ -194,42 +490,246 @@
       "name": "Paniqui",
       "type": "municipality",
       "slug": "paniqui--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306910000-drrmo",
+          "agency": "Paniqui Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0948 867 5614",
+              "dial": "+639488675614",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306910000-fire",
+          "agency": "Paniqui Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0923 135 7153",
+              "dial": "+639231357153",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306911000": {
       "psgc": "0306911000",
       "name": "Pura",
       "type": "municipality",
       "slug": "pura--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306911000-drrmo",
+          "agency": "Pura Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0910 045 1895",
+              "dial": "+639100451895",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306911000-fire",
+          "agency": "Pura Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0932 635 1008",
+              "dial": "+639326351008",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306912000": {
       "psgc": "0306912000",
       "name": "Ramos",
       "type": "municipality",
       "slug": "ramos--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306912000-drrmo",
+          "agency": "Ramos Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0966 871 8289",
+              "dial": "+639668718289",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0306913000": {
       "psgc": "0306913000",
       "name": "San Clemente",
       "type": "municipality",
       "slug": "san-clemente--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306913000-drrmo",
+          "agency": "San Clemente Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0970 533 1733",
+              "dial": "+639705331733",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306913000-fire",
+          "agency": "San Clemente Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0932 482 2087",
+              "dial": "+639324822087",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306914000": {
       "psgc": "0306914000",
       "name": "San Manuel",
       "type": "municipality",
       "slug": "san-manuel--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306914000-drrmo",
+          "agency": "San Manuel Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0995 836 6638",
+              "dial": "+639958366638",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306914000-fire",
+          "agency": "San Manuel Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0923 422 8868",
+              "dial": "+639234228868",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306915000": {
       "psgc": "0306915000",
       "name": "Santa Ignacia",
       "type": "municipality",
       "slug": "santa-ignacia--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306915000-drrmo",
+          "agency": "Santa Ignacia Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0906 201 0503",
+              "dial": "+639062010503",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306915000-fire",
+          "agency": "Santa Ignacia Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0932 462 7200",
+              "dial": "+639324627200",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306916000": {
       "psgc": "0306916000",
@@ -243,14 +743,88 @@
       "name": "Victoria",
       "type": "municipality",
       "slug": "victoria--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306917000-drrmo",
+          "agency": "Victoria Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0977 328 9562",
+              "dial": "+639773289562",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306917000-fire",
+          "agency": "Victoria Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0925 491 4746",
+              "dial": "+639254914746",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0306918000": {
       "psgc": "0306918000",
       "name": "San Jose",
       "type": "municipality",
       "slug": "san-jose--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306918000-drrmo",
+          "agency": "San Jose Municipal Emergency Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0998 559 9682",
+              "dial": "+639985599682",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306918000-fire",
+          "agency": "San Jose Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0929 824 5437",
+              "dial": "+639298245437",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

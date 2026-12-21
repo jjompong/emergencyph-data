@@ -330,7 +330,26 @@
       "name": "Consolacion",
       "type": "municipality",
       "slug": "consolacion--cebu",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0702219000-drrmo",
+          "agency": "Consolacion Command Center",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0931 214 9134",
+              "dial": "+639312149134",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://r7.mgb.gov.ph/pag-andam-sa-panahon-sa-kalamidad/"
+            }
+          ]
+        }
+      ]
     },
     "0702220000": {
       "psgc": "0702220000",
@@ -462,14 +481,110 @@
       "name": "Minglanilla",
       "type": "municipality",
       "slug": "minglanilla--cebu",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0702232000-drrmo",
+          "agency": "Minglanilla Command Center",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0908 662 2877",
+              "dial": "+639086622877",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://r7.mgb.gov.ph/pag-andam-sa-panahon-sa-kalamidad/"
+            },
+            {
+              "display": "0945 805 8844",
+              "dial": "+639458058844",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://r7.mgb.gov.ph/pag-andam-sa-panahon-sa-kalamidad/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702232000-drrmo-rescue",
+          "agency": "Minglanilla Rescue Team",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0943 850 9665",
+              "dial": "+639438509665",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://r7.mgb.gov.ph/pag-andam-sa-panahon-sa-kalamidad/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702232000-police",
+          "agency": "Minglanilla Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6337",
+              "dial": "+639985986337",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://r7.mgb.gov.ph/pag-andam-sa-panahon-sa-kalamidad/"
+            }
+          ]
+        }
+      ]
     },
     "0702233000": {
       "psgc": "0702233000",
       "name": "Moalboal",
       "type": "municipality",
       "slug": "moalboal--cebu",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0702233000-drrmo",
+          "agency": "Moalboal MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0908 813 0370",
+              "dial": "+639088130370",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moalboalcebu.gov.ph/wp-content/uploads/2025/03/Moalboal-Citizens-Charter-Handbook.pdf#page=22"
+            },
+            {
+              "display": "(032) 407-0952",
+              "dial": "+63324070952",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://moalboalcebu.gov.ph/wp-content/uploads/2025/03/Moalboal-Citizens-Charter-Handbook.pdf#page=22"
+            }
+          ]
+        }
+      ]
     },
     "0702234000": {
       "psgc": "0702234000",

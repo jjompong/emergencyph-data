@@ -4,7 +4,7 @@
   "provinceName": "Occidental Mindoro",
   "regionPsgc": "1700000000",
   "regionName": "MIMAROPA Region",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1705100000": {
       "psgc": "1705100000",
@@ -53,7 +53,91 @@
       "name": "Mamburao",
       "type": "municipality",
       "slug": "mamburao--occidental-mindoro",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705106000-drrmo",
+          "agency": "Mamburao MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0977 337 9723",
+              "dial": "+639773379723",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mamburao.gov.ph/local-disaster-risk-reduction-and-management-section/page/2/"
+            },
+            {
+              "display": "0960 691 8466",
+              "dial": "+639606918466",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mamburao.gov.ph/local-disaster-risk-reduction-and-management-section/page/2/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705106000-police",
+          "agency": "Mamburao Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5839",
+              "dial": "+639985985839",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mamburao.gov.ph/local-disaster-risk-reduction-and-management-section/page/2/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705106000-fire",
+          "agency": "Mamburao Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0945 726 4206",
+              "dial": "+639457264206",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mamburao.gov.ph/local-disaster-risk-reduction-and-management-section/page/2/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705106000-medical",
+          "agency": "Mamburao Municipal Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0956 478 1967",
+              "dial": "+639564781967",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mamburao.gov.ph/local-disaster-risk-reduction-and-management-section/page/2/"
+            }
+          ]
+        }
+      ]
     },
     "1705107000": {
       "psgc": "1705107000",

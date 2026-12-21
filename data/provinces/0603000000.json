@@ -438,7 +438,26 @@
       "name": "Oton",
       "type": "municipality",
       "slug": "oton--iloilo",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0603034000-drrmo",
+          "agency": "Oton MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0920 511 5666",
+              "dial": "+639205115666",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://oton.gov.ph/wp-content/uploads/2025/02/FINAL-CICHA-IST-REVISION.pdf#page=133"
+            }
+          ]
+        }
+      ]
     },
     "0603035000": {
       "psgc": "0603035000",

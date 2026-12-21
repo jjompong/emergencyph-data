@@ -4,7 +4,7 @@
   "provinceName": "Cotabato",
   "regionPsgc": "1200000000",
   "regionName": "Region XII (SOCCSKSARGEN)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1204700000": {
       "psgc": "1204700000",
@@ -60,7 +60,80 @@
       "name": "Makilala",
       "type": "municipality",
       "slug": "makilala--cotabato",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1204707000-drrmo",
+          "agency": "Makilala MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0951 270 4081",
+              "dial": "+639512704081",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-makilala-cotabato-news.e.gov.ph/contactus"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1204707000-fire",
+          "agency": "Makilala Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0999 891 0418",
+              "dial": "+639998910418",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-makilala-cotabato-news.e.gov.ph/contactus"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1204707000-police",
+          "agency": "Makilala Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0946 432 5900",
+              "dial": "+639464325900",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-makilala-cotabato-news.e.gov.ph/contactus"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1204707000-medical",
+          "agency": "Makilala Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(064) 248-0135",
+              "dial": "+63642480135",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-makilala-cotabato-news.e.gov.ph/contactus"
+            }
+          ]
+        }
+      ]
     },
     "1204708000": {
       "psgc": "1204708000",

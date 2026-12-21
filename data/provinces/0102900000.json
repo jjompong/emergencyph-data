@@ -4,7 +4,7 @@
   "provinceName": "Ilocos Sur",
   "regionPsgc": "0100000000",
   "regionName": "Region I (Ilocos Region)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "0102900000": {
       "psgc": "0102900000",
@@ -260,7 +260,98 @@
       "name": "Santa Lucia",
       "type": "municipality",
       "slug": "santa-lucia--ilocos-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102925000-drrmo",
+          "agency": "Santa Lucia LDRRMC",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0916 259 0424",
+              "dial": "+639162590424",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://santalucia.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102925000-police",
+          "agency": "Santa Lucia Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 899 9643",
+              "dial": "+639178999643",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://santalucia.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102925000-fire",
+          "agency": "Santa Lucia Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0915 934 3454",
+              "dial": "+639159343454",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://santalucia.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102925000-medical",
+          "agency": "Santa Lucia Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0946 537 3536",
+              "dial": "+639465373536",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://santalucia.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102925000-medical-center",
+          "agency": "Santa Lucia Health Center",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0907 245 5166",
+              "dial": "+639072455166",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://santalucia.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0102926000": {
       "psgc": "0102926000",

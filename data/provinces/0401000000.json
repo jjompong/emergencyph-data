@@ -285,7 +285,37 @@
       "name": "Balete",
       "type": "municipality",
       "slug": "balete--batangas",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0401004000-drrmo",
+          "agency": "Balete MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(043) 756-4123",
+              "dial": "+63437564123",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mdrrmo.baletebatangas.gov.ph/mdrrmo-home"
+            },
+            {
+              "display": "0930 186 0770",
+              "dial": "+639301860770",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mdrrmo.baletebatangas.gov.ph/mdrrmo-home"
+            }
+          ]
+        }
+      ]
     },
     "0401005000": {
       "psgc": "0401005000",

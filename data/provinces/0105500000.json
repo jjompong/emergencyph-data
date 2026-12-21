@@ -4,7 +4,7 @@
   "provinceName": "Pangasinan",
   "regionPsgc": "0100000000",
   "regionName": "Region I (Ilocos Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0105500000": {
       "psgc": "0105500000",
@@ -178,7 +178,26 @@
       "name": "Bayambang",
       "type": "municipality",
       "slug": "bayambang--pangasinan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0105511000-drrmo",
+          "agency": "Bayambang MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0921 948 2622",
+              "dial": "+639219482622",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.bayambang.gov.ph/wp-content/uploads/2024/07/SOMA-BOOK-2024_compressed.pdf#page=191"
+            }
+          ]
+        }
+      ]
     },
     "0105512000": {
       "psgc": "0105512000",
@@ -199,7 +218,44 @@
       "name": "Bolinao",
       "type": "municipality",
       "slug": "bolinao--pangasinan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0105514000-drrmo",
+          "agency": "Bolinao MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0912 084 9571",
+              "dial": "+639120849571",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bolinaopangasinan.gov.ph/contact-us-2/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0105514000-utilities",
+          "agency": "Bolinao Waterworks System",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0920 788 2163",
+              "dial": "+639207882163",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://bolinaopangasinan.gov.ph/contact-us-2/"
+            }
+          ]
+        }
+      ]
     },
     "0105515000": {
       "psgc": "0105515000",

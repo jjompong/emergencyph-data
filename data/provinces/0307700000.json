@@ -4,7 +4,7 @@
   "provinceName": "Aurora",
   "regionPsgc": "0300000000",
   "regionName": "Region III (Central Luzon)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0307700000": {
       "psgc": "0307700000",
@@ -18,14 +18,74 @@
       "name": "Baler",
       "type": "municipality",
       "slug": "baler--aurora",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307701000-fire",
+          "agency": "Baler Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0922 742 4163",
+              "dial": "+639227424163",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "0977 804 7898",
+              "dial": "+639778047898",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307702000": {
       "psgc": "0307702000",
       "name": "Casiguran",
       "type": "municipality",
       "slug": "casiguran--aurora",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307702000-fire",
+          "agency": "Casiguran Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0950 812 9212",
+              "dial": "+639508129212",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "0977 700 2129",
+              "dial": "+639777002129",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307703000": {
       "psgc": "0307703000",
@@ -53,7 +113,26 @@
       "name": "Dipaculao",
       "type": "municipality",
       "slug": "dipaculao--aurora",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307706000-fire",
+          "agency": "Dipaculao Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0947 398 6287",
+              "dial": "+639473986287",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307707000": {
       "psgc": "0307707000",
@@ -67,7 +146,26 @@
       "name": "San Luis",
       "type": "municipality",
       "slug": "san-luis--aurora",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0307708000-fire",
+          "agency": "San Luis Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0999 990 9884",
+              "dial": "+639999909884",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     }
   }
 }
