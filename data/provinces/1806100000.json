@@ -4,14 +4,44 @@
   "provinceName": "Siquijor",
   "regionPsgc": "1800000000",
   "regionName": "Negros Island Region (NIR)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1806100000": {
       "psgc": "1806100000",
       "name": "Siquijor",
       "type": "province",
       "slug": "siquijor",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1806100000-drrmo",
+          "agency": "Siquijor PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0953 209 9165",
+              "dial": "+639532099165",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mirror.pia.gov.ph/news/2023/08/14/siquijor-pdrrmo-barangay-officials-are-1st-responders"
+            },
+            {
+              "display": "0961 617 5474",
+              "dial": "+639616175474",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://mirror.pia.gov.ph/news/2023/08/14/siquijor-pdrrmo-barangay-officials-are-1st-responders"
+            }
+          ]
+        }
+      ]
     },
     "1806101000": {
       "psgc": "1806101000",

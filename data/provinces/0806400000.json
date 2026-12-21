@@ -11,7 +11,26 @@
       "name": "Southern Leyte",
       "type": "province",
       "slug": "southern-leyte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0806400000-drrmo",
+          "agency": "Southern Leyte PDRRMO Search and Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(053) 570-9399",
+              "dial": "+63535709399",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://southernleyte.gov.ph/wp-content/uploads/2023/09/Citizens-Charter.pdf#page=46"
+            }
+          ]
+        }
+      ]
     },
     "0806401000": {
       "psgc": "0806401000",

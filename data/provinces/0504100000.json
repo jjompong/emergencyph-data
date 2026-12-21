@@ -4,7 +4,7 @@
   "provinceName": "Masbate",
   "regionPsgc": "0500000000",
   "regionName": "Region V (Bicol Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0504100000": {
       "psgc": "0504100000",
@@ -95,7 +95,131 @@
       "name": "Milagros",
       "type": "municipality",
       "slug": "milagros--masbate",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0504112000-drrmo",
+          "agency": "Milagros MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0963 226 0916",
+              "dial": "+639632260916",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://milagrosmasbate.gov.ph/company/"
+            },
+            {
+              "display": "0951 551 7583",
+              "dial": "+639515517583",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://milagrosmasbate.gov.ph/company/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0504112000-police",
+          "agency": "Milagros Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6045",
+              "dial": "+639985986045",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://milagrosmasbate.gov.ph/company/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0504112000-fire",
+          "agency": "Milagros Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0921 357 1676",
+              "dial": "+639213571676",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://milagrosmasbate.gov.ph/company/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0504112000-medical",
+          "agency": "Milagros Municipal Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0931 999 0458",
+              "dial": "+639319990458",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://milagrosmasbate.gov.ph/company/"
+            },
+            {
+              "display": "0910 077 1484",
+              "dial": "+639100771484",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://milagrosmasbate.gov.ph/company/"
+            },
+            {
+              "display": "0948 582 6090",
+              "dial": "+639485826090",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://milagrosmasbate.gov.ph/company/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0504112000-coast-guard",
+          "agency": "Milagros Coast Guard",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0946 632 4458",
+              "dial": "+639466324458",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://milagrosmasbate.gov.ph/company/"
+            }
+          ]
+        }
+      ]
     },
     "0504113000": {
       "psgc": "0504113000",

@@ -25,7 +25,62 @@
       "name": "Hungduan",
       "type": "municipality",
       "slug": "hungduan--ifugao",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1402702000-police",
+          "agency": "Hungduan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0967 236 7555",
+              "dial": "+639672367555",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/hungduan-rice-terraces"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1402702000-fire",
+          "agency": "Hungduan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0967 881 3694",
+              "dial": "+639678813694",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/hungduan-rice-terraces"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1402702000-drrmo",
+          "agency": "Hungduan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 127 3312",
+              "dial": "+639171273312",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/hungduan-rice-terraces"
+            }
+          ]
+        }
+      ]
     },
     "1402703000": {
       "psgc": "1402703000",
@@ -147,7 +202,44 @@
       "name": "Hingyon",
       "type": "municipality",
       "slug": "hingyon--ifugao",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1402709000-drrmo",
+          "agency": "Hingyon MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0936 556 2342",
+              "dial": "+639365562342",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/hingyon-trails"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1402709000-police",
+          "agency": "Hingyon Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0927 792 1765",
+              "dial": "+639277921765",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/hingyon-trails"
+            }
+          ]
+        }
+      ]
     },
     "1402710000": {
       "psgc": "1402710000",

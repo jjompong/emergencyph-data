@@ -4,14 +4,46 @@
   "provinceName": "Guimaras",
   "regionPsgc": "0600000000",
   "regionName": "Region VI (Western Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0607900000": {
       "psgc": "0607900000",
       "name": "Guimaras",
       "type": "province",
       "slug": "guimaras",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0607900000-drrmo",
+          "agency": "Guimaras PDRRMC 4K Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0998 369 3844",
+              "dial": "+639983693844",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://ndrrmc.gov.ph/attachments/article/4237/SitRep_No_05_for_SW_Monsoon_enhanced_by_TC_GORING_2023.pdf#page=186"
+            },
+            {
+              "display": "0926 713 1372",
+              "dial": "+639267131372",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice",
+                "sms"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://ndrrmc.gov.ph/attachments/article/4237/SitRep_No_05_for_SW_Monsoon_enhanced_by_TC_GORING_2023.pdf#page=186"
+            }
+          ]
+        }
+      ]
     },
     "0607901000": {
       "psgc": "0607901000",

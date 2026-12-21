@@ -11,7 +11,37 @@
       "name": "Aurora",
       "type": "province",
       "slug": "aurora",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0307700000-fire",
+          "agency": "Aurora Office of the Provincial Fire Marshal",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0933 865 1702",
+              "dial": "+639338651702",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "0917 819 5554",
+              "dial": "+639178195554",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0307701000": {
       "psgc": "0307701000",

@@ -11,7 +11,48 @@
       "name": "Cavite",
       "type": "province",
       "slug": "cavite",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0402100000-drrmo",
+          "agency": "Cavite PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 858 8263",
+              "dial": "+639178588263",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cavite.gov.ph/"
+            },
+            {
+              "display": "0919 061 6584",
+              "dial": "+639190616584",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cavite.gov.ph/"
+            },
+            {
+              "display": "(046) 840-0774",
+              "dial": "+63468400774",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cavite.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0402101000": {
       "psgc": "0402101000",

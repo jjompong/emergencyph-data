@@ -11,7 +11,66 @@
       "name": "Surigao del Sur",
       "type": "province",
       "slug": "surigao-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1606800000-drrmo",
+          "agency": "Surigao del Sur PDRRMO Office",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(086) 211-3793",
+              "dial": "+63862113793",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://surigaodelsur.gov.ph/contact"
+            },
+            {
+              "display": "(086) 211-4087",
+              "dial": "+63862114087",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://surigaodelsur.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "prov-1606800000-medical",
+          "agency": "Surigao del Sur Provincial Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(086) 214-3159",
+              "dial": "+63862143159",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://surigaodelsur.gov.ph/contact"
+            },
+            {
+              "display": "(086) 214-4354",
+              "dial": "+63862144354",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://surigaodelsur.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "1606801000": {
       "psgc": "1606801000",

@@ -4,7 +4,7 @@
   "provinceName": "Surigao del Norte",
   "regionPsgc": "1600000000",
   "regionName": "Region XIII (Caraga)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1606700000": {
       "psgc": "1606700000",
@@ -46,7 +46,124 @@
       "name": "Dapa",
       "type": "municipality",
       "slug": "dapa--surigao-del-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1606707000-police",
+          "agency": "Dapa Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0999 971 9407",
+              "dial": "+639999719407",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/dapa-sunrise-boulevard"
+            },
+            {
+              "display": "0998 598 7336",
+              "dial": "+639985987336",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/dapa-sunrise-boulevard"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1606707000-fire",
+          "agency": "Dapa Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0931 721 8776",
+              "dial": "+639317218776",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/dapa-sunrise-boulevard"
+            },
+            {
+              "display": "0965 576 5616",
+              "dial": "+639655765616",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/dapa-sunrise-boulevard"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1606707000-coast-guard",
+          "agency": "Dapa Coast Guard",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0967 133 3273",
+              "dial": "+639671333273",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/dapa-sunrise-boulevard"
+            },
+            {
+              "display": "0906 381 4659",
+              "dial": "+639063814659",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/dapa-sunrise-boulevard"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1606707000-drrmo",
+          "agency": "Dapa MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0946 575 2331",
+              "dial": "+639465752331",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/dapa-sunrise-boulevard"
+            },
+            {
+              "display": "0977 441 2014",
+              "dial": "+639774412014",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/dapa-sunrise-boulevard"
+            }
+          ]
+        }
+      ]
     },
     "1606708000": {
       "psgc": "1606708000",

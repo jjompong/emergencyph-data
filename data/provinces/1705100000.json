@@ -11,7 +11,84 @@
       "name": "Occidental Mindoro",
       "type": "province",
       "slug": "occidental-mindoro",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1705100000-drrmo",
+          "agency": "Occidental Mindoro PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0919 093 7678",
+              "dial": "+639190937678",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://occidentalmindoro.gov.ph/pages/contact-us"
+            },
+            {
+              "display": "0916 163 4878",
+              "dial": "+639161634878",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://occidentalmindoro.gov.ph/pages/contact-us"
+            }
+          ]
+        },
+        {
+          "id": "prov-1705100000-medical",
+          "agency": "Occidental Mindoro Provincial Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0955 954 7177",
+              "dial": "+639559547177",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://occidentalmindoro.gov.ph/pages/contact-us"
+            },
+            {
+              "display": "0929 708 7427",
+              "dial": "+639297087427",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://occidentalmindoro.gov.ph/pages/contact-us"
+            }
+          ]
+        },
+        {
+          "id": "prov-1705100000-hospital",
+          "agency": "Occidental Mindoro Provincial Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0956 420 2343",
+              "dial": "+639564202343",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://occidentalmindoro.gov.ph/pages/contact-us"
+            }
+          ]
+        }
+      ]
     },
     "1705101000": {
       "psgc": "1705101000",

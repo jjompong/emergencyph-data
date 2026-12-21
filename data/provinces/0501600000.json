@@ -4,21 +4,70 @@
   "provinceName": "Camarines Norte",
   "regionPsgc": "0500000000",
   "regionName": "Region V (Bicol Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0501600000": {
       "psgc": "0501600000",
       "name": "Camarines Norte",
       "type": "province",
       "slug": "camarines-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0501600000-drrmo",
+          "agency": "Camarines Norte PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0998 561 5388",
+              "dial": "+639985615388",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://r5.emb.gov.ph/wp-content/uploads/2026/04/Notice-of-Public-Hearing-Vils-Pultry-Farm-Expansion-1_compressed.pdf#page=142"
+            },
+            {
+              "display": "0917 583 9147",
+              "dial": "+639175839147",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://r5.emb.gov.ph/wp-content/uploads/2026/04/Notice-of-Public-Hearing-Vils-Pultry-Farm-Expansion-1_compressed.pdf#page=142"
+            }
+          ]
+        }
+      ]
     },
     "0501601000": {
       "psgc": "0501601000",
       "name": "Basud",
       "type": "municipality",
       "slug": "basud--camarines-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0501601000-drrmo",
+          "agency": "Basud MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0995 131 0154",
+              "dial": "+639951310154",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://r5.emb.gov.ph/wp-content/uploads/2026/04/Notice-of-Public-Hearing-Vils-Pultry-Farm-Expansion-1_compressed.pdf#page=142"
+            }
+          ]
+        }
+      ]
     },
     "0501602000": {
       "psgc": "0501602000",

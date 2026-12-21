@@ -4,7 +4,7 @@
   "provinceName": "Davao de Oro",
   "regionPsgc": "1100000000",
   "regionName": "Region XI (Davao Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1108200000": {
       "psgc": "1108200000",
@@ -74,7 +74,73 @@
       "name": "Nabunturan",
       "type": "municipality",
       "slug": "nabunturan--davao-de-oro",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1108209000-drrmo",
+          "agency": "Nabunturan Emergency Response Team",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0946 246 1787",
+              "dial": "+639462461787",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://nabunturan.gov.ph/directory"
+            },
+            {
+              "display": "0917 130 3345",
+              "dial": "+639171303345",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://nabunturan.gov.ph/directory"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1108209000-fire",
+          "agency": "Nabunturan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0912 710 8980",
+              "dial": "+639127108980",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://nabunturan.gov.ph/directory"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1108209000-police",
+          "agency": "Nabunturan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0907 205 6499",
+              "dial": "+639072056499",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://nabunturan.gov.ph/directory"
+            }
+          ]
+        }
+      ]
     },
     "1108210000": {
       "psgc": "1108210000",

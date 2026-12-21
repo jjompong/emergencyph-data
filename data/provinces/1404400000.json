@@ -4,7 +4,7 @@
   "provinceName": "Mountain Province",
   "regionPsgc": "1400000000",
   "regionName": "Cordillera Administrative Region (CAR)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1404400000": {
       "psgc": "1404400000",
@@ -39,7 +39,62 @@
       "name": "Bontoc",
       "type": "municipality",
       "slug": "bontoc--mountain-province",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1404404000-police",
+          "agency": "Bontoc Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7835",
+              "dial": "+639985987835",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/bontoc-trails"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1404404000-fire",
+          "agency": "Bontoc Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0949 905 4568",
+              "dial": "+639499054568",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/bontoc-trails"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1404404000-drrmo",
+          "agency": "Bontoc Emergency Response Team",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0922 830 3587",
+              "dial": "+639228303587",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/bontoc-trails"
+            }
+          ]
+        }
+      ]
     },
     "1404405000": {
       "psgc": "1404405000",
@@ -74,7 +129,62 @@
       "name": "Sagada",
       "type": "municipality",
       "slug": "sagada--mountain-province",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1404409000-drrmo",
+          "agency": "Sagada Operations Center",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0967 301 2380",
+              "dial": "+639673012380",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/sagada-trails"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1404409000-medical",
+          "agency": "Sagada Municipal Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0926 033 4134",
+              "dial": "+639260334134",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/sagada-trails"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1404409000-police",
+          "agency": "Sagada Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7840",
+              "dial": "+639985987840",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/sagada-trails"
+            }
+          ]
+        }
+      ]
     },
     "1404410000": {
       "psgc": "1404410000",

@@ -95,7 +95,146 @@
       "name": "Malay",
       "type": "municipality",
       "slug": "malay--aklan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0600412000-drrmo",
+          "agency": "Malay MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(036) 288-7843",
+              "dial": "+63362887843",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/boracay-island"
+            },
+            {
+              "display": "0963 035 9648",
+              "dial": "+639630359648",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/boracay-island"
+            },
+            {
+              "display": "0919 851 4102",
+              "dial": "+639198514102",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/boracay-island"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0600412000-fire",
+          "agency": "Boracay Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(036) 288-4198",
+              "dial": "+63362884198",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/boracay-island"
+            },
+            {
+              "display": "0950 010 7215",
+              "dial": "+639500107215",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/boracay-island"
+            },
+            {
+              "display": "0930 849 3001",
+              "dial": "+639308493001",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/boracay-island"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0600412000-police",
+          "agency": "PNP Yapak, Boracay",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0938 867 6794",
+              "dial": "+639388676794",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/boracay-island"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0600412000-medical",
+          "agency": "Boracay Municipal Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(036) 288-5624",
+              "dial": "+63362885624",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/boracay-island"
+            },
+            {
+              "display": "0970 924 1930",
+              "dial": "+639709241930",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/boracay-island"
+            },
+            {
+              "display": "0927 027 7323",
+              "dial": "+639270277323",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/boracay-island"
+            }
+          ]
+        }
+      ]
     },
     "0600413000": {
       "psgc": "0600413000",

@@ -4,7 +4,7 @@
   "provinceName": "Batanes",
   "regionPsgc": "0200000000",
   "regionName": "Region II (Cagayan Valley)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0200900000": {
       "psgc": "0200900000",
@@ -18,7 +18,109 @@
       "name": "Basco",
       "type": "municipality",
       "slug": "basco--batanes",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0200901000-drrmo",
+          "agency": "Basco MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0960 271 4783",
+              "dial": "+639602714783",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/basco-lighthouse"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0200901000-police",
+          "agency": "Basco Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0919 000 9600",
+              "dial": "+639190009600",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/basco-lighthouse"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0200901000-fire",
+          "agency": "Basco Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0921 755 9956",
+              "dial": "+639217559956",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/basco-lighthouse"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0200901000-coast-guard",
+          "agency": "Basco Coast Guard",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0939 976 9263",
+              "dial": "+639399769263",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/basco-lighthouse"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0200901000-medical",
+          "agency": "Basco Municipal Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0954 179 3992",
+              "dial": "+639541793992",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/basco-lighthouse"
+            },
+            {
+              "display": "0962 450 1069",
+              "dial": "+639624501069",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/basco-lighthouse"
+            }
+          ]
+        }
+      ]
     },
     "0200902000": {
       "psgc": "0200902000",

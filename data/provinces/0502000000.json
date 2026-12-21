@@ -11,7 +11,26 @@
       "name": "Catanduanes",
       "type": "province",
       "slug": "catanduanes",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0502000000-drrmo",
+          "agency": "Catanduanes PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0912 670 7777",
+              "dial": "+639126707777",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://virac-catanduanes.gov.ph/transparency/directory/"
+            }
+          ]
+        }
+      ]
     },
     "0502001000": {
       "psgc": "0502001000",
@@ -350,7 +369,91 @@
       "name": "Virac",
       "type": "municipality",
       "slug": "virac--catanduanes",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0502011000-drrmo",
+          "agency": "Virac MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0921 425 6862",
+              "dial": "+639214256862",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://virac-catanduanes.gov.ph/transparency/directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502011000-police",
+          "agency": "Virac Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0915 973 6597",
+              "dial": "+639159736597",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://virac-catanduanes.gov.ph/transparency/directory/"
+            },
+            {
+              "display": "0918 324 2541",
+              "dial": "+639183242541",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://virac-catanduanes.gov.ph/transparency/directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502011000-fire",
+          "agency": "Virac Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0961 178 4598",
+              "dial": "+639611784598",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://virac-catanduanes.gov.ph/transparency/directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0502011000-coast-guard",
+          "agency": "Virac Coast Guard",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0929 686 4105",
+              "dial": "+639296864105",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://virac-catanduanes.gov.ph/transparency/directory/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

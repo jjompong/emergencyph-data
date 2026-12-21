@@ -11,7 +11,37 @@
       "name": "Oriental Mindoro",
       "type": "province",
       "slug": "oriental-mindoro",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1705200000-drrmo",
+          "agency": "Oriental Mindoro PDRRMO Operations and Warning Division",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0948 146 0382",
+              "dial": "+639481460382",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://ormindoro.gov.ph/2026/11/03/pdrrmo-nagsagawa-ng-operations-briefing-para-sa-oplan-undas-2026/"
+            },
+            {
+              "display": "0920 951 3690",
+              "dial": "+639209513690",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://ormindoro.gov.ph/2026/11/03/pdrrmo-nagsagawa-ng-operations-briefing-para-sa-oplan-undas-2026/"
+            }
+          ]
+        }
+      ]
     },
     "1705201000": {
       "psgc": "1705201000",

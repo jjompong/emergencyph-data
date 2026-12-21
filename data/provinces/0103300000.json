@@ -4,7 +4,7 @@
   "provinceName": "La Union",
   "regionPsgc": "0100000000",
   "regionName": "Region I (Ilocos Region)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "0103300000": {
       "psgc": "0103300000",
@@ -18,7 +18,80 @@
       "name": "Agoo",
       "type": "municipality",
       "slug": "agoo--la-union",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0103301000-drrmo",
+          "agency": "Agoo MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0995 054 5741",
+              "dial": "+639950545741",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/eagle-of-the-north"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103301000-police",
+          "agency": "Agoo Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0915 857 4117",
+              "dial": "+639158574117",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/eagle-of-the-north"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103301000-fire",
+          "agency": "Agoo Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 183 9711",
+              "dial": "+639171839711",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/eagle-of-the-north"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103301000-medical",
+          "agency": "Agoo Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0905 235 8713",
+              "dial": "+639052358713",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/eagle-of-the-north"
+            }
+          ]
+        }
+      ]
     },
     "0103302000": {
       "psgc": "0103302000",
@@ -67,14 +140,142 @@
       "name": "Burgos",
       "type": "municipality",
       "slug": "burgos--la-union",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0103308000-drrmo",
+          "agency": "Burgos MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0981 013 5036",
+              "dial": "+639810135036",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://burgoslaunion.gov.ph/index.php/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103308000-police",
+          "agency": "Burgos Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5161",
+              "dial": "+639985985161",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://burgoslaunion.gov.ph/index.php/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0103309000": {
       "psgc": "0103309000",
       "name": "Caba",
       "type": "municipality",
       "slug": "caba--la-union",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0103309000-drrmo",
+          "agency": "Caba MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0915 247 3936",
+              "dial": "+639152473936",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://caba.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103309000-fire",
+          "agency": "Caba Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 840 5664",
+              "dial": "+639178405664",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://caba.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103309000-medical",
+          "agency": "Caba Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0928 744 5593",
+              "dial": "+639287445593",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://caba.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103309000-police",
+          "agency": "Caba Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 127 1706",
+              "dial": "+639171271706",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://caba.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103309000-coast-guard",
+          "agency": "Caba Coast Guard",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0916 488 3414",
+              "dial": "+639164883414",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://caba.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0103310000": {
       "psgc": "0103310000",
@@ -116,14 +317,168 @@
       "name": "San Gabriel",
       "type": "municipality",
       "slug": "san-gabriel--la-union",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0103315000-drrmo",
+          "agency": "San Gabriel MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0956 651 5953",
+              "dial": "+639566515953",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sangabriellaunion.gov.ph/office-directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103315000-police",
+          "agency": "San Gabriel Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0912 541 1401",
+              "dial": "+639125411401",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sangabriellaunion.gov.ph/office-directory/"
+            },
+            {
+              "display": "(072) 682-0743",
+              "dial": "+63726820743",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sangabriellaunion.gov.ph/office-directory/"
+            },
+            {
+              "display": "0916 642 8592",
+              "dial": "+639166428592",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sangabriellaunion.gov.ph/office-directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103315000-medical",
+          "agency": "San Gabriel Ambulance",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0921 366 6217",
+              "dial": "+639213666217",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sangabriellaunion.gov.ph/office-directory/"
+            },
+            {
+              "display": "0926 068 5004",
+              "dial": "+639260685004",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sangabriellaunion.gov.ph/office-directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103315000-fire",
+          "agency": "San Gabriel Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(072) 682-0019",
+              "dial": "+63726820019",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sangabriellaunion.gov.ph/office-directory/"
+            },
+            {
+              "display": "0917 185 2711",
+              "dial": "+639171852711",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sangabriellaunion.gov.ph/office-directory/"
+            }
+          ]
+        }
+      ]
     },
     "0103316000": {
       "psgc": "0103316000",
       "name": "San Juan",
       "type": "municipality",
       "slug": "san-juan--la-union",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0103316000-drrmo",
+          "agency": "San Juan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0905 513 2488",
+              "dial": "+639055132488",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/san-juan-municipal-hall"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103316000-fire",
+          "agency": "San Juan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 185 3711",
+              "dial": "+639171853711",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/san-juan-municipal-hall"
+            }
+          ]
+        }
+      ]
     },
     "0103317000": {
       "psgc": "0103317000",

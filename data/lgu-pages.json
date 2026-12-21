@@ -416,5 +416,21 @@
       "evidence_url": "https://tagkawayan.gov.ph/contact-us-2/",
       "checked_at": "2026-12-22"
     }
+  ],
+  "0504112000": [
+    {
+      "agency": "Municipality of Milagros",
+      "page_url": "https://www.facebook.com/milagrostoday",
+      "evidence_url": "https://milagrosmasbate.gov.ph/company/",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "1705200000": [
+    {
+      "agency": "Oriental Mindoro Provincial Information Office",
+      "page_url": "https://www.facebook.com/orminpio",
+      "evidence_url": "https://ormindoro.gov.ph/2026/11/03/pdrrmo-nagsagawa-ng-operations-briefing-para-sa-oplan-undas-2026/",
+      "checked_at": "2026-12-22"
+    }
   ]
 }

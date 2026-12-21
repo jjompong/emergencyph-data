@@ -4,14 +4,34 @@
   "provinceName": "Maguindanao del Sur",
   "regionPsgc": "1900000000",
   "regionName": "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1908800000": {
       "psgc": "1908800000",
       "name": "Maguindanao del Sur",
       "type": "province",
       "slug": "maguindanao-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1908800000-drrmo",
+          "agency": "Maguindanao del Sur PDRRMO Office",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0955 638 6684",
+              "dial": "+639556386684",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://maguindanaodelsur.gov.ph/gov/images/quicklinks/citizens_charter.pdf#page=125",
+              "notes": "Provincial office contact. Emergency dispatch and hours unconfirmed."
+            }
+          ]
+        }
+      ]
     },
     "1908801000": {
       "psgc": "1908801000",

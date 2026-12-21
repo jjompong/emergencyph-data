@@ -4,14 +4,44 @@
   "provinceName": "South Cotabato",
   "regionPsgc": "1200000000",
   "regionName": "Region XII (SOCCSKSARGEN)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "1206300000": {
       "psgc": "1206300000",
       "name": "South Cotabato",
       "type": "province",
       "slug": "south-cotabato",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1206300000-drrmo",
+          "agency": "South Cotabato PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0927 542 6430",
+              "dial": "+639275426430",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://southcotabato.gov.ph/pdrrmo-south-cotabato-delivers-immediate-relief-to-fire-affected-workers-in-lake-sebu/"
+            },
+            {
+              "display": "0969 191 5810",
+              "dial": "+639691915810",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://southcotabato.gov.ph/pdrrmo-south-cotabato-delivers-immediate-relief-to-fire-affected-workers-in-lake-sebu/"
+            }
+          ]
+        }
+      ]
     },
     "1206302000": {
       "psgc": "1206302000",
