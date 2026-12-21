@@ -8,7 +8,7 @@ import { buildShards } from "../scripts/build-shards.mjs";
 import { validateDataset } from "../scripts/validate.mjs";
 
 test("repository dataset passes full validation with zero errors", () => {
-  const res = validateDataset({ referenceDate: "2026-12-11" });
+  const res = validateDataset();
   assert.deepEqual(res.errors, []);
   assert.equal(res.totalLocations, 1724);
   assert.equal(res.shardCount, 83);

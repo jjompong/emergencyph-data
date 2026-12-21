@@ -4,14 +4,33 @@
   "provinceName": "Lanao del Sur",
   "regionPsgc": "1900000000",
   "regionName": "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-20",
   "locations": {
     "1903600000": {
       "psgc": "1903600000",
       "name": "Lanao del Sur",
       "type": "province",
       "slug": "lanao-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1903600000-fire",
+          "agency": "BFP – Office of the Provincial Fire Marshal, Lanao del Sur",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0919 641 2597",
+              "dial": "+639196412597",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://mirror.pia.gov.ph/press-releases/2023/10/01/barmm-citizens-reminded-to-observe-fire-safety-after-series-of-blaze-incidents"
+            }
+          ]
+        }
+      ]
     },
     "1903601000": {
       "psgc": "1903601000",

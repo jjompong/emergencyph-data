@@ -4,14 +4,44 @@
   "provinceName": "Zamboanga del Sur",
   "regionPsgc": "0900000000",
   "regionName": "Region IX (Zamboanga Peninsula)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-20",
   "locations": {
     "0907300000": {
       "psgc": "0907300000",
       "name": "Zamboanga del Sur",
       "type": "province",
       "slug": "zamboanga-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0907300000-drrmo",
+          "agency": "Zamboanga del Sur PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(062) 214-1888",
+              "dial": "+63622141888",
+              "type": "landline",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://www.zamboangadelsur.gov.ph/"
+            },
+            {
+              "display": "0917 710 9111",
+              "dial": "+639177109111",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://www.zamboangadelsur.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0907302000": {
       "psgc": "0907302000",
@@ -102,7 +132,84 @@
       "name": "Molave",
       "type": "municipality",
       "slug": "molave--zamboanga-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0907319000-drrmo",
+          "agency": "Molave MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0963 114 9697",
+              "dial": "+639631149697",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://www.molave.gov.ph/emergency-hotlines/"
+            },
+            {
+              "display": "0975 492 7650",
+              "dial": "+639754927650",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://www.molave.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0907319000-fire",
+          "agency": "Molave Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0908 712 8058",
+              "dial": "+639087128058",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://www.molave.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0907319000-police",
+          "agency": "Molave Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6821",
+              "dial": "+639985986821",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://www.molave.gov.ph/emergency-hotlines/"
+            },
+            {
+              "display": "0908 712 8060",
+              "dial": "+639087128060",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://www.molave.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0907322000": {
       "psgc": "0907322000",

@@ -4,238 +4,1102 @@
   "provinceName": "Nueva Ecija",
   "regionPsgc": "0300000000",
   "regionName": "Region III (Central Luzon)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-20",
   "locations": {
     "0304900000": {
       "psgc": "0304900000",
       "name": "Nueva Ecija",
       "type": "province",
       "slug": "nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0304900000-fire",
+          "agency": "Nueva Ecija Office of the Provincial Fire Marshal",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0943 700 3134",
+              "dial": "+639437003134",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 803-4627",
+              "dial": "+63448034627",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304901000": {
       "psgc": "0304901000",
       "name": "Aliaga",
       "type": "municipality",
       "slug": "aliaga--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304901000-fire",
+          "agency": "Aliaga Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0923 482 8019",
+              "dial": "+639234828019",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 958-0114",
+              "dial": "+63449580114",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304902000": {
       "psgc": "0304902000",
       "name": "Bongabon",
       "type": "municipality",
       "slug": "bongabon--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304902000-fire",
+          "agency": "Bongabon Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0948 589 3392",
+              "dial": "+639485893392",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304903000": {
       "psgc": "0304903000",
       "name": "City of Cabanatuan",
       "type": "city",
       "slug": "city-of-cabanatuan--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304903000-fire",
+          "agency": "Cabanatuan City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0943 303 4279",
+              "dial": "+639433034279",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 958-3701",
+              "dial": "+63449583701",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304904000": {
       "psgc": "0304904000",
       "name": "Cabiao",
       "type": "municipality",
       "slug": "cabiao--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304904000-fire",
+          "agency": "Cabiao Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0933 855 5114",
+              "dial": "+639338555114",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304905000": {
       "psgc": "0304905000",
       "name": "Carranglan",
       "type": "municipality",
       "slug": "carranglan--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304905000-fire",
+          "agency": "Carranglan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0933 645 4155",
+              "dial": "+639336454155",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304906000": {
       "psgc": "0304906000",
       "name": "Cuyapo",
       "type": "municipality",
       "slug": "cuyapo--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304906000-fire",
+          "agency": "Cuyapo Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0922 236 6719",
+              "dial": "+639222366719",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304907000": {
       "psgc": "0304907000",
       "name": "Gabaldon",
       "type": "municipality",
       "slug": "gabaldon--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304907000-fire",
+          "agency": "Gabaldon Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0942 715 2383",
+              "dial": "+639427152383",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304908000": {
       "psgc": "0304908000",
       "name": "City of Gapan",
       "type": "city",
       "slug": "city-of-gapan--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304908000-fire",
+          "agency": "Gapan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0933 111 3640",
+              "dial": "+639331113640",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304909000": {
       "psgc": "0304909000",
       "name": "General Mamerto Natividad",
       "type": "municipality",
       "slug": "general-mamerto-natividad--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304909000-fire",
+          "agency": "Gen. Natividad Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0932 500 7911",
+              "dial": "+639325007911",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0304909000-drrmo",
+          "agency": "General Mamerto Natividad MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 700 1664",
+              "dial": "+639177001664",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://elgu-general-mamerto-natividad-nueva-ecija-news.e.gov.ph/contactus"
+            }
+          ]
+        }
+      ]
     },
     "0304910000": {
       "psgc": "0304910000",
       "name": "General Tinio",
       "type": "municipality",
       "slug": "general-tinio--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304910000-fire",
+          "agency": "Gen Tinio Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0942 290 4498",
+              "dial": "+639422904498",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 611-0884",
+              "dial": "+63446110884",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304911000": {
       "psgc": "0304911000",
       "name": "Guimba",
       "type": "municipality",
       "slug": "guimba--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304911000-fire",
+          "agency": "Guimba Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0942 554 4980",
+              "dial": "+639425544980",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304912000": {
       "psgc": "0304912000",
       "name": "Jaen",
       "type": "municipality",
       "slug": "jaen--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304912000-fire",
+          "agency": "Jaen Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0923 530 4800",
+              "dial": "+639235304800",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304913000": {
       "psgc": "0304913000",
       "name": "Laur",
       "type": "municipality",
       "slug": "laur--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304913000-fire",
+          "agency": "Laur Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0942 551 6197",
+              "dial": "+639425516197",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "0945 524 8207",
+              "dial": "+639455248207",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304914000": {
       "psgc": "0304914000",
       "name": "Licab",
       "type": "municipality",
       "slug": "licab--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304914000-fire",
+          "agency": "Licab Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0942 455 4940",
+              "dial": "+639424554940",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304915000": {
       "psgc": "0304915000",
       "name": "Llanera",
       "type": "municipality",
       "slug": "llanera--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304915000-fire",
+          "agency": "Llanera Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0922 364 0030",
+              "dial": "+639223640030",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304916000": {
       "psgc": "0304916000",
       "name": "Lupao",
       "type": "municipality",
       "slug": "lupao--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304916000-fire",
+          "agency": "Lupao Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0943 560 8116",
+              "dial": "+639435608116",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304917000": {
       "psgc": "0304917000",
       "name": "Science City of Muñoz",
       "type": "city",
       "slug": "science-city-of-munoz--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304917000-fire",
+          "agency": "Science City of Muñoz Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0922 735 9848",
+              "dial": "+639227359848",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 456-5893",
+              "dial": "+63444565893",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304918000": {
       "psgc": "0304918000",
       "name": "Nampicuan",
       "type": "municipality",
       "slug": "nampicuan--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304918000-fire",
+          "agency": "Nampicuan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0967 639 0490",
+              "dial": "+639676390490",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304919000": {
       "psgc": "0304919000",
       "name": "City of Palayan",
       "type": "city",
       "slug": "city-of-palayan--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304919000-fire",
+          "agency": "Palayan City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0943 066 9962",
+              "dial": "+639430669962",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 330-8629",
+              "dial": "+63443308629",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0304919000-drrmo",
+          "agency": "Palayan City CDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0920 574 1581",
+              "dial": "+639205741581",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://cityofpalayan.gov.ph/"
+            },
+            {
+              "display": "0966 910 9674",
+              "dial": "+639669109674",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://cityofpalayan.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0304920000": {
       "psgc": "0304920000",
       "name": "Pantabangan",
       "type": "municipality",
       "slug": "pantabangan--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304920000-fire",
+          "agency": "Pantabangan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0922 750 3246",
+              "dial": "+639227503246",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304921000": {
       "psgc": "0304921000",
       "name": "Peñaranda",
       "type": "municipality",
       "slug": "penaranda--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304921000-fire",
+          "agency": "Peñaranda Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0923 281 7733",
+              "dial": "+639232817733",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304922000": {
       "psgc": "0304922000",
       "name": "Quezon",
       "type": "municipality",
       "slug": "quezon--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304922000-fire",
+          "agency": "Quezon Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0933 483 3560",
+              "dial": "+639334833560",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304923000": {
       "psgc": "0304923000",
       "name": "Rizal",
       "type": "municipality",
       "slug": "rizal--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304923000-fire",
+          "agency": "Rizal Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0932 606 5772",
+              "dial": "+639326065772",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 958-0850",
+              "dial": "+63449580850",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304924000": {
       "psgc": "0304924000",
       "name": "San Antonio",
       "type": "municipality",
       "slug": "san-antonio--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304924000-fire",
+          "agency": "San Antonio Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0932 739 2791",
+              "dial": "+639327392791",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304925000": {
       "psgc": "0304925000",
       "name": "San Isidro",
       "type": "municipality",
       "slug": "san-isidro--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304925000-fire",
+          "agency": "San Isidro Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0922 432 6371",
+              "dial": "+639224326371",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 940-5419",
+              "dial": "+63449405419",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304926000": {
       "psgc": "0304926000",
       "name": "San Jose City",
       "type": "city",
       "slug": "san-jose-city--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304926000-fire",
+          "agency": "San Jose City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0925 453 0777",
+              "dial": "+639254530777",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 940-5258",
+              "dial": "+63449405258",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0304926000-drrmo",
+          "agency": "San Jose City Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0915 168 9878",
+              "dial": "+639151689878",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://sjc.gov.ph/public/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0304926000-police",
+          "agency": "San Jose City Police",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "(044) 604-7954",
+              "dial": "+63446047954",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://sjc.gov.ph/public/"
+            },
+            {
+              "display": "0998 598 5421",
+              "dial": "+639985985421",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://sjc.gov.ph/public/"
+            }
+          ]
+        }
+      ]
     },
     "0304927000": {
       "psgc": "0304927000",
       "name": "San Leonardo",
       "type": "municipality",
       "slug": "san-leonardo--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304927000-fire",
+          "agency": "San Leonardo Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0922 358 8737",
+              "dial": "+639223588737",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304928000": {
       "psgc": "0304928000",
       "name": "Santa Rosa",
       "type": "municipality",
       "slug": "santa-rosa--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304928000-fire",
+          "agency": "Sta Rosa Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0943 595 7710",
+              "dial": "+639435957710",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 940-2779",
+              "dial": "+63449402779",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304929000": {
       "psgc": "0304929000",
       "name": "Santo Domingo",
       "type": "municipality",
       "slug": "santo-domingo--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304929000-fire",
+          "agency": "Sto Domingo Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0923 163 3087",
+              "dial": "+639231633087",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 960-3396",
+              "dial": "+63449603396",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304930000": {
       "psgc": "0304930000",
       "name": "Talavera",
       "type": "municipality",
       "slug": "talavera--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304930000-fire",
+          "agency": "Talavera Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0932 467 5515",
+              "dial": "+639324675515",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304931000": {
       "psgc": "0304931000",
       "name": "Talugtug",
       "type": "municipality",
       "slug": "talugtug--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304931000-fire",
+          "agency": "Talugtug Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0943 302 0684",
+              "dial": "+639433020684",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0304932000": {
       "psgc": "0304932000",
       "name": "Zaragoza",
       "type": "municipality",
       "slug": "zaragoza--nueva-ecija",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0304932000-fire",
+          "agency": "Zaragoza Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0942 465 6259",
+              "dial": "+639424656259",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            },
+            {
+              "display": "(044) 330-8792",
+              "dial": "+63443308792",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://region3.bfp.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

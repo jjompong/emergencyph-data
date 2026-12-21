@@ -4,14 +4,69 @@
   "provinceName": "Ilocos Sur",
   "regionPsgc": "0100000000",
   "regionName": "Region I (Ilocos Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-20",
   "locations": {
     "0102900000": {
       "psgc": "0102900000",
       "name": "Ilocos Sur",
       "type": "province",
       "slug": "ilocos-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0102900000-drrmo",
+          "agency": "Ilocos Sur PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0995 955 0101",
+              "dial": "+639959550101",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://pia.gov.ph/features/ilocos-sur-pdrrmo-issues-guidelines-for-cyclone-readiness/"
+            }
+          ]
+        },
+        {
+          "id": "prov-0102900000-police",
+          "agency": "Ilocos Sur Police Provincial Office",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0967 210 3955",
+              "dial": "+639672103955",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://pia.gov.ph/features/ilocos-sur-pdrrmo-issues-guidelines-for-cyclone-readiness/"
+            }
+          ]
+        },
+        {
+          "id": "prov-0102900000-coast-guard",
+          "agency": "Philippine Coast Guard – Ilocos Sur",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0966 859 0756",
+              "dial": "+639668590756",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://pia.gov.ph/features/ilocos-sur-pdrrmo-issues-guidelines-for-cyclone-readiness/"
+            }
+          ]
+        }
+      ]
     },
     "0102901000": {
       "psgc": "0102901000",
@@ -102,7 +157,26 @@
       "name": "Nagbukel",
       "type": "municipality",
       "slug": "nagbukel--ilocos-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102913000-drrmo",
+          "agency": "Nagbukel MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 505 7366",
+              "dial": "+639175057366",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://nagbukel.gov.ph/emergency-information/"
+            }
+          ]
+        }
+      ]
     },
     "0102914000": {
       "psgc": "0102914000",
@@ -249,7 +323,55 @@
       "name": "City of Vigan",
       "type": "city",
       "slug": "city-of-vigan--ilocos-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102934000-drrmo",
+          "agency": "Vigan City DRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 113 1082",
+              "dial": "+639171131082",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/ilocos-sur-provincial-capitol"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102934000-police",
+          "agency": "Vigan City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 860 7316",
+              "dial": "+639178607316",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/ilocos-sur-provincial-capitol"
+            },
+            {
+              "display": "0998 967 2940",
+              "dial": "+639989672940",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/ilocos-sur-provincial-capitol"
+            }
+          ]
+        }
+      ]
     }
   }
 }

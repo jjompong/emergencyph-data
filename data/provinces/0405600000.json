@@ -4,168 +4,627 @@
   "provinceName": "Quezon",
   "regionPsgc": "0400000000",
   "regionName": "Region IV-A (CALABARZON)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-20",
   "locations": {
     "0405600000": {
       "psgc": "0405600000",
       "name": "Quezon",
       "type": "province",
       "slug": "quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0405600000-drrmo",
+          "agency": "Quezon Provincial DRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0946 274 8706",
+              "dial": "+639462748706",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            },
+            {
+              "display": "(042) 710-3933",
+              "dial": "+63427103933",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405601000": {
       "psgc": "0405601000",
       "name": "Agdangan",
       "type": "municipality",
       "slug": "agdangan--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405601000-drrmo",
+          "agency": "Agdangan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0963 643 0045",
+              "dial": "+639636430045",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405602000": {
       "psgc": "0405602000",
       "name": "Alabat",
       "type": "municipality",
       "slug": "alabat--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405602000-drrmo",
+          "agency": "Alabat MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0951 741 8429",
+              "dial": "+639517418429",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405603000": {
       "psgc": "0405603000",
       "name": "Atimonan",
       "type": "municipality",
       "slug": "atimonan--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405603000-drrmo",
+          "agency": "Atimonan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0908 983 2111",
+              "dial": "+639089832111",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405605000": {
       "psgc": "0405605000",
       "name": "Buenavista",
       "type": "municipality",
       "slug": "buenavista--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405605000-drrmo",
+          "agency": "Buenavista MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0999 100 5869",
+              "dial": "+639991005869",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://elgu-buenavista-quezon-news.e.gov.ph/MDRRM"
+            }
+          ]
+        }
+      ]
     },
     "0405606000": {
       "psgc": "0405606000",
       "name": "Burdeos",
       "type": "municipality",
       "slug": "burdeos--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405606000-drrmo",
+          "agency": "Burdeos MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0968 879 1936",
+              "dial": "+639688791936",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405607000": {
       "psgc": "0405607000",
       "name": "Calauag",
       "type": "municipality",
       "slug": "calauag--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405607000-drrmo",
+          "agency": "Calauag MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0938 360 6838",
+              "dial": "+639383606838",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405608000": {
       "psgc": "0405608000",
       "name": "Candelaria",
       "type": "municipality",
       "slug": "candelaria--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405608000-drrmo",
+          "agency": "Candelaria MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0920 209 7070",
+              "dial": "+639202097070",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405610000": {
       "psgc": "0405610000",
       "name": "Catanauan",
       "type": "municipality",
       "slug": "catanauan--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405610000-drrmo",
+          "agency": "Catanauan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0964 955 7902",
+              "dial": "+639649557902",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405615000": {
       "psgc": "0405615000",
       "name": "Dolores",
       "type": "municipality",
       "slug": "dolores--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405615000-drrmo",
+          "agency": "Dolores MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0919 807 8999",
+              "dial": "+639198078999",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405616000": {
       "psgc": "0405616000",
       "name": "General Luna",
       "type": "municipality",
       "slug": "general-luna--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405616000-drrmo",
+          "agency": "General Luna MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0912 271 1874",
+              "dial": "+639122711874",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405617000": {
       "psgc": "0405617000",
       "name": "General Nakar",
       "type": "municipality",
       "slug": "general-nakar--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405617000-drrmo",
+          "agency": "General Nakar MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0938 668 1883",
+              "dial": "+639386681883",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405618000": {
       "psgc": "0405618000",
       "name": "Guinayangan",
       "type": "municipality",
       "slug": "guinayangan--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405618000-drrmo",
+          "agency": "Guinayangan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0981 167 3185",
+              "dial": "+639811673185",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405619000": {
       "psgc": "0405619000",
       "name": "Gumaca",
       "type": "municipality",
       "slug": "gumaca--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405619000-drrmo",
+          "agency": "Gumaca MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0946 333 3911",
+              "dial": "+639463333911",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405620000": {
       "psgc": "0405620000",
       "name": "Infanta",
       "type": "municipality",
       "slug": "infanta--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405620000-drrmo",
+          "agency": "Infanta MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0918 395 3839",
+              "dial": "+639183953839",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405621000": {
       "psgc": "0405621000",
       "name": "Jomalig",
       "type": "municipality",
       "slug": "jomalig--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405621000-drrmo",
+          "agency": "Jomalig MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0956 842 0357",
+              "dial": "+639568420357",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405622000": {
       "psgc": "0405622000",
       "name": "Lopez",
       "type": "municipality",
       "slug": "lopez--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405622000-drrmo",
+          "agency": "Lopez MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0909 341 0636",
+              "dial": "+639093410636",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405623000": {
       "psgc": "0405623000",
       "name": "Lucban",
       "type": "municipality",
       "slug": "lucban--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405623000-drrmo",
+          "agency": "Lucban MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 520 4211",
+              "dial": "+639175204211",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405625000": {
       "psgc": "0405625000",
       "name": "Macalelon",
       "type": "municipality",
       "slug": "macalelon--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405625000-drrmo",
+          "agency": "Macalelon MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0961 055 2988",
+              "dial": "+639610552988",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405627000": {
       "psgc": "0405627000",
       "name": "Mauban",
       "type": "municipality",
       "slug": "mauban--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405627000-drrmo",
+          "agency": "Mauban MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0939 916 6123",
+              "dial": "+639399166123",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405628000": {
       "psgc": "0405628000",
       "name": "Mulanay",
       "type": "municipality",
       "slug": "mulanay--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405628000-drrmo",
+          "agency": "Mulanay MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0946 699 9998",
+              "dial": "+639466999998",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://mulanay.gov.ph/contactus/"
+            },
+            {
+              "display": "(042) 797-4667",
+              "dial": "+63427974667",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://mulanay.gov.ph/contactus/"
+            }
+          ]
+        }
+      ]
     },
     "0405629000": {
       "psgc": "0405629000",
       "name": "Padre Burgos",
       "type": "municipality",
       "slug": "padre-burgos--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405629000-drrmo",
+          "agency": "Padre Burgos MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0981 733 9500",
+              "dial": "+639817339500",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405630000": {
       "psgc": "0405630000",
       "name": "Pagbilao",
       "type": "municipality",
       "slug": "pagbilao--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405630000-drrmo",
+          "agency": "Pagbilao MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0918 624 4564",
+              "dial": "+639186244564",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405631000": {
       "psgc": "0405631000",
@@ -186,105 +645,390 @@
       "name": "Perez",
       "type": "municipality",
       "slug": "perez--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405633000-drrmo",
+          "agency": "Perez MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0949 872 6602",
+              "dial": "+639498726602",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405634000": {
       "psgc": "0405634000",
       "name": "Pitogo",
       "type": "municipality",
       "slug": "pitogo--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405634000-drrmo",
+          "agency": "Pitogo MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0920 653 2981",
+              "dial": "+639206532981",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405635000": {
       "psgc": "0405635000",
       "name": "Plaridel",
       "type": "municipality",
       "slug": "plaridel--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405635000-drrmo",
+          "agency": "Plaridel MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 100 6405",
+              "dial": "+639171006405",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405636000": {
       "psgc": "0405636000",
       "name": "Polillo",
       "type": "municipality",
       "slug": "polillo--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405636000-drrmo",
+          "agency": "Polillo MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0998 996 6909",
+              "dial": "+639989966909",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405637000": {
       "psgc": "0405637000",
       "name": "Quezon",
       "type": "municipality",
       "slug": "quezon--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405637000-drrmo",
+          "agency": "Quezon MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0921 955 2549",
+              "dial": "+639219552549",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405638000": {
       "psgc": "0405638000",
       "name": "Real",
       "type": "municipality",
       "slug": "real--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405638000-drrmo",
+          "agency": "Real MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0999 929 4247",
+              "dial": "+639999294247",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405639000": {
       "psgc": "0405639000",
       "name": "Sampaloc",
       "type": "municipality",
       "slug": "sampaloc--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405639000-drrmo",
+          "agency": "Sampaloc MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0956 318 3707",
+              "dial": "+639563183707",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405640000": {
       "psgc": "0405640000",
       "name": "San Andres",
       "type": "municipality",
       "slug": "san-andres--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405640000-drrmo",
+          "agency": "San Andres MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0946 234 2814",
+              "dial": "+639462342814",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405641000": {
       "psgc": "0405641000",
       "name": "San Antonio",
       "type": "municipality",
       "slug": "san-antonio--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405641000-drrmo",
+          "agency": "San Antonio MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0921 222 2304",
+              "dial": "+639212222304",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405642000": {
       "psgc": "0405642000",
       "name": "San Francisco",
       "type": "municipality",
       "slug": "san-francisco--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405642000-drrmo",
+          "agency": "San Francisco MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0962 508 7889",
+              "dial": "+639625087889",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405644000": {
       "psgc": "0405644000",
       "name": "San Narciso",
       "type": "municipality",
       "slug": "san-narciso--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405644000-drrmo",
+          "agency": "San Narciso MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0926 325 6879",
+              "dial": "+639263256879",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405645000": {
       "psgc": "0405645000",
       "name": "Sariaya",
       "type": "municipality",
       "slug": "sariaya--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405645000-drrmo",
+          "agency": "Sariaya MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0919 911 2792",
+              "dial": "+639199112792",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405646000": {
       "psgc": "0405646000",
       "name": "Tagkawayan",
       "type": "municipality",
       "slug": "tagkawayan--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405646000-drrmo",
+          "agency": "Tagkawayan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0949 794 2387",
+              "dial": "+639497942387",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405647000": {
       "psgc": "0405647000",
       "name": "City of Tayabas",
       "type": "city",
       "slug": "city-of-tayabas--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405647000-drrmo",
+          "agency": "Tayabas City DRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 839 8434",
+              "dial": "+639178398434",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405648000": {
       "psgc": "0405648000",
       "name": "Tiaong",
       "type": "municipality",
       "slug": "tiaong--quezon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405648000-drrmo",
+          "agency": "Tiaong MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0912 222 6895",
+              "dial": "+639122226895",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0405649000": {
       "psgc": "0405649000",
@@ -299,7 +1043,26 @@
       "type": "huc",
       "slug": "city-of-lucena--quezon",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0431200000-drrmo",
+          "agency": "Lucena City DRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0970 128 5078",
+              "dial": "+639701285078",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

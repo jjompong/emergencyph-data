@@ -4,7 +4,7 @@
   "provinceName": "Zamboanga del Norte",
   "regionPsgc": "0900000000",
   "regionName": "Region IX (Zamboanga Peninsula)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-20",
   "locations": {
     "0907200000": {
       "psgc": "0907200000",
@@ -25,7 +25,27 @@
       "name": "City of Dipolog",
       "type": "city",
       "slug": "city-of-dipolog--zamboanga-del-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0907202000-medical",
+          "agency": "Red Cross Blood Station – Dipolog",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0996 724 7074",
+              "dial": "+639967247074",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://redcross.org.ph/give-blood/"
+            }
+          ],
+          "coverage_note": "Blood services at the Philippine Red Cross station in Dipolog City."
+        }
+      ]
     },
     "0907203000": {
       "psgc": "0907203000",

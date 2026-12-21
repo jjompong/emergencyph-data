@@ -4,14 +4,44 @@
   "provinceName": "Bohol",
   "regionPsgc": "0700000000",
   "regionName": "Region VII (Central Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-20",
   "locations": {
     "0701200000": {
       "psgc": "0701200000",
       "name": "Bohol",
       "type": "province",
       "slug": "bohol",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0701200000-drrmo",
+          "agency": "Bohol TaRSIER Emergency Response",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0949 795 5530",
+              "dial": "+639497955530",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://talibon.gov.ph/pahibalo-gikan-sa-talibon-mdrrmoas-of-500-am-pagasa-weather-updatetropical-storm-basyang/"
+            },
+            {
+              "display": "0917 510 1490",
+              "dial": "+639175101490",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://talibon.gov.ph/pahibalo-gikan-sa-talibon-mdrrmoas-of-500-am-pagasa-weather-updatetropical-storm-basyang/"
+            }
+          ]
+        }
+      ]
     },
     "0701201000": {
       "psgc": "0701201000",
@@ -186,7 +216,26 @@
       "name": "Jagna",
       "type": "municipality",
       "slug": "jagna--bohol",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0701225000-drrmo",
+          "agency": "Jagna Emergency Response Unit (JEMRU)",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0946 723 0313",
+              "dial": "+639467230313",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://www.jagna.gov.ph/services/mdrrmo"
+            }
+          ]
+        }
+      ]
     },
     "0701226000": {
       "psgc": "0701226000",
@@ -312,7 +361,26 @@
       "name": "Talibon",
       "type": "municipality",
       "slug": "talibon--bohol",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0701243000-drrmo",
+          "agency": "Talibon MDRRMO (TESaRU)",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0910 503 5390",
+              "dial": "+639105035390",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-20",
+              "source_url": "https://talibon.gov.ph/pahibalo-gikan-sa-talibon-mdrrmoas-of-500-am-pagasa-weather-updatetropical-storm-basyang/"
+            }
+          ]
+        }
+      ]
     },
     "0701244000": {
       "psgc": "0701244000",
