@@ -4,175 +4,1352 @@
   "provinceName": "Ilocos Norte",
   "regionPsgc": "0100000000",
   "regionName": "Region I (Ilocos Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "0102800000": {
       "psgc": "0102800000",
       "name": "Ilocos Norte",
       "type": "province",
       "slug": "ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0102800000-pirm",
+          "agency": "Ilocos Norte Provincial Incidence Response Management",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0918 957 6979",
+              "dial": "+639189576979",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "prov-0102800000-drrmo",
+          "agency": "Ilocos Norte Provincial Resiliency Office",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0963 859 9555",
+              "dial": "+639638599555",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "prov-0102800000-police",
+          "agency": "Ilocos Norte Police Provincial Office",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 651 8047",
+              "dial": "+639176518047",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "prov-0102800000-police-operations",
+          "agency": "Ilocos Norte Police Tactical Operations Center",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5019",
+              "dial": "+639985985019",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "prov-0102800000-fire",
+          "agency": "Ilocos Norte Provincial Fire Office",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 187 3811",
+              "dial": "+639171873811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102801000": {
       "psgc": "0102801000",
       "name": "Adams",
       "type": "municipality",
       "slug": "adams--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102801000-police",
+          "agency": "Adams Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5024",
+              "dial": "+639985985024",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102802000": {
       "psgc": "0102802000",
       "name": "Bacarra",
       "type": "municipality",
       "slug": "bacarra--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102802000-police",
+          "agency": "Bacarra Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5025",
+              "dial": "+639985985025",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0995 404 6900",
+              "dial": "+639954046900",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102802000-fire",
+          "agency": "Bacarra Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 184 1811",
+              "dial": "+639171841811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102803000": {
       "psgc": "0102803000",
       "name": "Badoc",
       "type": "municipality",
       "slug": "badoc--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102803000-police",
+          "agency": "Badoc Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5026",
+              "dial": "+639985985026",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0915 448 8965",
+              "dial": "+639154488965",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102803000-fire",
+          "agency": "Badoc Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 184 2811",
+              "dial": "+639171842811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102804000": {
       "psgc": "0102804000",
       "name": "Bangui",
       "type": "municipality",
       "slug": "bangui--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102804000-police",
+          "agency": "Bangui Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5027",
+              "dial": "+639985985027",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0977 849 4560",
+              "dial": "+639778494560",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102804000-fire",
+          "agency": "Bangui Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 184 3811",
+              "dial": "+639171843811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102805000": {
       "psgc": "0102805000",
       "name": "City of Batac",
       "type": "city",
       "slug": "city-of-batac--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102805000-police",
+          "agency": "Batac City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5022",
+              "dial": "+639985985022",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0916 240 6552",
+              "dial": "+639162406552",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "(077) 670-7910",
+              "dial": "+63776707910",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102805000-fire",
+          "agency": "Batac City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0906 583 6071",
+              "dial": "+639065836071",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://batac.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102805000-drrmo",
+          "agency": "Batac City CDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0922 892 7971",
+              "dial": "+639228927971",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://batac.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0102806000": {
       "psgc": "0102806000",
       "name": "Burgos",
       "type": "municipality",
       "slug": "burgos--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102806000-police",
+          "agency": "Burgos Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5029",
+              "dial": "+639985985029",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0917 792 0056",
+              "dial": "+639177920056",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102806000-fire",
+          "agency": "Burgos Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 186 2811",
+              "dial": "+639171862811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102807000": {
       "psgc": "0102807000",
       "name": "Carasi",
       "type": "municipality",
       "slug": "carasi--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102807000-police",
+          "agency": "Carasi Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5030",
+              "dial": "+639985985030",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0977 604 0037",
+              "dial": "+639776040037",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102808000": {
       "psgc": "0102808000",
       "name": "Currimao",
       "type": "municipality",
       "slug": "currimao--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102808000-police",
+          "agency": "Currimao Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5031",
+              "dial": "+639985985031",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0915 712 7302",
+              "dial": "+639157127302",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102808000-fire",
+          "agency": "Currimao Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 186 4811",
+              "dial": "+639171864811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102809000": {
       "psgc": "0102809000",
       "name": "Dingras",
       "type": "municipality",
       "slug": "dingras--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102809000-police",
+          "agency": "Dingras Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5032",
+              "dial": "+639985985032",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0915 056 6383",
+              "dial": "+639150566383",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102809000-fire",
+          "agency": "Dingras Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 184 6811",
+              "dial": "+639171846811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102810000": {
       "psgc": "0102810000",
       "name": "Dumalneg",
       "type": "municipality",
       "slug": "dumalneg--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102810000-police",
+          "agency": "Dumalneg Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5033",
+              "dial": "+639985985033",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0915 275 4200",
+              "dial": "+639152754200",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102810000-fire",
+          "agency": "Dumalneg Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 186 5811",
+              "dial": "+639171865811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102811000": {
       "psgc": "0102811000",
       "name": "Banna",
       "type": "municipality",
       "slug": "banna--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102811000-police",
+          "agency": "Banna Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5028",
+              "dial": "+639985985028",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0917 726 9976",
+              "dial": "+639177269976",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102811000-fire",
+          "agency": "Banna Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 184 5811",
+              "dial": "+639171845811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102812000": {
       "psgc": "0102812000",
       "name": "City of Laoag",
       "type": "city",
       "slug": "city-of-laoag--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102812000-police",
+          "agency": "Laoag City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5020",
+              "dial": "+639985985020",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0998 598 5021",
+              "dial": "+639985985021",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0917 599 7414",
+              "dial": "+639175997414",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102812000-fire",
+          "agency": "Laoag City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 183 9811",
+              "dial": "+639171839811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102813000": {
       "psgc": "0102813000",
       "name": "Marcos",
       "type": "municipality",
       "slug": "marcos--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102813000-police",
+          "agency": "Marcos Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5034",
+              "dial": "+639985985034",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0918 581 8914",
+              "dial": "+639185818914",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102813000-fire",
+          "agency": "Marcos Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 184 7811",
+              "dial": "+639171847811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102814000": {
       "psgc": "0102814000",
       "name": "Nueva Era",
       "type": "municipality",
       "slug": "nueva-era--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102814000-police",
+          "agency": "Nueva Era Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5035",
+              "dial": "+639985985035",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102814000-fire",
+          "agency": "Nueva Era Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 184 9811",
+              "dial": "+639171849811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102815000": {
       "psgc": "0102815000",
       "name": "Pagudpud",
       "type": "municipality",
       "slug": "pagudpud--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102815000-police",
+          "agency": "Pagudpud Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5036",
+              "dial": "+639985985036",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0919 858 5555",
+              "dial": "+639198585555",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102815000-fire",
+          "agency": "Pagudpud Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 186 3811",
+              "dial": "+639171863811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102816000": {
       "psgc": "0102816000",
       "name": "Paoay",
       "type": "municipality",
       "slug": "paoay--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102816000-police",
+          "agency": "Paoay Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5037",
+              "dial": "+639985985037",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0915 280 8075",
+              "dial": "+639152808075",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102816000-fire",
+          "agency": "Paoay Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 185 2811",
+              "dial": "+639171852811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102817000": {
       "psgc": "0102817000",
       "name": "Pasuquin",
       "type": "municipality",
       "slug": "pasuquin--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102817000-police",
+          "agency": "Pasuquin Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5038",
+              "dial": "+639985985038",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0915 762 6152",
+              "dial": "+639157626152",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102817000-fire",
+          "agency": "Pasuquin Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 185 3811",
+              "dial": "+639171853811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102818000": {
       "psgc": "0102818000",
       "name": "Piddig",
       "type": "municipality",
       "slug": "piddig--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102818000-police",
+          "agency": "Piddig Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5039",
+              "dial": "+639985985039",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0977 825 6279",
+              "dial": "+639778256279",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102818000-fire",
+          "agency": "Piddig Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 185 4811",
+              "dial": "+639171854811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102819000": {
       "psgc": "0102819000",
       "name": "Pinili",
       "type": "municipality",
       "slug": "pinili--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102819000-police",
+          "agency": "Pinili Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5040",
+              "dial": "+639985985040",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0917 180 3403",
+              "dial": "+639171803403",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102819000-fire",
+          "agency": "Pinili Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 185 5811",
+              "dial": "+639171855811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102820000": {
       "psgc": "0102820000",
       "name": "San Nicolas",
       "type": "municipality",
       "slug": "san-nicolas--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102820000-police",
+          "agency": "San Nicolas Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5041",
+              "dial": "+639985985041",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0915 224 9546",
+              "dial": "+639152249546",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102820000-fire",
+          "agency": "San Nicolas Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 185 6811",
+              "dial": "+639171856811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102821000": {
       "psgc": "0102821000",
       "name": "Sarrat",
       "type": "municipality",
       "slug": "sarrat--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102821000-police",
+          "agency": "Sarrat Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5042",
+              "dial": "+639985985042",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0908 739 2557",
+              "dial": "+639087392557",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102821000-fire",
+          "agency": "Sarrat Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 185 7811",
+              "dial": "+639171857811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102822000": {
       "psgc": "0102822000",
       "name": "Solsona",
       "type": "municipality",
       "slug": "solsona--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102822000-police",
+          "agency": "Solsona Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5043",
+              "dial": "+639985985043",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0921 561 3333",
+              "dial": "+639215613333",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102822000-fire",
+          "agency": "Solsona Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 185 9811",
+              "dial": "+639171859811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     },
     "0102823000": {
       "psgc": "0102823000",
       "name": "Vintar",
       "type": "municipality",
       "slug": "vintar--ilocos-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102823000-police",
+          "agency": "Vintar Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5044",
+              "dial": "+639985985044",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            },
+            {
+              "display": "0966 905 5291",
+              "dial": "+639669055291",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102823000-fire",
+          "agency": "Vintar Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 186 1811",
+              "dial": "+639171861811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.ilocosnorte.gov.ph/contact"
+            }
+          ]
+        }
+      ]
     }
   }
 }

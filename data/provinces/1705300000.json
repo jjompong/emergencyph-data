@@ -4,7 +4,7 @@
   "provinceName": "Palawan",
   "regionPsgc": "1700000000",
   "regionName": "MIMAROPA Region",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "1705300000": {
       "psgc": "1705300000",
@@ -18,91 +18,470 @@
       "name": "Aborlan",
       "type": "municipality",
       "slug": "aborlan--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705301000-drrmo",
+          "agency": "Aborlan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0977 810 0007",
+              "dial": "+639778100007",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0912 120 2000",
+              "dial": "+639121202000",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705302000": {
       "psgc": "1705302000",
       "name": "Agutaya",
       "type": "municipality",
       "slug": "agutaya--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705302000-drrmo",
+          "agency": "Agutaya MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0968 375 9069",
+              "dial": "+639683759069",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0963 496 0390",
+              "dial": "+639634960390",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705303000": {
       "psgc": "1705303000",
       "name": "Araceli",
       "type": "municipality",
       "slug": "araceli--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705303000-drrmo",
+          "agency": "Araceli MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0926 308 5827",
+              "dial": "+639263085827",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0912 419 0079",
+              "dial": "+639124190079",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705304000": {
       "psgc": "1705304000",
       "name": "Balabac",
       "type": "municipality",
       "slug": "balabac--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705304000-drrmo",
+          "agency": "Balabac MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0951 084 0255",
+              "dial": "+639510840255",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705305000": {
       "psgc": "1705305000",
       "name": "Bataraza",
       "type": "municipality",
       "slug": "bataraza--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705305000-drrmo",
+          "agency": "Bataraza MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0947 429 8055",
+              "dial": "+639474298055",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0965 248 4467",
+              "dial": "+639652484467",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705306000": {
       "psgc": "1705306000",
       "name": "Brooke's Point",
       "type": "municipality",
       "slug": "brooke-s-point--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705306000-drrmo",
+          "agency": "Brooke's Point MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0977 215 4818",
+              "dial": "+639772154818",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0997 601 2870",
+              "dial": "+639976012870",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705307000": {
       "psgc": "1705307000",
       "name": "Busuanga",
       "type": "municipality",
       "slug": "busuanga--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705307000-drrmo",
+          "agency": "Busuanga MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0966 476 1174",
+              "dial": "+639664761174",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705308000": {
       "psgc": "1705308000",
       "name": "Cagayancillo",
       "type": "municipality",
       "slug": "cagayancillo--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705308000-drrmo",
+          "agency": "Cagayancillo MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 139 8622",
+              "dial": "+639171398622",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705309000": {
       "psgc": "1705309000",
       "name": "Coron",
       "type": "municipality",
       "slug": "coron--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705309000-drrmo",
+          "agency": "Coron MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0930 750 4602",
+              "dial": "+639307504602",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0995 678 1734",
+              "dial": "+639956781734",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0995 394 3432",
+              "dial": "+639953943432",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0921 718 4293",
+              "dial": "+639217184293",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705310000": {
       "psgc": "1705310000",
       "name": "Cuyo",
       "type": "municipality",
       "slug": "cuyo--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705310000-drrmo",
+          "agency": "Cuyo MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0946 745 6403",
+              "dial": "+639467456403",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0975 842 0041",
+              "dial": "+639758420041",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705311000": {
       "psgc": "1705311000",
       "name": "Dumaran",
       "type": "municipality",
       "slug": "dumaran--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705311000-drrmo",
+          "agency": "Dumaran MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0905 339 8097",
+              "dial": "+639053398097",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0970 144 5248",
+              "dial": "+639701445248",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705312000": {
       "psgc": "1705312000",
       "name": "El Nido",
       "type": "municipality",
       "slug": "el-nido--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705312000-drrmo",
+          "agency": "El Nido MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0948 068 7540",
+              "dial": "+639480687540",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0975 678 9599",
+              "dial": "+639756789599",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705313000": {
       "psgc": "1705313000",
       "name": "Linapacan",
       "type": "municipality",
       "slug": "linapacan--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705313000-drrmo",
+          "agency": "Linapacan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0948 221 8889",
+              "dial": "+639482218889",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0999 705 7538",
+              "dial": "+639997057538",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705314000": {
       "psgc": "1705314000",
@@ -116,63 +495,354 @@
       "name": "Narra",
       "type": "municipality",
       "slug": "narra--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705315000-drrmo",
+          "agency": "Narra MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0938 347 6080",
+              "dial": "+639383476080",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0917 599 9811",
+              "dial": "+639175999811",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705317000": {
       "psgc": "1705317000",
       "name": "Quezon",
       "type": "municipality",
       "slug": "quezon--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705317000-drrmo",
+          "agency": "Quezon MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 137 5223",
+              "dial": "+639171375223",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705318000": {
       "psgc": "1705318000",
       "name": "Roxas",
       "type": "municipality",
       "slug": "roxas--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705318000-drrmo",
+          "agency": "Roxas MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0910 020 0456",
+              "dial": "+639100200456",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705319000": {
       "psgc": "1705319000",
       "name": "San Vicente",
       "type": "municipality",
       "slug": "san-vicente--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705319000-drrmo",
+          "agency": "San Vicente MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 775 8805",
+              "dial": "+639177758805",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705320000": {
       "psgc": "1705320000",
       "name": "Taytay",
       "type": "municipality",
       "slug": "taytay--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705320000-drrmo",
+          "agency": "Taytay MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 770 7578",
+              "dial": "+639177707578",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://taytaypalawan.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705320000-medical",
+          "agency": "Northern Palawan Provincial Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0999 880 8163",
+              "dial": "+639998808163",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://taytaypalawan.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705320000-police",
+          "agency": "Taytay Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 165 5848",
+              "dial": "+639171655848",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://taytaypalawan.gov.ph/contact-us/"
+            },
+            {
+              "display": "0998 598 5874",
+              "dial": "+639985985874",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://taytaypalawan.gov.ph/contact-us/"
+            },
+            {
+              "display": "0917 174 3591",
+              "dial": "+639171743591",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://taytaypalawan.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705320000-fire",
+          "agency": "Taytay Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0950 255 4346",
+              "dial": "+639502554346",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://taytaypalawan.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "1705321000": {
       "psgc": "1705321000",
       "name": "Kalayaan",
       "type": "municipality",
       "slug": "kalayaan--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705321000-drrmo",
+          "agency": "Kalayaan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0948 405 9424",
+              "dial": "+639484059424",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705322000": {
       "psgc": "1705322000",
       "name": "Culion",
       "type": "municipality",
       "slug": "culion--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705322000-drrmo",
+          "agency": "Culion MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0967 396 9828",
+              "dial": "+639673969828",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0999 705 1595",
+              "dial": "+639997051595",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705323000": {
       "psgc": "1705323000",
       "name": "Dr. Jose P. Rizal",
       "type": "municipality",
       "slug": "dr-jose-p-rizal--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705323000-drrmo",
+          "agency": "Dr. Jose P. Rizal MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0999 993 8869",
+              "dial": "+639999938869",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0946 430 7442",
+              "dial": "+639464307442",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1705324000": {
       "psgc": "1705324000",
       "name": "Sofronio Española",
       "type": "municipality",
       "slug": "sofronio-espanola--palawan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705324000-drrmo",
+          "agency": "Sofronio Española MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0935 700 0148",
+              "dial": "+639357000148",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            },
+            {
+              "display": "0963 397 0649",
+              "dial": "+639633970649",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://palawan.gov.ph/emergency/"
+            }
+          ]
+        }
+      ]
     },
     "1731500000": {
       "psgc": "1731500000",

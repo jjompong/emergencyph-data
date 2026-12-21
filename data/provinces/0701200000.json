@@ -4,7 +4,7 @@
   "provinceName": "Bohol",
   "regionPsgc": "0700000000",
   "regionName": "Region VII (Central Visayas)",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "locations": {
     "0701200000": {
       "psgc": "0701200000",
@@ -69,7 +69,91 @@
       "name": "Antequera",
       "type": "municipality",
       "slug": "antequera--bohol",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0701204000-drrmo",
+          "agency": "Antequera MDRRM",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(038) 411-1096",
+              "dial": "+63384111096",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://antequera.bohol.gov.ph/hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0701204000-fire",
+          "agency": "Antequera Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0965 608 6831",
+              "dial": "+639656086831",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://antequera.bohol.gov.ph/hotlines/"
+            },
+            {
+              "display": "0970 109 6908",
+              "dial": "+639701096908",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://antequera.bohol.gov.ph/hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0701204000-police",
+          "agency": "Antequera Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6401",
+              "dial": "+639985986401",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://antequera.bohol.gov.ph/hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0701204000-medical",
+          "agency": "Antequera Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(038) 411-7165",
+              "dial": "+63384117165",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://antequera.bohol.gov.ph/hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0701205000": {
       "psgc": "0701205000",
@@ -139,7 +223,142 @@
       "name": "Clarin",
       "type": "municipality",
       "slug": "clarin--bohol",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0701214000-drrmo",
+          "agency": "Clarin MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0916 526 0547",
+              "dial": "+639165260547",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://clarin.bohol.gov.ph/emergency-and-rescue-hotline-numbers-in-the-municipality-of-clarin-bohol/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0701214000-ambulance",
+          "agency": "Clarin Emergency Ambulance",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0997 943 0309",
+              "dial": "+639979430309",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://clarin.bohol.gov.ph/emergency-and-rescue-hotline-numbers-in-the-municipality-of-clarin-bohol/"
+            },
+            {
+              "display": "0910 784 0685",
+              "dial": "+639107840685",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://clarin.bohol.gov.ph/emergency-and-rescue-hotline-numbers-in-the-municipality-of-clarin-bohol/"
+            },
+            {
+              "display": "0951 910 6342",
+              "dial": "+639519106342",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://clarin.bohol.gov.ph/emergency-and-rescue-hotline-numbers-in-the-municipality-of-clarin-bohol/"
+            },
+            {
+              "display": "0936 453 3750",
+              "dial": "+639364533750",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://clarin.bohol.gov.ph/emergency-and-rescue-hotline-numbers-in-the-municipality-of-clarin-bohol/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0701214000-police",
+          "agency": "Clarin Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6412",
+              "dial": "+639985986412",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://clarin.bohol.gov.ph/emergency-and-rescue-hotline-numbers-in-the-municipality-of-clarin-bohol/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0701214000-fire",
+          "agency": "Clarin Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0928 594 8775",
+              "dial": "+639285948775",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://clarin.bohol.gov.ph/emergency-and-rescue-hotline-numbers-in-the-municipality-of-clarin-bohol/"
+            },
+            {
+              "display": "(038) 509-0080",
+              "dial": "+63385090080",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://clarin.bohol.gov.ph/emergency-and-rescue-hotline-numbers-in-the-municipality-of-clarin-bohol/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0701214000-medical",
+          "agency": "Clarin Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(038) 502-0954",
+              "dial": "+63385020954",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://clarin.bohol.gov.ph/emergency-and-rescue-hotline-numbers-in-the-municipality-of-clarin-bohol/"
+            }
+          ]
+        }
+      ]
     },
     "0701215000": {
       "psgc": "0701215000",

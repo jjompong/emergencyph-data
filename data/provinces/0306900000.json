@@ -4,7 +4,7 @@
   "provinceName": "Tarlac",
   "regionPsgc": "0300000000",
   "regionName": "Region III (Central Luzon)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "0306900000": {
       "psgc": "0306900000",
@@ -74,7 +74,120 @@
       "name": "Moncada",
       "type": "municipality",
       "slug": "moncada--tarlac",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0306909000-drrmo",
+          "agency": "Moncada MDRRMO Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0969 156 6151",
+              "dial": "+639691566151",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://moncadatarlac.gov.ph/tcws-in-the-province-of-tarlac-has-been-lifted/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306909000-police",
+          "agency": "Moncada Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0939 634 2781",
+              "dial": "+639396342781",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://moncadatarlac.gov.ph/tcws-in-the-province-of-tarlac-has-been-lifted/"
+            },
+            {
+              "display": "0998 598 5486",
+              "dial": "+639985985486",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://moncadatarlac.gov.ph/tcws-in-the-province-of-tarlac-has-been-lifted/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306909000-fire",
+          "agency": "Moncada Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0956 247 7300",
+              "dial": "+639562477300",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://moncadatarlac.gov.ph/tcws-in-the-province-of-tarlac-has-been-lifted/"
+            },
+            {
+              "display": "0931 076 7252",
+              "dial": "+639310767252",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://moncadatarlac.gov.ph/tcws-in-the-province-of-tarlac-has-been-lifted/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306909000-medical",
+          "agency": "Moncada Municipal Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0910 893 3009",
+              "dial": "+639108933009",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://moncadatarlac.gov.ph/tcws-in-the-province-of-tarlac-has-been-lifted/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0306909000-utilities",
+          "agency": "TARELCO I",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0947 994 6436",
+              "dial": "+639479946436",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://moncadatarlac.gov.ph/tcws-in-the-province-of-tarlac-has-been-lifted/"
+            }
+          ]
+        }
+      ]
     },
     "0306910000": {
       "psgc": "0306910000",

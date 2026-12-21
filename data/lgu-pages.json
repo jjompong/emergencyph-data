@@ -53,6 +53,12 @@
       "page_url": "https://www.facebook.com/spbutuancity",
       "evidence_url": "https://sp.butuan.gov.ph/contact-us/",
       "checked_at": "2026-12-21"
+    },
+    {
+      "agency": "Butuan City Disaster Risk Reduction and Management Office",
+      "page_url": "https://www.facebook.com/CDRRMOButuan",
+      "evidence_url": "https://www.butuan.gov.ph/city-disaster-risk-reduction-management-office/",
+      "checked_at": "2026-12-21"
     }
   ],
   "1731500000": [
@@ -140,6 +146,86 @@
       "agency": "Municipal Government of Tarangnan",
       "page_url": "https://www.facebook.com/lgutarangnan",
       "evidence_url": "https://lgutarangnan.gov.ph/municipal-profile",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0103319000": [
+    {
+      "agency": "Municipal Government of Sudipen",
+      "page_url": "https://www.facebook.com/SudiSudipen",
+      "evidence_url": "https://www.sudipenlaunion.gov.ph/contact-us/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0306909000": [
+    {
+      "agency": "Moncada Public Information Office",
+      "page_url": "https://www.facebook.com/MoncadaPIO",
+      "evidence_url": "https://moncadatarlac.gov.ph/tcws-in-the-province-of-tarlac-has-been-lifted/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0702208000": [
+    {
+      "agency": "Alagad Sa Balamban",
+      "page_url": "https://www.facebook.com/profile.php?id=61575532144480",
+      "evidence_url": "https://balambancebu.gov.ph/%F0%9F%93%A2-advisory-mdrrmo/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0807800000": [
+    {
+      "agency": "Provincial Government of Biliran",
+      "page_url": "https://www.facebook.com/provincialgovernmentofbiliran",
+      "evidence_url": "https://biliran.gov.ph/contact-us/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0807801000": [
+    {
+      "agency": "Municipal Government of Almeria",
+      "page_url": "https://www.facebook.com/LGUAlmeria",
+      "evidence_url": "https://biliran.gov.ph/public-announcements/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0807802000": [
+    {
+      "agency": "Municipal Government of Biliran",
+      "page_url": "https://www.facebook.com/profile.php?id=61568344268996",
+      "evidence_url": "https://biliran.gov.ph/public-announcements/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0807803000": [
+    {
+      "agency": "Municipal Government of Cabucgayan",
+      "page_url": "https://www.facebook.com/LGUCabucgayanOfficial",
+      "evidence_url": "https://biliran.gov.ph/public-announcements/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0807806000": [
+    {
+      "agency": "Kawayan Public Information Office",
+      "page_url": "https://www.facebook.com/KawayanPIO",
+      "evidence_url": "https://biliran.gov.ph/public-announcements/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0807807000": [
+    {
+      "agency": "Maripipi Municipal Public Information Office",
+      "page_url": "https://www.facebook.com/MPIOMaripipiBiliran",
+      "evidence_url": "https://biliran.gov.ph/public-announcements/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0807808000": [
+    {
+      "agency": "Municipal Government of Naval",
+      "page_url": "https://www.facebook.com/LGUNavalBiliran",
+      "evidence_url": "https://biliran.gov.ph/public-announcements/",
       "checked_at": "2026-12-21"
     }
   ]

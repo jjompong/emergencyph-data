@@ -4,14 +4,203 @@
   "provinceName": "Biliran",
   "regionPsgc": "0800000000",
   "regionName": "Region VIII (Eastern Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "0807800000": {
       "psgc": "0807800000",
       "name": "Biliran",
       "type": "province",
       "slug": "biliran",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0807800000-drrmo",
+          "agency": "Biliran PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(053) 500-0091",
+              "dial": "+63535000091",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "prov-0807800000-fire",
+          "agency": "Biliran Provincial Fire Office",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(053) 500-8616",
+              "dial": "+63535008616",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            },
+            {
+              "display": "0917 163 6020",
+              "dial": "+639171636020",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "prov-0807800000-police",
+          "agency": "Biliran Police Provincial Office",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0915 641 9144",
+              "dial": "+639156419144",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            },
+            {
+              "display": "0947 147 3364",
+              "dial": "+639471473364",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "prov-0807800000-hospital-er",
+          "agency": "Biliran Provincial Hospital Emergency Room",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(053) 500-9096",
+              "dial": "+63535009096",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            },
+            {
+              "display": "0915 849 6164",
+              "dial": "+639158496164",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "prov-0807800000-hospital",
+          "agency": "Biliran Provincial Hospital Main Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(053) 500-9319",
+              "dial": "+63535009319",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "prov-0807800000-medical",
+          "agency": "Biliran Provincial Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(053) 500-9918",
+              "dial": "+63535009918",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "prov-0807800000-coast-guard",
+          "agency": "Coast Guard Station Biliran",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0975 189 3951",
+              "dial": "+639751893951",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            },
+            {
+              "display": "0998 585 8072",
+              "dial": "+639985858072",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "prov-0807800000-utilities",
+          "agency": "BILECO",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0905 255 9119",
+              "dial": "+639052559119",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://biliran.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0807801000": {
       "psgc": "0807801000",

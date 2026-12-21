@@ -4,7 +4,7 @@
   "provinceName": "Northern Samar",
   "regionPsgc": "0800000000",
   "regionName": "Region VIII (Eastern Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0804800000": {
       "psgc": "0804800000",
@@ -109,7 +109,131 @@
       "name": "Palapag",
       "type": "municipality",
       "slug": "palapag--northern-samar",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0804814000-drrmo",
+          "agency": "Palapag MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 116 6420",
+              "dial": "+639171166420",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-palapag-northern-samar-news.e.gov.ph/directory"
+            },
+            {
+              "display": "0909 608 1364",
+              "dial": "+639096081364",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-palapag-northern-samar-news.e.gov.ph/directory"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0804814000-police",
+          "agency": "Palapag Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0927 404 4310",
+              "dial": "+639274044310",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-palapag-northern-samar-news.e.gov.ph/directory"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0804814000-fire",
+          "agency": "Palapag Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0977 811 8991",
+              "dial": "+639778118991",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-palapag-northern-samar-news.e.gov.ph/directory"
+            },
+            {
+              "display": "0948 846 7388",
+              "dial": "+639488467388",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-palapag-northern-samar-news.e.gov.ph/directory"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0804814000-medical",
+          "agency": "Palapag Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0966 932 1950",
+              "dial": "+639669321950",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-palapag-northern-samar-news.e.gov.ph/directory"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0804814000-coast-guard",
+          "agency": "Philippine Coast Guard – Palapag",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0960 505 1751",
+              "dial": "+639605051751",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-palapag-northern-samar-news.e.gov.ph/directory"
+            },
+            {
+              "display": "0955 612 6389",
+              "dial": "+639556126389",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-palapag-northern-samar-news.e.gov.ph/directory"
+            }
+          ]
+        }
+      ]
     },
     "0804815000": {
       "psgc": "0804815000",
@@ -151,7 +275,98 @@
       "name": "San Roque",
       "type": "municipality",
       "slug": "san-roque--northern-samar",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0804820000-drrmo",
+          "agency": "San Roque MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0956 538 1705",
+              "dial": "+639565381705",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanroque-nsamar.gov.ph/government-2/mdrrmo/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0804820000-police",
+          "agency": "San Roque Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0967 895 7400",
+              "dial": "+639678957400",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanroque-nsamar.gov.ph/government-2/mdrrmo/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0804820000-fire",
+          "agency": "San Roque Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0963 423 2239",
+              "dial": "+639634232239",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanroque-nsamar.gov.ph/government-2/mdrrmo/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0804820000-medical",
+          "agency": "San Roque Super Rural Health Center",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0910 554 6968",
+              "dial": "+639105546968",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanroque-nsamar.gov.ph/government-2/mdrrmo/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0804820000-birthing",
+          "agency": "San Roque Health Center – Birthing",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0927 476 4170",
+              "dial": "+639274764170",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanroque-nsamar.gov.ph/government-2/mdrrmo/"
+            }
+          ]
+        }
+      ]
     },
     "0804821000": {
       "psgc": "0804821000",

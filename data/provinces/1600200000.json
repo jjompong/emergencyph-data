@@ -125,6 +125,24 @@
               "source_url": "https://redcross.org.ph/give-blood/"
             }
           ]
+        },
+        {
+          "id": "lgu-1630400000-drrmo",
+          "agency": "Butuan CDRRMD Operations Center",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0921 768 7287",
+              "dial": "+639217687287",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://sp.butuan.gov.ph/articles/butuan-cdrrmd-emergency-operations-center-eoc-naka-blue-alert-status-february-20-2026/"
+            }
+          ]
         }
       ]
     }

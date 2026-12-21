@@ -4,7 +4,7 @@
   "provinceName": "Ilocos Sur",
   "regionPsgc": "0100000000",
   "regionName": "Region I (Ilocos Region)",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "locations": {
     "0102900000": {
       "psgc": "0102900000",
@@ -281,7 +281,91 @@
       "name": "Santo Domingo",
       "type": "municipality",
       "slug": "santo-domingo--ilocos-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0102928000-drrmo",
+          "agency": "Santo Domingo MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0916 394 7221",
+              "dial": "+639163947221",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.stodomingo-ilocossur.gov.ph/contact-us/"
+            },
+            {
+              "display": "0927 926 1618",
+              "dial": "+639279261618",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.stodomingo-ilocossur.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102928000-police",
+          "agency": "Santo Domingo Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 980 5624",
+              "dial": "+639179805624",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.stodomingo-ilocossur.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102928000-fire",
+          "agency": "Santo Domingo Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0997 942 7747",
+              "dial": "+639979427747",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.stodomingo-ilocossur.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0102928000-medical",
+          "agency": "Santo Domingo Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0917 784 4275",
+              "dial": "+639177844275",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.stodomingo-ilocossur.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0102929000": {
       "psgc": "0102929000",

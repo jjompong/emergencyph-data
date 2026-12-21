@@ -4,7 +4,7 @@
   "provinceName": "La Union",
   "regionPsgc": "0100000000",
   "regionName": "Region I (Ilocos Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "0103300000": {
       "psgc": "0103300000",
@@ -144,7 +144,135 @@
       "name": "Sudipen",
       "type": "municipality",
       "slug": "sudipen--la-union",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0103319000-drrmo",
+          "agency": "Sudipen MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(072) 607-0531",
+              "dial": "+63726070531",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sudipenlaunion.gov.ph/contact-us/"
+            },
+            {
+              "display": "0939 968 8330",
+              "dial": "+639399688330",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sudipenlaunion.gov.ph/contact-us/"
+            },
+            {
+              "display": "0948 776 8670",
+              "dial": "+639487768670",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sudipenlaunion.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103319000-police",
+          "agency": "Sudipen Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5173",
+              "dial": "+639985985173",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sudipenlaunion.gov.ph/contact-us/"
+            },
+            {
+              "display": "0999 570 0863",
+              "dial": "+639995700863",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sudipenlaunion.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103319000-fire",
+          "agency": "Sudipen Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(072) 603-0451",
+              "dial": "+63726030451",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sudipenlaunion.gov.ph/contact-us/"
+            },
+            {
+              "display": "0918 491 9715",
+              "dial": "+639184919715",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sudipenlaunion.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0103319000-medical",
+          "agency": "Sudipen Municipal Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(072) 607-2351",
+              "dial": "+63726072351",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sudipenlaunion.gov.ph/contact-us/"
+            },
+            {
+              "display": "0915 394 2818",
+              "dial": "+639153942818",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sudipenlaunion.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0103320000": {
       "psgc": "0103320000",

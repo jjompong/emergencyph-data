@@ -4,7 +4,7 @@
   "provinceName": "Davao del Norte",
   "regionPsgc": "1100000000",
   "regionName": "Region XI (Davao Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "1102300000": {
       "psgc": "1102300000",
@@ -32,7 +32,142 @@
       "name": "Kapalong",
       "type": "municipality",
       "slug": "kapalong--davao-del-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1102305000-drrmo",
+          "agency": "Kapalong MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0915 931 6648",
+              "dial": "+639159316648",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://kapalong.gov.ph/"
+            },
+            {
+              "display": "(084) 807-1696",
+              "dial": "+63848071696",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://kapalong.gov.ph/"
+            },
+            {
+              "display": "0939 919 1696",
+              "dial": "+639399191696",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://kapalong.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1102305000-fire",
+          "agency": "Kapalong Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 640 9247",
+              "dial": "+639556409247",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://kapalong.gov.ph/"
+            },
+            {
+              "display": "(084) 217-1389",
+              "dial": "+63842171389",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://kapalong.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1102305000-police",
+          "agency": "Kapalong Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 240 3576",
+              "dial": "+639982403576",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://kapalong.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1102305000-hospital-er",
+          "agency": "Davao del Norte Hospital – Kapalong Emergency Room",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0946 033 3199",
+              "dial": "+639460333199",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://kapalong.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1102305000-medical",
+          "agency": "Kapalong Municipal Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0953 367 7528",
+              "dial": "+639533677528",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://kapalong.gov.ph/"
+            },
+            {
+              "display": "(084) 807-0006",
+              "dial": "+63848070006",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://kapalong.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "1102314000": {
       "psgc": "1102314000",
@@ -46,7 +181,98 @@
       "name": "City of Panabo",
       "type": "city",
       "slug": "city-of-panabo--davao-del-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1102315000-drrmo",
+          "agency": "Panabo CDRRMO Response",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0930 238 5937",
+              "dial": "+639302385937",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://panabocity.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1102315000-police",
+          "agency": "Panabo City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7104",
+              "dial": "+639985987104",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://panabocity.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1102315000-fire",
+          "agency": "Panabo Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0928 458 7586",
+              "dial": "+639284587586",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://panabocity.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1102315000-coast-guard",
+          "agency": "Philippine Coast Guard – Panabo",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0969 215 1869",
+              "dial": "+639692151869",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://panabocity.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1102315000-utilities",
+          "agency": "Davao Light",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0919 056 3572",
+              "dial": "+639190563572",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://panabocity.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "1102317000": {
       "psgc": "1102317000",

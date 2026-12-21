@@ -128,7 +128,48 @@
       "name": "Balamban",
       "type": "municipality",
       "slug": "balamban--cebu",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0702208000-drrmo",
+          "agency": "Balamban MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0947 861 2147",
+              "dial": "+639478612147",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://balambancebu.gov.ph/%F0%9F%93%A2-advisory-mdrrmo/"
+            },
+            {
+              "display": "0945 881 8426",
+              "dial": "+639458818426",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://balambancebu.gov.ph/%F0%9F%93%A2-advisory-mdrrmo/"
+            },
+            {
+              "display": "0985 510 2797",
+              "dial": "+639855102797",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://balambancebu.gov.ph/%F0%9F%93%A2-advisory-mdrrmo/"
+            }
+          ]
+        }
+      ]
     },
     "0702209000": {
       "psgc": "0702209000",
@@ -422,7 +463,120 @@
       "name": "Tudela",
       "type": "municipality",
       "slug": "tudela--cebu",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0702253000-drrmo",
+          "agency": "Tudela MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0967 724 5178",
+              "dial": "+639677245178",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tudela-cebu.gov.ph/"
+            },
+            {
+              "display": "0948 946 4471",
+              "dial": "+639489464471",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tudela-cebu.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702253000-fire",
+          "agency": "Tudela Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 560 1156",
+              "dial": "+639175601156",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tudela-cebu.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702253000-police",
+          "agency": "Tudela Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 173 5487",
+              "dial": "+639171735487",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tudela-cebu.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702253000-coast-guard",
+          "agency": "Philippine Coast Guard – Tudela",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0995 570 0519",
+              "dial": "+639955700519",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tudela-cebu.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0702253000-medical",
+          "agency": "Tudela Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0952 357 7239",
+              "dial": "+639523577239",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tudela-cebu.gov.ph/"
+            },
+            {
+              "display": "0938 439 7848",
+              "dial": "+639384397848",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tudela-cebu.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0730600000": {
       "psgc": "0730600000",

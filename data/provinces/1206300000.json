@@ -114,6 +114,71 @@
               "source_url": "https://redcross.org.ph/give-blood/"
             }
           ]
+        },
+        {
+          "id": "lgu-1230800000-ambulance",
+          "agency": "General Santos CDRRMO Ambulance",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0943 461 4548",
+              "dial": "+639434614548",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://sp.gensantos.gov.ph/page/10/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1230800000-police",
+          "agency": "General Santos City Police Office",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0927 766 7822",
+              "dial": "+639277667822",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://sp.gensantos.gov.ph/page/10/"
+            },
+            {
+              "display": "0998 598 7207",
+              "dial": "+639985987207",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://sp.gensantos.gov.ph/page/10/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1230800000-fire",
+          "agency": "General Santos City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0943 341 5561",
+              "dial": "+639433415561",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://pia.gov.ph/news/bfp-heightens-fire-safety-drive-ahead-of-christmas-day-new-year-revelry/"
+            }
+          ]
         }
       ]
     }

@@ -4,7 +4,7 @@
   "provinceName": "Davao del Sur",
   "regionPsgc": "1100000000",
   "regionName": "Region XI (Davao Region)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "1102400000": {
       "psgc": "1102400000",
@@ -106,7 +106,73 @@
       "name": "City of Digos",
       "type": "city",
       "slug": "city-of-digos--davao-del-sur",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1102403000-drrmo",
+          "agency": "Digos CDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0946 695 7777",
+              "dial": "+639466957777",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://digoscity.gov.ph/?page_id=1634"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1102403000-fire",
+          "agency": "Digos Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0919 858 8656",
+              "dial": "+639198588656",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://digoscity.gov.ph/?page_id=1634"
+            },
+            {
+              "display": "0915 464 4935",
+              "dial": "+639154644935",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://digoscity.gov.ph/?page_id=1634"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1102403000-police",
+          "agency": "Digos City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0939 924 0779",
+              "dial": "+639399240779",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://digoscity.gov.ph/?page_id=1634"
+            }
+          ]
+        }
+      ]
     },
     "1102404000": {
       "psgc": "1102404000",

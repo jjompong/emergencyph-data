@@ -4,7 +4,7 @@
   "provinceName": "Leyte",
   "regionPsgc": "0800000000",
   "regionName": "Region VIII (Eastern Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "0803700000": {
       "psgc": "0803700000",
@@ -57,6 +57,64 @@
               "notes": "Office of the Provincial Director",
               "verified_at": "2026-12-11",
               "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "prov-0803700000-drrmo",
+          "agency": "Leyte PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(053) 832-9054",
+              "dial": "+63538329054",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://leyteprovince.gov.ph/about-us/administration/"
+            },
+            {
+              "display": "0917 707 3787",
+              "dial": "+639177073787",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://leyteprovince.gov.ph/about-us/administration/"
+            }
+          ]
+        },
+        {
+          "id": "prov-0803700000-hospital-er",
+          "agency": "Leyte Provincial Hospital Emergency Room",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(053) 323-3054",
+              "dial": "+63533233054",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://leyteprovince.gov.ph/about-us/administration/"
+            },
+            {
+              "display": "0917 324 9601",
+              "dial": "+639173249601",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://leyteprovince.gov.ph/about-us/administration/"
             }
           ]
         }
