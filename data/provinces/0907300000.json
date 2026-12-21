@@ -4,7 +4,7 @@
   "provinceName": "Zamboanga del Sur",
   "regionPsgc": "0900000000",
   "regionName": "Region IX (Zamboanga Peninsula)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "0907300000": {
       "psgc": "0907300000",
@@ -363,6 +363,39 @@
                 "voice"
               ],
               "verified_at": "2026-12-21",
+              "source_url": "https://zamboangacity.gov.ph/wp-content/uploads/2026/03/LGU-ZAMBOANGA_CITIZENS-CHARTER-1ST-EDITION-2026_compressed.pdf#page=264"
+            },
+            {
+              "display": "0966 731 6242",
+              "dial": "+639667316242",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://zamboangacity.gov.ph/wp-content/uploads/2026/03/LGU-ZAMBOANGA_CITIZENS-CHARTER-1ST-EDITION-2026_compressed.pdf#page=264"
+            },
+            {
+              "display": "0955 004 3682",
+              "dial": "+639550043682",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://zamboangacity.gov.ph/wp-content/uploads/2026/03/LGU-ZAMBOANGA_CITIZENS-CHARTER-1ST-EDITION-2026_compressed.pdf#page=264"
+            },
+            {
+              "display": "0928 896 6279",
+              "dial": "+639288966279",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
               "source_url": "https://zamboangacity.gov.ph/wp-content/uploads/2026/03/LGU-ZAMBOANGA_CITIZENS-CHARTER-1ST-EDITION-2026_compressed.pdf#page=264"
             }
           ]

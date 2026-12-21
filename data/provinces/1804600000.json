@@ -4,7 +4,7 @@
   "provinceName": "Negros Oriental",
   "regionPsgc": "1800000000",
   "regionName": "Negros Island Region (NIR)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1804600000": {
       "psgc": "1804600000",
@@ -46,14 +46,208 @@
       "name": "Basay",
       "type": "municipality",
       "slug": "basay--negros-oriental",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1804605000-drrmo",
+          "agency": "Basay MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0985 819 1756",
+              "dial": "+639858191756",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            },
+            {
+              "display": "0935 924 7360",
+              "dial": "+639359247360",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804605000-police",
+          "agency": "Basay Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 634 9166",
+              "dial": "+639176349166",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804605000-fire",
+          "agency": "Basay Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 852 7076",
+              "dial": "+639178527076",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            }
+          ]
+        }
+      ]
     },
     "1804606000": {
       "psgc": "1804606000",
       "name": "City of Bayawan",
       "type": "city",
       "slug": "city-of-bayawan--negros-oriental",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1804606000-drrmo",
+          "agency": "Bayawan City DRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0936 464 1233",
+              "dial": "+639364641233",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            },
+            {
+              "display": "0997 186 4404",
+              "dial": "+639971864404",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            },
+            {
+              "display": "(035) 430-0453",
+              "dial": "+63354300453",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804606000-police",
+          "agency": "Bayawan City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0927 144 1875",
+              "dial": "+639271441875",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            },
+            {
+              "display": "0998 598 7514",
+              "dial": "+639985987514",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            },
+            {
+              "display": "0998 598 7515",
+              "dial": "+639985987515",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804606000-fire",
+          "agency": "Bayawan City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 817 3397",
+              "dial": "+639558173397",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            },
+            {
+              "display": "0917 846 0982",
+              "dial": "+639178460982",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804606000-medical",
+          "agency": "Bayawan District Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0906 746 1944",
+              "dial": "+639067461944",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            }
+          ]
+        }
+      ]
     },
     "1804607000": {
       "psgc": "1804607000",
@@ -81,7 +275,37 @@
       "name": "City of Dumaguete",
       "type": "city",
       "slug": "city-of-dumaguete--negros-oriental",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1804610000-drrmo",
+          "agency": "Dumaguete CDRRMO Operations Center",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0997 904 6158",
+              "dial": "+639979046158",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://dumaguetecity.gov.ph/cdrrmo-dumaguete/"
+            },
+            {
+              "display": "0924 325 0104",
+              "dial": "+639243250104",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://dumaguetecity.gov.ph/cdrrmo-dumaguete/"
+            }
+          ]
+        }
+      ]
     },
     "1804611000": {
       "psgc": "1804611000",
@@ -123,7 +347,120 @@
       "name": "Pamplona",
       "type": "municipality",
       "slug": "pamplona--negros-oriental",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1804616000-drrmo",
+          "agency": "Pamplona MDRRMO / Rescue Ambulance",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0928 755 1287",
+              "dial": "+639287551287",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-pamplona-negros-oriental-news.e.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804616000-fire",
+          "agency": "Pamplona Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0966 765 1167",
+              "dial": "+639667651167",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-pamplona-negros-oriental-news.e.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804616000-police",
+          "agency": "Pamplona Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0927 983 3330",
+              "dial": "+639279833330",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-pamplona-negros-oriental-news.e.gov.ph/"
+            },
+            {
+              "display": "0998 598 7500",
+              "dial": "+639985987500",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-pamplona-negros-oriental-news.e.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804616000-medical",
+          "agency": "Pamplona Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0969 332 6446",
+              "dial": "+639693326446",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-pamplona-negros-oriental-news.e.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804616000-utilities",
+          "agency": "NORECO II",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0915 486 7553",
+              "dial": "+639154867553",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-pamplona-negros-oriental-news.e.gov.ph/"
+            },
+            {
+              "display": "0929 635 6992",
+              "dial": "+639296356992",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-pamplona-negros-oriental-news.e.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "1804617000": {
       "psgc": "1804617000",
@@ -137,7 +474,62 @@
       "name": "Santa Catalina",
       "type": "municipality",
       "slug": "santa-catalina--negros-oriental",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1804618000-drrmo",
+          "agency": "Santa Catalina Alert Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0967 178 7378",
+              "dial": "+639671787378",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804618000-police",
+          "agency": "Santa Catalina Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0916 776 8083",
+              "dial": "+639167768083",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804618000-fire",
+          "agency": "Santa Catalina Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 859 8768",
+              "dial": "+639178598768",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
+            }
+          ]
+        }
+      ]
     },
     "1804619000": {
       "psgc": "1804619000",

@@ -4,7 +4,7 @@
   "provinceName": "Antique",
   "regionPsgc": "0600000000",
   "regionName": "Region VI (Western Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0600600000": {
       "psgc": "0600600000",
@@ -88,7 +88,62 @@
       "name": "Pandan",
       "type": "municipality",
       "slug": "pandan--antique",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0600611000-drrmo",
+          "agency": "Pandan MDRRM Office",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(036) 278-9068",
+              "dial": "+63362789068",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pandan-antique.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0600611000-medical",
+          "agency": "Pandan Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(036) 278-9222",
+              "dial": "+63362789222",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pandan-antique.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0600611000-police",
+          "agency": "Pandan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "(036) 278-9066",
+              "dial": "+63362789066",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pandan-antique.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0600612000": {
       "psgc": "0600612000",

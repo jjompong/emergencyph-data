@@ -228,5 +228,81 @@
       "evidence_url": "https://biliran.gov.ph/public-announcements/",
       "checked_at": "2026-12-21"
     }
+  ],
+  "0203129000": [
+    {
+      "agency": "San Isidro MDRRMO, Isabela",
+      "page_url": "https://www.facebook.com/ldrrmo.sanisidro.3",
+      "evidence_url": "https://elgu-san-isidro-isabela-news.e.gov.ph/ContactUs",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "agency": "San Isidro Police Station, Isabela",
+      "page_url": "https://www.facebook.com/PSSanIsidroPCR",
+      "evidence_url": "https://elgu-san-isidro-isabela-news.e.gov.ph/ContactUs",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "agency": "San Isidro Fire Station, Isabela",
+      "page_url": "https://www.facebook.com/BFPRIISanIsidro",
+      "evidence_url": "https://elgu-san-isidro-isabela-news.e.gov.ph/ContactUs",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "0203114000": [
+    {
+      "agency": "Ilagan City Police Station",
+      "page_url": "https://www.facebook.com/ilagancps.pcr",
+      "evidence_url": "https://cityofilagan.gov.ph/index.php/emergency-hotlines/",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "agency": "Ilagan City Fire Station",
+      "page_url": "https://www.facebook.com/ilagancity.firestation.9",
+      "evidence_url": "https://cityofilagan.gov.ph/index.php/emergency-hotlines/",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "agency": "Ilagan CDRRMO – Rescue 1124",
+      "page_url": "https://www.facebook.com/rescue1124",
+      "evidence_url": "https://cityofilagan.gov.ph/index.php/emergency-hotlines/",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "0601917000": [
+    {
+      "agency": "Municipal Government of Tapaz",
+      "page_url": "https://www.facebook.com/tapazinfo",
+      "evidence_url": "https://tapaz.gov.ph/",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "1402703000": [
+    {
+      "agency": "Kiangan Municipal Police Station",
+      "page_url": "https://www.facebook.com/kianganmunicipalpolicestation",
+      "evidence_url": "https://elgu-kiangan-ifugao-news.e.gov.ph/contactus",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "agency": "Kiangan Fire Station",
+      "page_url": "https://www.facebook.com/kiangan.bfp",
+      "evidence_url": "https://elgu-kiangan-ifugao-news.e.gov.ph/contactus",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "agency": "Kiangan Municipal Health Office",
+      "page_url": "https://www.facebook.com/kianganrhu",
+      "evidence_url": "https://elgu-kiangan-ifugao-news.e.gov.ph/contactus",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "1030500000": [
+    {
+      "agency": "Cagayan de Oro City Disaster Risk Reduction and Management Department",
+      "page_url": "https://www.facebook.com/ORORESCUE",
+      "evidence_url": "https://www.cagayandeoro.gov.ph/index.php/news/the-city-hall/the-departments-and-offices.html?id=14",
+      "checked_at": "2026-12-22"
+    }
   ]
 }

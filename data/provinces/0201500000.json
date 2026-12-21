@@ -4,7 +4,7 @@
   "provinceName": "Cagayan",
   "regionPsgc": "0200000000",
   "regionName": "Region II (Cagayan Valley)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0201500000": {
       "psgc": "0201500000",
@@ -74,7 +74,26 @@
       "name": "Amulung",
       "type": "municipality",
       "slug": "amulung--cagayan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0201504000-tflc",
+          "agency": "Task Force Lingkod Cagayan – Amulung",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0935 841 2344",
+              "dial": "+639358412344",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pdrrmo.cagayan.gov.ph/directories/"
+            }
+          ]
+        }
+      ]
     },
     "0201505000": {
       "psgc": "0201505000",
@@ -95,7 +114,26 @@
       "name": "Ballesteros",
       "type": "municipality",
       "slug": "ballesteros--cagayan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0201507000-tflc",
+          "agency": "Task Force Lingkod Cagayan – Ballesteros",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0995 084 4484",
+              "dial": "+639950844484",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pdrrmo.cagayan.gov.ph/directories/"
+            }
+          ]
+        }
+      ]
     },
     "0201508000": {
       "psgc": "0201508000",
@@ -144,7 +182,44 @@
       "name": "Gonzaga",
       "type": "municipality",
       "slug": "gonzaga--cagayan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0201514000-tflc",
+          "agency": "Task Force Lingkod Cagayan – Gonzaga",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0997 892 0110",
+              "dial": "+639978920110",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pdrrmo.cagayan.gov.ph/directories/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0201514000-drrmo",
+          "agency": "Gonzaga MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0915 282 5974",
+              "dial": "+639152825974",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.gonzaga.gov.ph/departments/municipal-disaster-risk-reduction-and-management-office"
+            }
+          ]
+        }
+      ]
     },
     "0201515000": {
       "psgc": "0201515000",
@@ -158,7 +233,26 @@
       "name": "Lal-Lo",
       "type": "municipality",
       "slug": "lal-lo--cagayan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0201516000-tflc",
+          "agency": "Task Force Lingkod Cagayan – Lal-lo Sub-Capitol",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0915 158 9800",
+              "dial": "+639151589800",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pdrrmo.cagayan.gov.ph/directories/"
+            }
+          ]
+        }
+      ]
     },
     "0201517000": {
       "psgc": "0201517000",
@@ -200,7 +294,26 @@
       "name": "Sanchez Mira",
       "type": "municipality",
       "slug": "sanchez-mira--cagayan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0201522000-tflc",
+          "agency": "Task Force Lingkod Cagayan – Sanchez Mira",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0935 555 5037",
+              "dial": "+639355555037",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pdrrmo.cagayan.gov.ph/directories/"
+            }
+          ]
+        }
+      ]
     },
     "0201523000": {
       "psgc": "0201523000",
@@ -242,7 +355,26 @@
       "name": "Tuao",
       "type": "municipality",
       "slug": "tuao--cagayan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0201528000-tflc",
+          "agency": "Task Force Lingkod Cagayan – Tuao",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0953 351 1380",
+              "dial": "+639533511380",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pdrrmo.cagayan.gov.ph/directories/"
+            }
+          ]
+        }
+      ]
     },
     "0201529000": {
       "psgc": "0201529000",
@@ -308,6 +440,24 @@
               ],
               "verified_at": "2026-12-11",
               "source_url": "https://www.cagayan.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0201529000-tflc",
+          "agency": "Task Force Lingkod Cagayan – Tuguegarao Capitol",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0997 073 2292",
+              "dial": "+639970732292",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pdrrmo.cagayan.gov.ph/directories/"
             }
           ]
         }

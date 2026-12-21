@@ -4,7 +4,7 @@
   "provinceName": "Kalinga",
   "regionPsgc": "1400000000",
   "regionName": "Cordillera Administrative Region (CAR)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1403200000": {
       "psgc": "1403200000",
@@ -53,7 +53,174 @@
       "name": "City of Tabuk",
       "type": "city",
       "slug": "city-of-tabuk--kalinga",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1403213000-drrmo",
+          "agency": "Tabuk CDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 164 3658",
+              "dial": "+639171643658",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tabukcity.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1403213000-police",
+          "agency": "Tabuk City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7824",
+              "dial": "+639985987824",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tabukcity.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1403213000-fire",
+          "agency": "Tabuk City Fire Station – Bulanao",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0977 360 7633",
+              "dial": "+639773607633",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tabukcity.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1403213000-fire-agbannawag",
+          "agency": "Agbannawag Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0912 926 3045",
+              "dial": "+639129263045",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tabukcity.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1403213000-medical",
+          "agency": "Tabuk City Health Services Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0907 122 0684",
+              "dial": "+639071220684",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tabukcity.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1403213000-hospital-er",
+          "agency": "Kalinga Provincial Hospital Emergency Room",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0906 306 2457",
+              "dial": "+639063062457",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tabukcity.gov.ph/contact-us/"
+            },
+            {
+              "display": "0915 779 6556",
+              "dial": "+639157796556",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tabukcity.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1403213000-prc",
+          "agency": "Philippine Red Cross – Tabuk",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0909 766 4311",
+              "dial": "+639097664311",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tabukcity.gov.ph/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1403213000-utilities",
+          "agency": "KAELCO",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0946 492 0495",
+              "dial": "+639464920495",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tabukcity.gov.ph/contact-us/"
+            },
+            {
+              "display": "0953 863 7343",
+              "dial": "+639538637343",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tabukcity.gov.ph/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "1403214000": {
       "psgc": "1403214000",

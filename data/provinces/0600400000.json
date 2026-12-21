@@ -4,7 +4,7 @@
   "provinceName": "Aklan",
   "regionPsgc": "0600000000",
   "regionName": "Region VI (Western Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0600400000": {
       "psgc": "0600400000",
@@ -109,7 +109,95 @@
       "name": "Nabas",
       "type": "municipality",
       "slug": "nabas--aklan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0600414000-drrmo",
+          "agency": "Nabas MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(036) 289-1466",
+              "dial": "+63362891466",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.nabas.gov.ph/"
+            },
+            {
+              "display": "0921 460 5082",
+              "dial": "+639214605082",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.nabas.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0600414000-fire",
+          "agency": "Nabas Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0931 779 6613",
+              "dial": "+639317796613",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.nabas.gov.ph/"
+            },
+            {
+              "display": "(036) 289-1473",
+              "dial": "+63362891473",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.nabas.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0600414000-police",
+          "agency": "Nabas Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6124",
+              "dial": "+639985986124",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.nabas.gov.ph/"
+            },
+            {
+              "display": "(036) 289-1016",
+              "dial": "+63362891016",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.nabas.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0600415000": {
       "psgc": "0600415000",

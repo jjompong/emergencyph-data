@@ -4,7 +4,7 @@
   "provinceName": "Negros Occidental",
   "regionPsgc": "1800000000",
   "regionName": "Negros Island Region (NIR)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1804500000": {
       "psgc": "1804500000",
@@ -251,7 +251,124 @@
       "name": "City of Silay",
       "type": "city",
       "slug": "city-of-silay--negros-occidental",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1804526000-ambulance",
+          "agency": "Silay City Ambulance",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(034) 495-4745",
+              "dial": "+63344954745",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://silaycity.gov.ph/caption-silay-city-department-offices/"
+            },
+            {
+              "display": "(034) 495-4787",
+              "dial": "+63344954787",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://silaycity.gov.ph/caption-silay-city-department-offices/"
+            },
+            {
+              "display": "(034) 476-9210",
+              "dial": "+63344769210",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://silaycity.gov.ph/caption-silay-city-department-offices/"
+            },
+            {
+              "display": "(034) 476-2450",
+              "dial": "+63344762450",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://silaycity.gov.ph/caption-silay-city-department-offices/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804526000-police",
+          "agency": "Silay City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "(034) 495-0166",
+              "dial": "+63344950166",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://silaycity.gov.ph/caption-silay-city-department-offices/"
+            },
+            {
+              "display": "(034) 495-5000",
+              "dial": "+63344955000",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://silaycity.gov.ph/caption-silay-city-department-offices/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804526000-fire",
+          "agency": "Silay City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(034) 495-4727",
+              "dial": "+63344954727",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://silaycity.gov.ph/caption-silay-city-department-offices/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804526000-medical",
+          "agency": "Silay City Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(034) 495-5018",
+              "dial": "+63344955018",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://silaycity.gov.ph/caption-silay-city-department-offices/"
+            }
+          ]
+        }
+      ]
     },
     "1804527000": {
       "psgc": "1804527000",

@@ -4,7 +4,7 @@
   "provinceName": "Bukidnon",
   "regionPsgc": "1000000000",
   "regionName": "Region X (Northern Mindanao)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1001300000": {
       "psgc": "1001300000",
@@ -95,7 +95,48 @@
       "name": "City of Malaybalay",
       "type": "city",
       "slug": "city-of-malaybalay--bukidnon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1001312000-drrmo",
+          "agency": "Malaybalay CDRRMO Medical Response",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 827 6117",
+              "dial": "+639178276117",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sakata.malaybalaycity.gov.ph/wp-content/uploads/2026/10/CITIZENS_CHARTER_2025.pdf#page=179"
+            },
+            {
+              "display": "(088) 813-3611",
+              "dial": "+63888133611",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sakata.malaybalaycity.gov.ph/wp-content/uploads/2026/10/CITIZENS_CHARTER_2025.pdf#page=179"
+            },
+            {
+              "display": "(088) 813-4441",
+              "dial": "+63888134441",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sakata.malaybalaycity.gov.ph/wp-content/uploads/2026/10/CITIZENS_CHARTER_2025.pdf#page=179"
+            }
+          ]
+        }
+      ]
     },
     "1001313000": {
       "psgc": "1001313000",
@@ -109,7 +150,66 @@
       "name": "Manolo Fortich",
       "type": "municipality",
       "slug": "manolo-fortich--bukidnon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1001314000-drrmo",
+          "agency": "Manolo Fortich LDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0956 402 2605",
+              "dial": "+639564022605",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://citizenscharter.manolofortich.gov.ph/client-office/24/service-details/41"
+            },
+            {
+              "display": "0967 198 7423",
+              "dial": "+639671987423",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://citizenscharter.manolofortich.gov.ph/client-office/24/service-details/41"
+            },
+            {
+              "display": "0962 462 1458",
+              "dial": "+639624621458",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://citizenscharter.manolofortich.gov.ph/client-office/24/service-details/41"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1001314000-police",
+          "agency": "Manolo Fortich Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0916 313 7327",
+              "dial": "+639163137327",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://web.manolofortich.gov.ph/post/507/crime-prevention-tips"
+            }
+          ]
+        }
+      ]
     },
     "1001315000": {
       "psgc": "1001315000",

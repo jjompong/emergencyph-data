@@ -4,7 +4,7 @@
   "provinceName": "Misamis Oriental",
   "regionPsgc": "1000000000",
   "regionName": "Region X (Northern Mindanao)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1004300000": {
       "psgc": "1004300000",
@@ -69,6 +69,24 @@
               "notes": "Provincial Tactical Operations Center",
               "verified_at": "2026-12-11",
               "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "prov-1004300000-drrmo",
+          "agency": "Misamis Oriental PAGLAUM Hotline",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 724 5286",
+              "dial": "+639177245286",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.misamisoriental.gov.ph/wp-content/uploads/CitizensCharter/Citizens%20Charter%202024.pdf#page=323"
             }
           ]
         }
@@ -212,7 +230,109 @@
       "name": "Opol",
       "type": "municipality",
       "slug": "opol--misamis-oriental",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1004321000-drrmo",
+          "agency": "Opol DRRM Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0967 061 0573",
+              "dial": "+639670610573",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://opolmisor.gov.ph/directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1004321000-police",
+          "agency": "Opol Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0935 805 6370",
+              "dial": "+639358056370",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://opolmisor.gov.ph/directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1004321000-fire",
+          "agency": "Opol Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0975 842 9491",
+              "dial": "+639758429491",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://opolmisor.gov.ph/directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1004321000-medical",
+          "agency": "Opol Rural Health Unit / Ambulance",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0953 678 8760",
+              "dial": "+639536788760",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://opolmisor.gov.ph/directory/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1004321000-utilities",
+          "agency": "MORESCO",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0917 794 8314",
+              "dial": "+639177948314",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://opolmisor.gov.ph/directory/"
+            },
+            {
+              "display": "0999 883 8614",
+              "dial": "+639998838614",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://opolmisor.gov.ph/directory/"
+            }
+          ]
+        }
+      ]
     },
     "1004322000": {
       "psgc": "1004322000",

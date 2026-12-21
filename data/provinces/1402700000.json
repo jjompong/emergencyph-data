@@ -4,7 +4,7 @@
   "provinceName": "Ifugao",
   "regionPsgc": "1400000000",
   "regionName": "Cordillera Administrative Region (CAR)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1402700000": {
       "psgc": "1402700000",
@@ -32,7 +32,80 @@
       "name": "Kiangan",
       "type": "municipality",
       "slug": "kiangan--ifugao",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1402703000-drrmo",
+          "agency": "Kiangan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 201 0799",
+              "dial": "+639172010799",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-kiangan-ifugao-news.e.gov.ph/contactus"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1402703000-police",
+          "agency": "Kiangan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0915 518 9075",
+              "dial": "+639155189075",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-kiangan-ifugao-news.e.gov.ph/contactus"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1402703000-fire",
+          "agency": "Kiangan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0936 184 4954",
+              "dial": "+639361844954",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-kiangan-ifugao-news.e.gov.ph/contactus"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1402703000-medical",
+          "agency": "Kiangan Municipal Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0916 621 6918",
+              "dial": "+639166216918",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-kiangan-ifugao-news.e.gov.ph/contactus"
+            }
+          ]
+        }
+      ]
     },
     "1402704000": {
       "psgc": "1402704000",

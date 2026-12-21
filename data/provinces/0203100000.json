@@ -4,7 +4,7 @@
   "provinceName": "Isabela",
   "regionPsgc": "0200000000",
   "regionName": "Region II (Cagayan Valley)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0203100000": {
       "psgc": "0203100000",
@@ -87,6 +87,42 @@
               "source_url": "https://provinceofisabela.gov.ph/"
             }
           ]
+        },
+        {
+          "id": "prov-0203100000-police",
+          "agency": "Isabela Police Provincial Office",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 501 8212",
+              "dial": "+639175018212",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "prov-0203100000-fire",
+          "agency": "Isabela Provincial Fire Office",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0916 556 2881",
+              "dial": "+639165562881",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
         }
       ]
     },
@@ -95,49 +131,434 @@
       "name": "Alicia",
       "type": "municipality",
       "slug": "alicia--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203101000-drrmo",
+          "agency": "Alicia Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0997 609 7679",
+              "dial": "+639976097679",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203101000-police",
+          "agency": "Alicia Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 819 6449",
+              "dial": "+639178196449",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203101000-fire",
+          "agency": "Alicia Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0966 935 1144",
+              "dial": "+639669351144",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203102000": {
       "psgc": "0203102000",
       "name": "Angadanan",
       "type": "municipality",
       "slug": "angadanan--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203102000-drrmo",
+          "agency": "Angadanan Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0927 142 8226",
+              "dial": "+639271428226",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203102000-police",
+          "agency": "Angadanan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5256",
+              "dial": "+639985985256",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203102000-fire",
+          "agency": "Angadanan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 022 3236",
+              "dial": "+639550223236",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203103000": {
       "psgc": "0203103000",
       "name": "Aurora",
       "type": "municipality",
       "slug": "aurora--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203103000-drrmo",
+          "agency": "Aurora Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 539 7151",
+              "dial": "+639175397151",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203103000-police",
+          "agency": "Aurora Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 147 3463",
+              "dial": "+639171473463",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203103000-fire",
+          "agency": "Aurora Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0968 293 2686",
+              "dial": "+639682932686",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203104000": {
       "psgc": "0203104000",
       "name": "Benito Soliven",
       "type": "municipality",
       "slug": "benito-soliven--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203104000-drrmo",
+          "agency": "Benito Soliven Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0966 783 3357",
+              "dial": "+639667833357",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203104000-police",
+          "agency": "Benito Soliven Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 508 2945",
+              "dial": "+639175082945",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203104000-fire",
+          "agency": "Benito Soliven Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0953 864 3938",
+              "dial": "+639538643938",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203105000": {
       "psgc": "0203105000",
       "name": "Burgos",
       "type": "municipality",
       "slug": "burgos--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203105000-drrmo",
+          "agency": "Burgos Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0969 157 6182",
+              "dial": "+639691576182",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203105000-police",
+          "agency": "Burgos Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0915 727 1471",
+              "dial": "+639157271471",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203105000-fire",
+          "agency": "Burgos Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 125 3320",
+              "dial": "+639171253320",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203106000": {
       "psgc": "0203106000",
       "name": "Cabagan",
       "type": "municipality",
       "slug": "cabagan--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203106000-drrmo",
+          "agency": "Cabagan Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0966 132 9009",
+              "dial": "+639661329009",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203106000-police",
+          "agency": "Cabagan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 904 0181",
+              "dial": "+639179040181",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203106000-fire",
+          "agency": "Cabagan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0997 369 3616",
+              "dial": "+639973693616",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203107000": {
       "psgc": "0203107000",
       "name": "Cabatuan",
       "type": "municipality",
       "slug": "cabatuan--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203107000-drrmo",
+          "agency": "Cabatuan Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0936 947 1537",
+              "dial": "+639369471537",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203107000-police",
+          "agency": "Cabatuan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0915 667 0205",
+              "dial": "+639156670205",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203107000-fire",
+          "agency": "Cabatuan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 510 3246",
+              "dial": "+639175103246",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203108000": {
       "psgc": "0203108000",
@@ -208,6 +629,35 @@
               ],
               "verified_at": "2026-12-11",
               "source_url": "https://cityofcauayan.gov.ph/"
+            },
+            {
+              "display": "0926 618 5717",
+              "dial": "+639266185717",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203108000-fire",
+          "agency": "Cauayan City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0926 490 5075",
+              "dial": "+639264905075",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
             }
           ]
         }
@@ -218,35 +668,310 @@
       "name": "Cordon",
       "type": "municipality",
       "slug": "cordon--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203109000-drrmo",
+          "agency": "Cordon Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 579 4645",
+              "dial": "+639175794645",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203109000-police",
+          "agency": "Cordon Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5262",
+              "dial": "+639985985262",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203109000-fire",
+          "agency": "Cordon Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0926 946 8923",
+              "dial": "+639269468923",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203110000": {
       "psgc": "0203110000",
       "name": "Dinapigue",
       "type": "municipality",
       "slug": "dinapigue--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203110000-drrmo",
+          "agency": "Dinapigue Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0919 099 0378",
+              "dial": "+639190990378",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203110000-police",
+          "agency": "Dinapigue Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5263",
+              "dial": "+639985985263",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203110000-fire",
+          "agency": "Dinapigue Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0962 558 1463",
+              "dial": "+639625581463",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203111000": {
       "psgc": "0203111000",
       "name": "Divilacan",
       "type": "municipality",
       "slug": "divilacan--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203111000-drrmo",
+          "agency": "Divilacan Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0919 892 2240",
+              "dial": "+639198922240",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203111000-police",
+          "agency": "Divilacan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5233",
+              "dial": "+639985985233",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203111000-fire",
+          "agency": "Divilacan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0946 425 4045",
+              "dial": "+639464254045",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203112000": {
       "psgc": "0203112000",
       "name": "Echague",
       "type": "municipality",
       "slug": "echague--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203112000-drrmo",
+          "agency": "Echague Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0943 132 0604",
+              "dial": "+639431320604",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203112000-police",
+          "agency": "Echague Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 681 6913",
+              "dial": "+639176816913",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203112000-fire",
+          "agency": "Echague Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 500 2585",
+              "dial": "+639175002585",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203113000": {
       "psgc": "0203113000",
       "name": "Gamu",
       "type": "municipality",
       "slug": "gamu--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203113000-drrmo",
+          "agency": "Gamu Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0977 237 0357",
+              "dial": "+639772370357",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203113000-police",
+          "agency": "Gamu Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5244",
+              "dial": "+639985985244",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203113000-fire",
+          "agency": "Gamu Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0935 458 1525",
+              "dial": "+639354581525",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203114000": {
       "psgc": "0203114000",
@@ -298,6 +1023,96 @@
               "source_url": "https://cityofilagan.gov.ph/"
             }
           ]
+        },
+        {
+          "id": "lgu-0203114000-police",
+          "agency": "Ilagan City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 145 5432",
+              "dial": "+639171455432",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203114000-fire",
+          "agency": "Ilagan City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0953 056 3939",
+              "dial": "+639530563939",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203114000-health-1",
+          "agency": "Ilagan City Health Office 1",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0977 463 8785",
+              "dial": "+639774638785",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cityofilagan.gov.ph/index.php/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203114000-health-2",
+          "agency": "Ilagan City Health Office 2",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0917 874 8988",
+              "dial": "+639178748988",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cityofilagan.gov.ph/index.php/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203114000-volunteer-fire",
+          "agency": "Ilagan Fil-Chinese Fire Volunteers",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 579 7778",
+              "dial": "+639175797778",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://cityofilagan.gov.ph/index.php/emergency-hotlines/"
+            }
+          ]
         }
       ]
     },
@@ -306,161 +1121,1528 @@
       "name": "Jones",
       "type": "municipality",
       "slug": "jones--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203115000-drrmo",
+          "agency": "Jones Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0906 557 4826",
+              "dial": "+639065574826",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203115000-police",
+          "agency": "Jones Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0935 136 6998",
+              "dial": "+639351366998",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203115000-fire",
+          "agency": "Jones Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0936 270 7515",
+              "dial": "+639362707515",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203116000": {
       "psgc": "0203116000",
       "name": "Luna",
       "type": "municipality",
       "slug": "luna--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203116000-drrmo",
+          "agency": "Luna Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0953 580 9833",
+              "dial": "+639535809833",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203116000-police",
+          "agency": "Luna Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0915 668 1499",
+              "dial": "+639156681499",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203116000-fire",
+          "agency": "Luna Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 506 5840",
+              "dial": "+639175065840",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203117000": {
       "psgc": "0203117000",
       "name": "Maconacon",
       "type": "municipality",
       "slug": "maconacon--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203117000-drrmo",
+          "agency": "Maconacon Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0927 810 3438",
+              "dial": "+639278103438",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203117000-police",
+          "agency": "Maconacon Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5234",
+              "dial": "+639985985234",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203117000-fire",
+          "agency": "Maconacon Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0970 341 9684",
+              "dial": "+639703419684",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203118000": {
       "psgc": "0203118000",
       "name": "Delfin Albano",
       "type": "municipality",
       "slug": "delfin-albano--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203118000-drrmo",
+          "agency": "Delfin Albano Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 653 3652",
+              "dial": "+639176533652",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203118000-police",
+          "agency": "Delfin Albano Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0977 801 9029",
+              "dial": "+639778019029",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203118000-fire",
+          "agency": "Delfin Albano Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0926 803 9466",
+              "dial": "+639268039466",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203119000": {
       "psgc": "0203119000",
       "name": "Mallig",
       "type": "municipality",
       "slug": "mallig--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203119000-drrmo",
+          "agency": "Mallig Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0939 978 1158",
+              "dial": "+639399781158",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203119000-police",
+          "agency": "Mallig Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0945 745 2028",
+              "dial": "+639457452028",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203119000-fire",
+          "agency": "Mallig Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0975 661 9366",
+              "dial": "+639756619366",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203120000": {
       "psgc": "0203120000",
       "name": "Naguilian",
       "type": "municipality",
       "slug": "naguilian--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203120000-drrmo",
+          "agency": "Naguilian Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0929 460 6071",
+              "dial": "+639294606071",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203120000-police",
+          "agency": "Naguilian Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5246",
+              "dial": "+639985985246",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203120000-fire",
+          "agency": "Naguilian Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0916 714 2763",
+              "dial": "+639167142763",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203121000": {
       "psgc": "0203121000",
       "name": "Palanan",
       "type": "municipality",
       "slug": "palanan--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203121000-drrmo",
+          "agency": "Palanan Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0995 938 4567",
+              "dial": "+639959384567",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203121000-police",
+          "agency": "Palanan Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0975 665 0452",
+              "dial": "+639756650452",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203121000-fire",
+          "agency": "Palanan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0953 673 2527",
+              "dial": "+639536732527",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203122000": {
       "psgc": "0203122000",
       "name": "Quezon",
       "type": "municipality",
       "slug": "quezon--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203122000-drrmo",
+          "agency": "Quezon Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0966 271 1279",
+              "dial": "+639662711279",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203122000-police",
+          "agency": "Quezon Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0906 513 1703",
+              "dial": "+639065131703",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203122000-fire",
+          "agency": "Quezon Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 309 2580",
+              "dial": "+639173092580",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203123000": {
       "psgc": "0203123000",
       "name": "Quirino",
       "type": "municipality",
       "slug": "quirino--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203123000-drrmo",
+          "agency": "Quirino Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 112 4429",
+              "dial": "+639171124429",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203123000-police",
+          "agency": "Quirino Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0916 338 4207",
+              "dial": "+639163384207",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203123000-fire",
+          "agency": "Quirino Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0927 703 1904",
+              "dial": "+639277031904",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203124000": {
       "psgc": "0203124000",
       "name": "Ramon",
       "type": "municipality",
       "slug": "ramon--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203124000-drrmo",
+          "agency": "Ramon Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0906 713 5314",
+              "dial": "+639067135314",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203124000-police",
+          "agency": "Ramon Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0906 233 7819",
+              "dial": "+639062337819",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203124000-fire",
+          "agency": "Ramon Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0906 941 1743",
+              "dial": "+639069411743",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203125000": {
       "psgc": "0203125000",
       "name": "Reina Mercedes",
       "type": "municipality",
       "slug": "reina-mercedes--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203125000-drrmo",
+          "agency": "Reina Mercedes Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0939 203 7768",
+              "dial": "+639392037768",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203125000-police",
+          "agency": "Reina Mercedes Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0935 532 8600",
+              "dial": "+639355328600",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203125000-fire",
+          "agency": "Reina Mercedes Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0955 551 9403",
+              "dial": "+639555519403",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203126000": {
       "psgc": "0203126000",
       "name": "Roxas",
       "type": "municipality",
       "slug": "roxas--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203126000-drrmo",
+          "agency": "Roxas Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 624 8898",
+              "dial": "+639176248898",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203126000-police",
+          "agency": "Roxas Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 119 5324",
+              "dial": "+639171195324",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203126000-fire",
+          "agency": "Roxas Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0935 935 1067",
+              "dial": "+639359351067",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203127000": {
       "psgc": "0203127000",
       "name": "San Agustin",
       "type": "municipality",
       "slug": "san-agustin--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203127000-drrmo",
+          "agency": "San Agustin Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0916 609 9088",
+              "dial": "+639166099088",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203127000-police",
+          "agency": "San Agustin Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5267",
+              "dial": "+639985985267",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203127000-fire",
+          "agency": "San Agustin Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0935 133 9639",
+              "dial": "+639351339639",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203128000": {
       "psgc": "0203128000",
       "name": "San Guillermo",
       "type": "municipality",
       "slug": "san-guillermo--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203128000-drrmo",
+          "agency": "San Guillermo Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0967 304 7100",
+              "dial": "+639673047100",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203128000-police",
+          "agency": "San Guillermo Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0926 475 8526",
+              "dial": "+639264758526",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203128000-fire",
+          "agency": "San Guillermo Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0968 465 5223",
+              "dial": "+639684655223",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203129000": {
       "psgc": "0203129000",
       "name": "San Isidro",
       "type": "municipality",
       "slug": "san-isidro--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203129000-drrmo",
+          "agency": "San Isidro MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0998 858 6992",
+              "dial": "+639988586992",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-san-isidro-isabela-news.e.gov.ph/ContactUs"
+            },
+            {
+              "display": "0926 943 0427",
+              "dial": "+639269430427",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-san-isidro-isabela-news.e.gov.ph/ContactUs"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203129000-police",
+          "agency": "San Isidro Police",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0977 309 9391",
+              "dial": "+639773099391",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-san-isidro-isabela-news.e.gov.ph/ContactUs"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203129000-fire",
+          "agency": "San Isidro Fire",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0966 068 9155",
+              "dial": "+639660689155",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://elgu-san-isidro-isabela-news.e.gov.ph/ContactUs"
+            }
+          ]
+        }
+      ]
     },
     "0203130000": {
       "psgc": "0203130000",
       "name": "San Manuel",
       "type": "municipality",
       "slug": "san-manuel--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203130000-fire",
+          "agency": "San Manuel Fire",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0976 269 9214",
+              "dial": "+639762699214",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanmanuelisabela.gov.ph/"
+            },
+            {
+              "display": "0939 316 2084",
+              "dial": "+639393162084",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanmanuelisabela.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203130000-medical",
+          "agency": "San Manuel Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0953 271 1555",
+              "dial": "+639532711555",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanmanuelisabela.gov.ph/"
+            },
+            {
+              "display": "0961 032 8302",
+              "dial": "+639610328302",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanmanuelisabela.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203130000-police",
+          "agency": "San Manuel Police",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0935 727 6812",
+              "dial": "+639357276812",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanmanuelisabela.gov.ph/"
+            },
+            {
+              "display": "0998 598 5249",
+              "dial": "+639985985249",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanmanuelisabela.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203130000-drrmo",
+          "agency": "San Manuel Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0935 763 2231",
+              "dial": "+639357632231",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanmanuelisabela.gov.ph/"
+            },
+            {
+              "display": "0931 011 9405",
+              "dial": "+639310119405",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanmanuelisabela.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203130000-utilities",
+          "agency": "San Manuel ISELCO II",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0956 994 6944",
+              "dial": "+639569946944",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanmanuelisabela.gov.ph/"
+            },
+            {
+              "display": "0929 663 4511",
+              "dial": "+639296634511",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sanmanuelisabela.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0203131000": {
       "psgc": "0203131000",
       "name": "San Mariano",
       "type": "municipality",
       "slug": "san-mariano--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203131000-drrmo",
+          "agency": "San Mariano Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0929 364 0006",
+              "dial": "+639293640006",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203131000-police",
+          "agency": "San Mariano Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0927 993 5330",
+              "dial": "+639279935330",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203131000-fire",
+          "agency": "San Mariano Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0926 500 3102",
+              "dial": "+639265003102",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203132000": {
       "psgc": "0203132000",
       "name": "San Mateo",
       "type": "municipality",
       "slug": "san-mateo--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203132000-drrmo",
+          "agency": "San Mateo Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0926 280 3804",
+              "dial": "+639262803804",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203132000-police",
+          "agency": "San Mateo Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 174 5655",
+              "dial": "+639171745655",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203132000-fire",
+          "agency": "San Mateo Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0927 824 9439",
+              "dial": "+639278249439",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203133000": {
       "psgc": "0203133000",
       "name": "San Pablo",
       "type": "municipality",
       "slug": "san-pablo--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203133000-drrmo",
+          "agency": "San Pablo Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0967 149 3958",
+              "dial": "+639671493958",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203133000-police",
+          "agency": "San Pablo Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5238",
+              "dial": "+639985985238",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203133000-fire",
+          "agency": "San Pablo Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0965 944 9039",
+              "dial": "+639659449039",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203134000": {
       "psgc": "0203134000",
       "name": "Santa Maria",
       "type": "municipality",
       "slug": "santa-maria--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203134000-drrmo",
+          "agency": "Santa Maria Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0939 714 3487",
+              "dial": "+639397143487",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203134000-police",
+          "agency": "Santa Maria Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0905 680 0334",
+              "dial": "+639056800334",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203134000-fire",
+          "agency": "Santa Maria Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0967 552 2866",
+              "dial": "+639675522866",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203135000": {
       "psgc": "0203135000",
       "name": "City of Santiago",
       "type": "city",
       "slug": "city-of-santiago--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203135000-drrmo",
+          "agency": "Santiago City Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0905 558 6669",
+              "dial": "+639055586669",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203135000-police",
+          "agency": "Santiago City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 840 6374",
+              "dial": "+639178406374",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203135000-fire",
+          "agency": "Santiago City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0917 500 8535",
+              "dial": "+639175008535",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203136000": {
       "psgc": "0203136000",
       "name": "Santo Tomas",
       "type": "municipality",
       "slug": "santo-tomas--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203136000-drrmo",
+          "agency": "Santo Tomas Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0960 545 4458",
+              "dial": "+639605454458",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203136000-police",
+          "agency": "Santo Tomas Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5237",
+              "dial": "+639985985237",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203136000-fire",
+          "agency": "Santo Tomas Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0905 044 6665",
+              "dial": "+639050446665",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     },
     "0203137000": {
       "psgc": "0203137000",
       "name": "Tumauini",
       "type": "municipality",
       "slug": "tumauini--isabela",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0203137000-drrmo",
+          "agency": "Tumauini Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0916 893 9388",
+              "dial": "+639168939388",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203137000-police",
+          "agency": "Tumauini Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5239",
+              "dial": "+639985985239",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0203137000-fire",
+          "agency": "Tumauini Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0953 931 8498",
+              "dial": "+639539318498",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://provinceofisabela.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

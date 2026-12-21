@@ -4,7 +4,7 @@
   "provinceName": "Nueva Vizcaya",
   "regionPsgc": "0200000000",
   "regionName": "Region II (Cagayan Valley)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0205000000": {
       "psgc": "0205000000",
@@ -102,7 +102,80 @@
       "name": "Solano",
       "type": "municipality",
       "slug": "solano--nueva-vizcaya",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0205013000-mmg",
+          "agency": "MMG Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0947 498 1746",
+              "dial": "+639474981746",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sangguniangbayan.solano.gov.ph/index.php?page=contactus"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0205013000-plt",
+          "agency": "PLT Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0920 833 5766",
+              "dial": "+639208335766",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sangguniangbayan.solano.gov.ph/index.php?page=contactus"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0205013000-trauma",
+          "agency": "Regional II Trauma and Medical Center",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0906 819 5569",
+              "dial": "+639068195569",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sangguniangbayan.solano.gov.ph/index.php?page=contactus"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0205013000-salubris",
+          "agency": "Salubris Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0917 108 0452",
+              "dial": "+639171080452",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://sangguniangbayan.solano.gov.ph/index.php?page=contactus"
+            }
+          ]
+        }
+      ]
     },
     "0205014000": {
       "psgc": "0205014000",

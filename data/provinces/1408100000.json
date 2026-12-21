@@ -4,7 +4,7 @@
   "provinceName": "Apayao",
   "regionPsgc": "1400000000",
   "regionName": "Cordillera Administrative Region (CAR)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1408100000": {
       "psgc": "1408100000",
@@ -46,7 +46,62 @@
       "name": "Luna",
       "type": "municipality",
       "slug": "luna--apayao",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1408105000-drrmo",
+          "agency": "Luna MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0975 092 6909",
+              "dial": "+639750926909",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://lunaapayao.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1408105000-police",
+          "agency": "Luna Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7730",
+              "dial": "+639985987730",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://lunaapayao.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1408105000-medical",
+          "agency": "Luna Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0905 799 2922",
+              "dial": "+639057992922",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://lunaapayao.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "1408106000": {
       "psgc": "1408106000",

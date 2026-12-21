@@ -4,14 +4,55 @@
   "provinceName": "Capiz",
   "regionPsgc": "0600000000",
   "regionName": "Region VI (Western Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0601900000": {
       "psgc": "0601900000",
       "name": "Capiz",
       "type": "province",
       "slug": "capiz",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0601900000-drrmo",
+          "agency": "Capiz PDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(036) 520-1203",
+              "dial": "+63365201203",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://capiz.gov.ph/provincial-directory/"
+            },
+            {
+              "display": "0998 477 3357",
+              "dial": "+639984773357",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://capiz.gov.ph/provincial-directory/"
+            },
+            {
+              "display": "0930 701 2206",
+              "dial": "+639307012206",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://capiz.gov.ph/provincial-directory/"
+            }
+          ]
+        }
+      ]
     },
     "0601901000": {
       "psgc": "0601901000",
@@ -130,7 +171,138 @@
       "name": "Tapaz",
       "type": "municipality",
       "slug": "tapaz--capiz",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0601917000-drrmo",
+          "agency": "Tapaz MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0908 238 2745",
+              "dial": "+639082382745",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tapaz.gov.ph/hotlines"
+            },
+            {
+              "display": "0975 254 6585",
+              "dial": "+639752546585",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tapaz.gov.ph/hotlines"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0601917000-fire",
+          "agency": "Tapaz Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(036) 620-1075",
+              "dial": "+63366201075",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tapaz.gov.ph/hotlines"
+            },
+            {
+              "display": "0967 162 8549",
+              "dial": "+639671628549",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tapaz.gov.ph/hotlines"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0601917000-police",
+          "agency": "PNP – Tapaz",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0930 533 9026",
+              "dial": "+639305339026",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tapaz.gov.ph/hotlines"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0601917000-hospital",
+          "agency": "Tapaz District Hospital",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(036) 621-5232",
+              "dial": "+63366215232",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tapaz.gov.ph/hotlines"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0601917000-primary-care",
+          "agency": "Tapaz Primary Care Facility",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0999 752 2779",
+              "dial": "+639997522779",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tapaz.gov.ph/hotlines"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0601917000-renal",
+          "agency": "Tapaz Renal Center",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0981 493 7633",
+              "dial": "+639814937633",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tapaz.gov.ph/hotlines"
+            }
+          ]
+        }
+      ]
     }
   }
 }

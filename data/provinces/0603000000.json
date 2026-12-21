@@ -4,7 +4,7 @@
   "provinceName": "Iloilo",
   "regionPsgc": "0600000000",
   "regionName": "Region VI (Western Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "0603000000": {
       "psgc": "0603000000",
@@ -127,7 +127,91 @@
       "name": "Barotac Nuevo",
       "type": "municipality",
       "slug": "barotac-nuevo--iloilo",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0603007000-drrmo",
+          "agency": "Barotac Nuevo MDRRMO Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 712 2077",
+              "dial": "+639177122077",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://djsmmc.doh.gov.ph/page/16/"
+            },
+            {
+              "display": "0963 423 4009",
+              "dial": "+639634234009",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://djsmmc.doh.gov.ph/page/16/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0603007000-fire",
+          "agency": "Barotac Nuevo Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0920 397 3435",
+              "dial": "+639203973435",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://djsmmc.doh.gov.ph/page/16/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0603007000-police",
+          "agency": "Barotac Nuevo Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6197",
+              "dial": "+639985986197",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://djsmmc.doh.gov.ph/page/16/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0603007000-medical",
+          "agency": "Barotac Nuevo Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0963 666 1705",
+              "dial": "+639636661705",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://djsmmc.doh.gov.ph/page/16/"
+            }
+          ]
+        }
+      ]
     },
     "0603008000": {
       "psgc": "0603008000",
@@ -267,7 +351,73 @@
       "name": "Miagao",
       "type": "municipality",
       "slug": "miagao--iloilo",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0603030000-drrmo",
+          "agency": "Miagao MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0966 243 0331",
+              "dial": "+639662430331",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.miagao.gov.ph/services/emergency-contacts/"
+            },
+            {
+              "display": "0963 986 6435",
+              "dial": "+639639866435",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.miagao.gov.ph/services/emergency-contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0603030000-police",
+          "agency": "Miagao Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6217",
+              "dial": "+639985986217",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.miagao.gov.ph/services/emergency-contacts/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0603030000-fire",
+          "agency": "Miagao Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0912 083 3826",
+              "dial": "+639120833826",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.miagao.gov.ph/services/emergency-contacts/"
+            }
+          ]
+        }
+      ]
     },
     "0603031000": {
       "psgc": "0603031000",
