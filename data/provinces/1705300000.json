@@ -4,7 +4,7 @@
   "provinceName": "Palawan",
   "regionPsgc": "1700000000",
   "regionName": "MIMAROPA Region",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "1705300000": {
       "psgc": "1705300000",
@@ -180,7 +180,109 @@
       "type": "huc",
       "slug": "city-of-puerto-princesa--palawan",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1731500000-drrmo",
+          "agency": "Kilos Agad Action Center",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(048) 434-9426",
+              "dial": "+63484349426",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/puerto-princesa-baywalk-promenade"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1731500000-fire",
+          "agency": "Puerto Princesa Fire Department",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(048) 434-2076",
+              "dial": "+63484342076",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/puerto-princesa-baywalk-promenade"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1731500000-police",
+          "agency": "Puerto Princesa City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "(048) 434-9890",
+              "dial": "+63484349890",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/puerto-princesa-baywalk-promenade"
+            },
+            {
+              "display": "(048) 434-9889",
+              "dial": "+63484349889",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/puerto-princesa-baywalk-promenade"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1731500000-maritime-police",
+          "agency": "Puerto Princesa Maritime Police",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "(048) 433-3262",
+              "dial": "+63484333262",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/puerto-princesa-baywalk-promenade"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1731500000-medical",
+          "agency": "Philippine Red Cross – Puerto Princesa",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(048) 433-6362",
+              "dial": "+63484336362",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/puerto-princesa-baywalk-promenade"
+            }
+          ]
+        }
+      ]
     }
   }
 }

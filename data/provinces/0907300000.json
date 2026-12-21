@@ -4,7 +4,7 @@
   "provinceName": "Zamboanga del Sur",
   "regionPsgc": "0900000000",
   "regionName": "Region IX (Zamboanga Peninsula)",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "locations": {
     "0907300000": {
       "psgc": "0907300000",
@@ -315,7 +315,59 @@
       "type": "huc",
       "slug": "city-of-zamboanga--zamboanga-del-sur",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0931700000-drrmo",
+          "agency": "Zamboanga City Emergency Operations Center",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 711 3536",
+              "dial": "+639177113536",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://zamboangacity.gov.ph/wp-content/uploads/2026/03/LGU-ZAMBOANGA_CITIZENS-CHARTER-1ST-EDITION-2026_compressed.pdf#page=264"
+            },
+            {
+              "display": "(062) 955-9601",
+              "dial": "+63629559601",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://zamboangacity.gov.ph/wp-content/uploads/2026/03/LGU-ZAMBOANGA_CITIZENS-CHARTER-1ST-EDITION-2026_compressed.pdf#page=264"
+            },
+            {
+              "display": "(062) 990-1171",
+              "dial": "+63629901171",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://zamboangacity.gov.ph/wp-content/uploads/2026/03/LGU-ZAMBOANGA_CITIZENS-CHARTER-1ST-EDITION-2026_compressed.pdf#page=264"
+            },
+            {
+              "display": "0918 935 7858",
+              "dial": "+639189357858",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://zamboangacity.gov.ph/wp-content/uploads/2026/03/LGU-ZAMBOANGA_CITIZENS-CHARTER-1ST-EDITION-2026_compressed.pdf#page=264"
+            }
+          ]
+        }
+      ]
     }
   }
 }

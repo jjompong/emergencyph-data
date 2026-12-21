@@ -16,6 +16,7 @@ schemas/
   hotlines.schema.json     # Draft 2020-12 JSON Schema
 data/
   locations.psgc.json      # Canonical 1,724 PSA Q2 2026 locations + coordinates + aliases
+  lgu-pages.json           # Official page identities by PSGC, separate from phone evidence
   national.json            # National Unified 911, Red Cross 143, NDRRMC, PNP, BFP, PCG, NCMH
   regions.json             # 18 PSA regions (including MMDA for NCR)
   ncr.json                 # 17 NCR LGUs (16 HUCs + Pateros)
@@ -33,6 +34,8 @@ dist/data/                 # Compiled static output (ignored in Git, consumed by
 Requires **Node.js 22+**.
 
 ```bash
+npm run pages -- 0331400000   # Look up government links for an LGU
+npm run pages -- --missing    # List places awaiting page research
 npm run validate       # Validate schema, PH telecom rules, PSGC integrity, and source URLs
 npm run build          # Compile dist/data/manifest.json, search-index.json, national.json, and 83 shards
 npm test               # Run all unit & build tests

@@ -4,7 +4,7 @@
   "provinceName": "Nueva Ecija",
   "regionPsgc": "0300000000",
   "regionName": "Region III (Central Luzon)",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "locations": {
     "0304900000": {
       "psgc": "0304900000",
@@ -907,6 +907,42 @@
               ],
               "verified_at": "2026-12-20",
               "source_url": "https://sjc.gov.ph/public/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0304926000-medical",
+          "agency": "Ospital ng Lungsod ng San Jose",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(044) 456-6671",
+              "dial": "+63444566671",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sjc.gov.ph/public/about"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0304926000-utilities",
+          "agency": "SAJELCO",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "(044) 940-5818",
+              "dial": "+63449405818",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sjc.gov.ph/public/about"
             }
           ]
         }

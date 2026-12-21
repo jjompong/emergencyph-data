@@ -4,7 +4,7 @@
   "provinceName": "South Cotabato",
   "regionPsgc": "1200000000",
   "regionName": "Region XII (SOCCSKSARGEN)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "1206300000": {
       "psgc": "1206300000",
@@ -96,7 +96,26 @@
       "type": "huc",
       "slug": "city-of-general-santos--south-cotabato",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1230800000-prc-blood",
+          "agency": "Red Cross Blood Center – General Santos",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(083) 552-4323",
+              "dial": "+63835524323",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://redcross.org.ph/give-blood/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

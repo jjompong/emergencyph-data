@@ -7,6 +7,7 @@ import {
   isValidCalendarDate,
   validatePhoneEntry,
 } from "./lib/telecom.mjs";
+import { indexPages, checkFacebookSource } from "./lib/lgu-pages.mjs";
 import { isValidLocationSlug } from "./lib/slug.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -68,6 +69,8 @@ function validateContactsArray(contacts, ctx, state) {
       const numCtx = `${agencyCtx}.numbers[${nIdx}]`;
       const res = validatePhoneEntry(num, { context: numCtx, referenceDate });
       errors.push(...res.errors);
+      const pageError = checkFacebookSource(num?.source_url, state.psgc, state.pageOwners);
+      if (pageError) errors.push(numCtx + ": " + pageError);
       warnings.push(...res.warnings);
       if (res.staleness) {
         stalenessCounts[res.staleness.bucket]++;
@@ -109,6 +112,10 @@ export function validateDataset({
   const spine = JSON.parse(fs.readFileSync(spinePath, "utf8"));
   const spineByPsgc = new Map(spine.locations.map((l) => [l.psgc, l]));
   const regionByPsgc = new Map(spine.regions.map((r) => [r.psgc, r]));
+
+  const pageFile = path.join(dataDir, "lgu-pages.json");
+  const pages = fs.existsSync(pageFile) ? JSON.parse(fs.readFileSync(pageFile, "utf8")) : null;
+  const pageOwners = indexPages(pages, spineByPsgc, referenceDate, errors);
 
   // Track landline/mobile dials across distinct LGU PSGC codes to flag duplicates
   const globalLguDials = new Map();
@@ -253,6 +260,8 @@ export function validateDataset({
       }
 
       validateContactsArray(loc.contacts, locCtx, {
+        psgc: psgcKey,
+        pageOwners,
         errors,
         warnings,
         stalenessCounts,
@@ -295,6 +304,8 @@ export function validateDataset({
     warnings,
     stalenessCounts,
     tierCounts,
+    pageCount: pageOwners.size,
+    pageLocations: new Set(pageOwners.values()).size,
     totalLocations: spine.locations.length,
     shardCount: shardFiles.length,
   };
@@ -314,6 +325,7 @@ if (
   console.log(
     `Source tiers: Tier A=${result.tierCounts.tierA}, Tier B=${result.tierCounts.tierB}`
   );
+  console.log("Registered Facebook pages:", result.pageCount, "across", result.pageLocations, "locations.");
   if (result.warnings.length > 0) {
     console.warn(`\nWarnings (${result.warnings.length}):`);
     for (const w of result.warnings) console.warn(`  - ${w}`);

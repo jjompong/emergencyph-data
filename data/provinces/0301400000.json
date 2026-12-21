@@ -4,7 +4,7 @@
   "provinceName": "Bulacan",
   "regionPsgc": "0300000000",
   "regionName": "Region III (Central Luzon)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "0301400000": {
       "psgc": "0301400000",
@@ -322,7 +322,62 @@
       "name": "Doña Remedios Trinidad",
       "type": "municipality",
       "slug": "dona-remedios-trinidad--bulacan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0301424000-drrmo",
+          "agency": "Doña Remedios Trinidad MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0956 679 6848",
+              "dial": "+639566796848",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.drtbulacan.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0301424000-police",
+          "agency": "Doña Remedios Trinidad Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5379",
+              "dial": "+639985985379",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.drtbulacan.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0301424000-fire",
+          "agency": "Doña Remedios Trinidad Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0926 281 0638",
+              "dial": "+639262810638",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.drtbulacan.gov.ph/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

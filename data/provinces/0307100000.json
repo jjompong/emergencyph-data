@@ -4,7 +4,7 @@
   "provinceName": "Zambales",
   "regionPsgc": "0300000000",
   "regionName": "Region III (Central Luzon)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "0307100000": {
       "psgc": "0307100000",
@@ -110,7 +110,44 @@
       "type": "huc",
       "slug": "city-of-olongapo--zambales",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0331400000-drrmo",
+          "agency": "Olongapo Rescue (DRRMO)",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0998 593 7446",
+              "dial": "+639985937446",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://olongapocity.gov.ph/emergency-hotlines/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0331400000-disaster-office",
+          "agency": "Olongapo Disaster Management Office",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0998 536 7121",
+              "dial": "+639985367121",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://olongapocity.gov.ph/emergency-hotlines/"
+            }
+          ]
+        }
+      ]
     }
   }
 }

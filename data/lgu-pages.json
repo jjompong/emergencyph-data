@@ -1,0 +1,146 @@
+{
+  "1030900000": [
+    {
+      "agency": "Iligan City Government",
+      "page_url": "https://www.facebook.com/iligancitygovernment",
+      "evidence_url": "https://iligan.gov.ph/forresidents/hotelinedirectory",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "1230800000": [
+    {
+      "agency": "General Santos Public Safety Office",
+      "page_url": "https://www.facebook.com/pso.gensanlgu",
+      "evidence_url": "https://gensantos.gov.ph/?preset=dept:pso&slug=details",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "1381300000": [
+    {
+      "agency": "Quezon City Disaster Risk Reduction and Management Council",
+      "page_url": "https://www.facebook.com/qcdrrmc",
+      "evidence_url": "https://quezoncity.gov.ph/departments/quezon-city-disaster-and-risk-reduction-management-office/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "1400110000": [
+    {
+      "agency": "Lagangilang Public Information Center",
+      "page_url": "https://www.facebook.com/piolagangilang",
+      "evidence_url": "https://elgu-lagangilang-abra-news.e.gov.ph/emergencyhotlines",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "1400111000": [
+    {
+      "agency": "Municipal Government of Lagayan, Abra",
+      "page_url": "https://www.facebook.com/profile.php?id=100090453110663",
+      "evidence_url": "https://elgu-lagayan-abra-news.e.gov.ph/home",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "1400126000": [
+    {
+      "agency": "Municipal Government of Tubo, Abra",
+      "page_url": "https://www.facebook.com/TuboAbraofficial1",
+      "evidence_url": "https://www.tuboabra.gov.ph/for-immediate-response-during-emergencies-please-contact-the-emergency-hotline-of-our-local-government-unit/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "1630400000": [
+    {
+      "agency": "Sangguniang Panlungsod of Butuan",
+      "page_url": "https://www.facebook.com/spbutuancity",
+      "evidence_url": "https://sp.butuan.gov.ph/contact-us/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "1731500000": [
+    {
+      "agency": "Puerto Princesa City Government",
+      "page_url": "https://www.facebook.com/puertoprincesaph",
+      "evidence_url": "https://puertoprincesa.ph/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0301424000": [
+    {
+      "agency": "Doña Remedios Trinidad Public Information Office",
+      "page_url": "https://www.facebook.com/drtbulacanpio",
+      "evidence_url": "https://www.drtbulacan.gov.ph/",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "agency": "Doña Remedios Trinidad Municipal Police Station",
+      "page_url": "https://www.facebook.com/drtmps",
+      "evidence_url": "https://www.drtbulacan.gov.ph/",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "agency": "Doña Remedios Trinidad MDRRMO",
+      "page_url": "https://www.facebook.com/p/Mdrrmo-Do%C3%B1a-Remedios-Trinidad-100092560278596",
+      "evidence_url": "https://www.drtbulacan.gov.ph/",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "agency": "Doña Remedios Trinidad Fire Station",
+      "page_url": "https://www.facebook.com/drtfs410",
+      "evidence_url": "https://www.drtbulacan.gov.ph/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0304926000": [
+    {
+      "agency": "San Jose City Government, Nueva Ecija",
+      "page_url": "https://www.facebook.com/officialsanjosecityNE",
+      "evidence_url": "https://www.sjc.gov.ph/public/about",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0331400000": [
+    {
+      "agency": "Olongapo City Public Affairs Office",
+      "page_url": "https://www.facebook.com/olongapopublicaffairs",
+      "evidence_url": "https://olongapocity.gov.ph/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0405811000": [
+    {
+      "agency": "San Mateo Public Information Office, Rizal",
+      "page_url": "https://www.facebook.com/sanmateorizalPIO",
+      "evidence_url": "https://www.sanmateo.gov.ph/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0701243000": [
+    {
+      "agency": "Municipal Government of Talibon",
+      "page_url": "https://www.facebook.com/TalibonOfficialPage",
+      "evidence_url": "https://talibon.gov.ph/news-and-updates/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0806017000": [
+    {
+      "agency": "Municipal Government of Santa Rita, Samar",
+      "page_url": "https://www.facebook.com/lgu.staritasamar",
+      "evidence_url": "https://santarita.gov.ph/",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "agency": "Santa Rita Fire Station, Samar",
+      "page_url": "https://www.facebook.com/StaRitaFireStation",
+      "evidence_url": "https://santarita.gov.ph/emergency-and-safety/",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "0806020000": [
+    {
+      "agency": "Municipal Government of Tarangnan",
+      "page_url": "https://www.facebook.com/lgutarangnan",
+      "evidence_url": "https://lgutarangnan.gov.ph/municipal-profile",
+      "checked_at": "2026-12-21"
+    }
+  ]
+}

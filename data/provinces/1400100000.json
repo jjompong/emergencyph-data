@@ -4,7 +4,7 @@
   "provinceName": "Abra",
   "regionPsgc": "1400000000",
   "regionName": "Cordillera Administrative Region (CAR)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "1400100000": {
       "psgc": "1400100000",
@@ -81,7 +81,122 @@
       "name": "Lagangilang",
       "type": "municipality",
       "slug": "lagangilang--abra",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1400110000-drrmo",
+          "agency": "Lagangilang MDRRMC",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0916 524 6694",
+              "dial": "+639165246694",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-lagangilang-abra-news.e.gov.ph/emergencyhotlines"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1400110000-police",
+          "agency": "Lagangilang Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 7699",
+              "dial": "+639985987699",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-lagangilang-abra-news.e.gov.ph/emergencyhotlines"
+            },
+            {
+              "display": "0905 416 1982",
+              "dial": "+639054161982",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-lagangilang-abra-news.e.gov.ph/emergencyhotlines"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1400110000-fire",
+          "agency": "Lagangilang Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0916 953 8194",
+              "dial": "+639169538194",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-lagangilang-abra-news.e.gov.ph/emergencyhotlines"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1400110000-medical",
+          "agency": "Lagangilang Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0905 452 5517",
+              "dial": "+639054525517",
+              "type": "mobile",
+              "carrier": "globe",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-lagangilang-abra-news.e.gov.ph/emergencyhotlines"
+            },
+            {
+              "display": "0909 312 6776",
+              "dial": "+639093126776",
+              "type": "mobile",
+              "carrier": "smart",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-lagangilang-abra-news.e.gov.ph/emergencyhotlines"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1400110000-utilities",
+          "agency": "ABRECO Lagangilang Sub Office",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0967 660 4347",
+              "dial": "+639676604347",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://elgu-lagangilang-abra-news.e.gov.ph/emergencyhotlines"
+            }
+          ]
+        }
+      ]
     },
     "1400111000": {
       "psgc": "1400111000",

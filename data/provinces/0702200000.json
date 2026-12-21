@@ -4,7 +4,7 @@
   "provinceName": "Cebu",
   "regionPsgc": "0700000000",
   "regionName": "Region VII (Central Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "0702200000": {
       "psgc": "0702200000",
@@ -538,7 +538,62 @@
       "type": "huc",
       "slug": "city-of-lapu-lapu--cebu",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0731100000-drrmo",
+          "agency": "Lapu-Lapu Nerve Command Center",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(032) 431-3771",
+              "dial": "+63324313771",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/hoops-dome"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0731100000-fire",
+          "agency": "Lapu-Lapu City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "(032) 340-0252",
+              "dial": "+63323400252",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/hoops-dome"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0731100000-police",
+          "agency": "Lapu-Lapu City Police Office",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "(032) 341-1311",
+              "dial": "+63323411311",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/hoops-dome"
+            }
+          ]
+        }
+      ]
     },
     "0731300000": {
       "psgc": "0731300000",

@@ -196,7 +196,8 @@ test("flags duplicate numbers across unrelated LGUs", () => {
       },
     ];
     fs.writeFileSync(ncrPath, JSON.stringify(ncr, null, 2));
-    const res = validateDataset({ dataDir: tmpDir, referenceDate: REF_DATE });
+    const res = validateDataset({ dataDir: tmpDir });
+    assert.deepEqual(res.errors, []);
     assert.ok(res.warnings.some((w) => w.includes("+63286430000")));
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });

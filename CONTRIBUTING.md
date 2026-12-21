@@ -31,3 +31,27 @@ Thank you for helping keep Philippine emergency numbers accurate and easy to rea
    npm run build
    ```
 5. Keep each PR scoped to one province or LGU where practical, and summarize what you verified in the PR description.
+
+## Review a public Facebook source
+
+Look up the location by exact PSGC or slug, for example
+`npm run --silent pages -- 0331400000`. Use `--missing` to find places
+that still need an official page. The lookup also gives the owning data file.
+
+1. Check a government website that names or links the office’s public page.
+   Check the page itself for a change in ownership or service area.
+   In `data/lgu-pages.json`, record the office, canonical page URL, government
+   evidence URL and date of the identity check under the matching PSGC.
+   Preserve distinct offices at the same LGU. Use a public page, never a personal account.
+2. For each number, prefer the exact government directory listing. If only Facebook
+   supplies the number, cite its public `/{page}/posts/{post-id}` permalink.
+   Check the date and purpose of the notice and look for later corrections.
+   Avoid temporary storm notices, staff numbers and contradictory listings.
+   A registry entry alone does not authorize a hotline. Do not place test calls.
+3. Review the proposed dial digits, area, service and channel against the source.
+   Record the date of the number check in `verified_at`. Keep the identity check
+   separate in `checked_at`. Exclude submitter details, private reports and screenshots
+   from the public change. Ask a maintainer to review the evidence before merging.
+
+The registry stays out of the web bundle. Validation checks the PSGC and page
+for Facebook posts. It cannot verify current page ownership or working phone lines.

@@ -4,7 +4,7 @@
   "provinceName": "Lanao del Norte",
   "regionPsgc": "1000000000",
   "regionName": "Region X (Northern Mindanao)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "1003500000": {
       "psgc": "1003500000",
@@ -173,7 +173,95 @@
       "type": "huc",
       "slug": "city-of-iligan--lanao-del-norte",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1030900000-drrmo",
+          "agency": "Iligan City CDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0997 726 2692",
+              "dial": "+639977262692",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://iligan.gov.ph/forresidents/hotelinedirectory"
+            },
+            {
+              "display": "0929 466 5777",
+              "dial": "+639294665777",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://iligan.gov.ph/forresidents/hotelinedirectory"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1030900000-fire",
+          "agency": "Iligan Fire Stations",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0930 116 5433",
+              "dial": "+639301165433",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://iligan.gov.ph/forresidents/hotelinedirectory"
+            },
+            {
+              "display": "0967 871 4388",
+              "dial": "+639678714388",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://iligan.gov.ph/forresidents/hotelinedirectory"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1030900000-police",
+          "agency": "Iligan City Police Office",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0917 712 7411",
+              "dial": "+639177127411",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://iligan.gov.ph/forresidents/hotelinedirectory"
+            },
+            {
+              "display": "0998 955 3538",
+              "dial": "+639989553538",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://iligan.gov.ph/forresidents/hotelinedirectory"
+            }
+          ]
+        }
+      ]
     }
   }
 }

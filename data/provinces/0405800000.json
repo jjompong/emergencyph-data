@@ -4,7 +4,7 @@
   "provinceName": "Rizal",
   "regionPsgc": "0400000000",
   "regionName": "Region IV-A (CALABARZON)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "0405800000": {
       "psgc": "0405800000",
@@ -134,7 +134,66 @@
       "name": "San Mateo",
       "type": "municipality",
       "slug": "san-mateo--rizal",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0405811000-fire",
+          "agency": "San Mateo Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0963 020 3591",
+              "dial": "+639630203591",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sanmateo.gov.ph/"
+            },
+            {
+              "display": "0977 605 5866",
+              "dial": "+639776055866",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sanmateo.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0405811000-police",
+          "agency": "San Mateo Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5728",
+              "dial": "+639985985728",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sanmateo.gov.ph/"
+            },
+            {
+              "display": "0917 112 9995",
+              "dial": "+639171129995",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://www.sanmateo.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0405812000": {
       "psgc": "0405812000",

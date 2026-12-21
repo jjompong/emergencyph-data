@@ -4,7 +4,7 @@
   "provinceName": "Samar",
   "regionPsgc": "0800000000",
   "regionName": "Region VIII (Eastern Visayas)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "0806000000": {
       "psgc": "0806000000",
@@ -130,7 +130,80 @@
       "name": "Santa Rita",
       "type": "municipality",
       "slug": "santa-rita--samar",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0806017000-drrmo",
+          "agency": "Santa Rita MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0927 550 5093",
+              "dial": "+639275505093",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://santarita.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806017000-police",
+          "agency": "Santa Rita Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0936 325 9754",
+              "dial": "+639363259754",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://santarita.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806017000-medical",
+          "agency": "Santa Rita Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0927 531 6384",
+              "dial": "+639275316384",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://santarita.gov.ph/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806017000-utilities",
+          "agency": "SAMELCO",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0927 492 4893",
+              "dial": "+639274924893",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://santarita.gov.ph/"
+            }
+          ]
+        }
+      ]
     },
     "0806018000": {
       "psgc": "0806018000",
@@ -151,7 +224,116 @@
       "name": "Tarangnan",
       "type": "municipality",
       "slug": "tarangnan--samar",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0806020000-drrmo",
+          "agency": "Tarangnan MDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 133 7985",
+              "dial": "+639171337985",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://lgutarangnan.gov.ph/municipal-profile"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806020000-police",
+          "agency": "Tarangnan Municipal Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 6592",
+              "dial": "+639985986592",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://lgutarangnan.gov.ph/municipal-profile"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806020000-fire",
+          "agency": "Tarangnan Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0975 018 7129",
+              "dial": "+639750187129",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://lgutarangnan.gov.ph/municipal-profile"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806020000-coast-guard",
+          "agency": "Tarangnan Coast Guard",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0915 336 5068",
+              "dial": "+639153365068",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://lgutarangnan.gov.ph/municipal-profile"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806020000-medical",
+          "agency": "Tarangnan Rural Health Unit",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0976 327 3607",
+              "dial": "+639763273607",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://lgutarangnan.gov.ph/municipal-profile"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806020000-utilities",
+          "agency": "SAMELCO I",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0917 310 2881",
+              "dial": "+639173102881",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://lgutarangnan.gov.ph/municipal-profile"
+            }
+          ]
+        }
+      ]
     },
     "0806021000": {
       "psgc": "0806021000",

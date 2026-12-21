@@ -4,7 +4,7 @@
   "provinceName": "Agusan del Norte",
   "regionPsgc": "1600000000",
   "regionName": "Region XIII (Caraga)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-21",
   "locations": {
     "1600200000": {
       "psgc": "1600200000",
@@ -96,7 +96,37 @@
       "type": "huc",
       "slug": "city-of-butuan--agusan-del-norte",
       "skipProvinceFallback": true,
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1630400000-prc-blood",
+          "agency": "Red Cross Blood Center – Butuan",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(085) 342-8521",
+              "dial": "+63853428521",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://redcross.org.ph/give-blood/"
+            },
+            {
+              "display": "0917 621 0881",
+              "dial": "+639176210881",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-21",
+              "source_url": "https://redcross.org.ph/give-blood/"
+            }
+          ]
+        }
+      ]
     }
   }
 }
