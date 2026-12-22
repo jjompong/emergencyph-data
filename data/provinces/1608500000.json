@@ -4,14 +4,34 @@
   "provinceName": "Dinagat Islands",
   "regionPsgc": "1600000000",
   "regionName": "Region XIII (Caraga)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1608500000": {
       "psgc": "1608500000",
       "name": "Dinagat Islands",
       "type": "province",
       "slug": "dinagat-islands",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1608500000-utilities",
+          "agency": "Dinagat Island Electric Cooperative (DIELCO) Main Office",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0921 683 1753",
+              "dial": "+639216831753",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://dielcoinc.com/about/",
+              "notes": "Electric cooperative office. Hours unconfirmed."
+            }
+          ]
+        }
+      ]
     },
     "1608501000": {
       "psgc": "1608501000",
@@ -39,14 +59,54 @@
       "name": "Libjo",
       "type": "municipality",
       "slug": "libjo--dinagat-islands",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1608504000-utilities",
+          "agency": "DIELCO Libjo Sub-Office",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0981 519 9182",
+              "dial": "+639815199182",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://dielcoinc.com/about/",
+              "notes": "Electric cooperative office. Hours unconfirmed."
+            }
+          ]
+        }
+      ]
     },
     "1608505000": {
       "psgc": "1608505000",
       "name": "Loreto",
       "type": "municipality",
       "slug": "loreto--dinagat-islands",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1608505000-utilities",
+          "agency": "DIELCO Loreto Service Center",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0919 750 4134",
+              "dial": "+639197504134",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://dielcoinc.com/about/",
+              "notes": "Electric cooperative office. Hours unconfirmed."
+            }
+          ]
+        }
+      ]
     },
     "1608506000": {
       "psgc": "1608506000",

@@ -190,6 +190,37 @@
               "source_url": "https://sakata.malaybalaycity.gov.ph/wp-content/uploads/2026/10/CITIZENS_CHARTER_2025.pdf#page=179"
             }
           ]
+        },
+        {
+          "id": "lgu-1001312000-utilities",
+          "agency": "BUSECO Malaybalay City Branch",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0998 843 8335",
+              "dial": "+639988438335",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.buseco.coop/",
+              "notes": "Electric cooperative office. Hours unconfirmed."
+            },
+            {
+              "display": "0917 192 2646",
+              "dial": "+639171922646",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.buseco.coop/",
+              "notes": "Electric cooperative office. Hours unconfirmed."
+            }
+          ]
         }
       ]
     },
@@ -263,6 +294,37 @@
               "source_url": "https://web.manolofortich.gov.ph/post/507/crime-prevention-tips"
             }
           ]
+        },
+        {
+          "id": "lgu-1001314000-utilities",
+          "agency": "BUSECO Manolo Fortich Branch",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0998 843 8334",
+              "dial": "+639988438334",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.buseco.coop/",
+              "notes": "Electric cooperative office. Hours unconfirmed."
+            },
+            {
+              "display": "0917 192 2461",
+              "dial": "+639171922461",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.buseco.coop/",
+              "notes": "Electric cooperative office. Hours unconfirmed."
+            }
+          ]
         }
       ]
     },
@@ -271,7 +333,81 @@
       "name": "Maramag",
       "type": "municipality",
       "slug": "maramag--bukidnon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1001315000-utilities",
+          "agency": "FIBECO Tawag Center",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0917 795 1451",
+              "dial": "+639177951451",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://fibeco.ph/contact_us.php"
+            },
+            {
+              "display": "0962 990 7065",
+              "dial": "+639629907065",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://fibeco.ph/contact_us.php"
+            },
+            {
+              "display": "0950 768 6902",
+              "dial": "+639507686902",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://fibeco.ph/contact_us.php"
+            },
+            {
+              "display": "0950 768 6903",
+              "dial": "+639507686903",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://fibeco.ph/contact_us.php"
+            },
+            {
+              "display": "0995 523 5651",
+              "dial": "+639955235651",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://fibeco.ph/contact_us.php"
+            },
+            {
+              "display": "0995 523 5646",
+              "dial": "+639955235646",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://fibeco.ph/contact_us.php"
+            }
+          ]
+        }
+      ]
     },
     "1001316000": {
       "psgc": "1001316000",
@@ -292,7 +428,27 @@
       "name": "San Fernando",
       "type": "municipality",
       "slug": "san-fernando--bukidnon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1001318000-drrmo",
+          "agency": "San Fernando MDRRMO Office",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 114 1069",
+              "dial": "+639171141069",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://lgusanfernandobuk.gov.ph/wp-content/uploads/2023/03/1.-Citizens-Charter-2022-2nd-Edition.pdf#page=158",
+              "notes": "Municipal office. Emergency dispatch and hours unconfirmed."
+            }
+          ]
+        }
+      ]
     },
     "1001319000": {
       "psgc": "1001319000",

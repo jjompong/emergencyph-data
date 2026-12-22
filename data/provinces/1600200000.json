@@ -29,6 +29,24 @@
               "source_url": "https://pia.gov.ph/news/agusan-norte-stands-ready-responsive-as-magnitude-7-6-earthquake-strikes/"
             }
           ]
+        },
+        {
+          "id": "prov-1600200000-coast-guard",
+          "agency": "Coast Guard Station Agusan del Norte",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0945 244 6348",
+              "dial": "+639452446348",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pia.gov.ph/news/agusan-del-norte-strengthens-preparedness-measures-to-protect-residents-from-severe-tropical-storm-tino/"
+            }
+          ]
         }
       ]
     },
@@ -53,6 +71,24 @@
               ],
               "verified_at": "2026-12-22",
               "source_url": "https://pia.gov.ph/news/agusan-norte-stands-ready-responsive-as-magnitude-7-6-earthquake-strikes/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600201000-coast-guard",
+          "agency": "Coast Guard Sub-Station Buenavista",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0938 033 0573",
+              "dial": "+639380330573",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pia.gov.ph/news/agusan-del-norte-strengthens-preparedness-measures-to-protect-residents-from-severe-tropical-storm-tino/"
             }
           ]
         }
@@ -90,6 +126,24 @@
               ],
               "verified_at": "2026-12-22",
               "source_url": "https://pia.gov.ph/news/agusan-norte-stands-ready-responsive-as-magnitude-7-6-earthquake-strikes/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600203000-coast-guard",
+          "agency": "Coast Guard Sub-Station Cabadbaran",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0956 381 6637",
+              "dial": "+639563816637",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pia.gov.ph/news/agusan-del-norte-strengthens-preparedness-measures-to-protect-residents-from-severe-tropical-storm-tino/"
             }
           ]
         }
@@ -140,6 +194,24 @@
               "source_url": "https://pia.gov.ph/news/agusan-norte-stands-ready-responsive-as-magnitude-7-6-earthquake-strikes/"
             }
           ]
+        },
+        {
+          "id": "lgu-1600204000-coast-guard",
+          "agency": "Coast Guard Sub-Station Carmen",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0917 762 8411",
+              "dial": "+639177628411",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pia.gov.ph/news/agusan-del-norte-strengthens-preparedness-measures-to-protect-residents-from-severe-tropical-storm-tino/"
+            }
+          ]
         }
       ]
     },
@@ -164,6 +236,24 @@
               ],
               "verified_at": "2026-12-22",
               "source_url": "https://pia.gov.ph/news/agusan-norte-stands-ready-responsive-as-magnitude-7-6-earthquake-strikes/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600205000-coast-guard",
+          "agency": "Coast Guard Sub-Station Jabonga",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0951 636 5158",
+              "dial": "+639516365158",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pia.gov.ph/news/agusan-del-norte-strengthens-preparedness-measures-to-protect-residents-from-severe-tropical-storm-tino/"
             }
           ]
         }
@@ -253,6 +343,24 @@
               ],
               "verified_at": "2026-12-22",
               "source_url": "https://pia.gov.ph/news/agusan-norte-stands-ready-responsive-as-magnitude-7-6-earthquake-strikes/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1600208000-coast-guard",
+          "agency": "Coast Guard Sub-Station Magallanes",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0936 209 1835",
+              "dial": "+639362091835",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pia.gov.ph/news/agusan-del-norte-strengthens-preparedness-measures-to-protect-residents-from-severe-tropical-storm-tino/"
             }
           ]
         }
@@ -446,6 +554,24 @@
               ],
               "verified_at": "2026-12-21",
               "source_url": "https://sp.butuan.gov.ph/articles/butuan-cdrrmd-emergency-operations-center-eoc-naka-blue-alert-status-february-20-2026/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1630400000-coast-guard",
+          "agency": "Coast Guard Sub-Station Butuan",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0930 081 9323",
+              "dial": "+639300819323",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pia.gov.ph/news/agusan-del-norte-strengthens-preparedness-measures-to-protect-residents-from-severe-tropical-storm-tino/"
             }
           ]
         }

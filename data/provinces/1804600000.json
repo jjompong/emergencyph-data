@@ -246,6 +246,53 @@
               "source_url": "https://cviraa2025.bayawancity.gov.ph/contact/contacthome.php"
             }
           ]
+        },
+        {
+          "id": "lgu-1804606000-coast-guard",
+          "agency": "Bayawan Coast Guard",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0995 746 8679",
+              "dial": "+639957468679",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.bayawancity.gov.ph/info/directory/directory.php"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1804606000-utilities",
+          "agency": "NORECO Bayawan",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0908 864 2365",
+              "dial": "+639088642365",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.bayawancity.gov.ph/info/directory/directory.php"
+            },
+            {
+              "display": "0998 585 8326",
+              "dial": "+639985858326",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.bayawancity.gov.ph/info/directory/directory.php"
+            }
+          ]
         }
       ]
     },
