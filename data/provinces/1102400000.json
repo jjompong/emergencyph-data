@@ -4,7 +4,7 @@
   "provinceName": "Davao del Sur",
   "regionPsgc": "1100000000",
   "regionName": "Region XI (Davao Region)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "1102400000": {
       "psgc": "1102400000",
@@ -26,8 +26,8 @@
               "channels": [
                 "voice"
               ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://davaodelsur.gov.ph/directory"
+              "verified_at": "2026-12-22",
+              "source_url": "https://davaodelsur.gov.ph/province/directory"
             },
             {
               "display": "0918-450-7413",
@@ -36,11 +36,10 @@
               "carrier": "smart",
               "hours": "unknown",
               "channels": [
-                "voice",
-                "sms"
+                "voice"
               ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://davaodelsur.gov.ph/directory"
+              "verified_at": "2026-12-22",
+              "source_url": "https://davaodelsur.gov.ph/province/directory"
             }
           ]
         },
@@ -296,37 +295,37 @@
               "display": "(082) 295-2387",
               "dial": "+63822952387",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": [
                 "voice"
               ],
-              "notes": "CDRRMO Operations Center",
-              "verified_at": "2026-12-11",
-              "source_url": "https://davaocity.gov.ph/disaster-risk-reduction-and-management-office/"
+              "notes": "CDRRMO office contact. Dispatch hours unconfirmed.",
+              "verified_at": "2026-12-22",
+              "source_url": "https://davaocity.gov.ph/departments/social-services/cmo-disaster-council/"
             },
             {
               "display": "(082) 224-2535",
               "dial": "+63822242535",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": [
                 "voice"
               ],
-              "notes": "CDRRMO Operations Center",
-              "verified_at": "2026-12-11",
-              "source_url": "https://davaocity.gov.ph/disaster-risk-reduction-and-management-office/"
+              "notes": "CDRRMO office contact. Dispatch hours unconfirmed.",
+              "verified_at": "2026-12-22",
+              "source_url": "https://davaocity.gov.ph/departments/social-services/cmo-disaster-council/"
             },
             {
               "display": "(082) 285-8984",
               "dial": "+63822858984",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": [
                 "voice"
               ],
-              "notes": "CDRRMO Operations Center",
-              "verified_at": "2026-12-11",
-              "source_url": "https://davaocity.gov.ph/disaster-risk-reduction-and-management-office/"
+              "notes": "CDRRMO office contact. Dispatch hours unconfirmed.",
+              "verified_at": "2026-12-22",
+              "source_url": "https://davaocity.gov.ph/departments/social-services/cmo-disaster-council/"
             },
             {
               "display": "0906-367-4671",
@@ -434,36 +433,6 @@
               "notes": "City Tactical Operations Center",
               "verified_at": "2026-12-11",
               "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
-            }
-          ]
-        },
-        {
-          "id": "prc-11307-davao-chapter",
-          "agency": "Philippine Red Cross — Davao City Chapter",
-          "category": "medical",
-          "coverage_note": "Blood services and humanitarian emergency response in Davao City.",
-          "numbers": [
-            {
-              "display": "(082) 227-3949",
-              "dial": "+63822273949",
-              "type": "landline",
-              "hours": "unknown",
-              "channels": [
-                "voice"
-              ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
-            },
-            {
-              "display": "(082) 227-6650",
-              "dial": "+63822276650",
-              "type": "landline",
-              "hours": "unknown",
-              "channels": [
-                "voice"
-              ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
             }
           ]
         },

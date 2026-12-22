@@ -4,7 +4,7 @@
   "provinceName": "National Capital Region (NCR)",
   "regionPsgc": "1300000000",
   "regionName": "National Capital Region (NCR)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1380100000": {
       "psgc": "1380100000",
@@ -122,53 +122,37 @@
           "id": "lgu-13802-las-pinas-drrmo",
           "agency": "Las Piñas City DRRMO",
           "category": "drrmo",
-          "coverage_note": "Las Piñas City disaster risk reduction and emergency response.",
+          "coverage_note": "City disaster risk reduction and management office. Dispatch hours unconfirmed.",
           "numbers": [
             {
-              "display": "(02) 8871-4343",
-              "dial": "+63288714343",
+              "display": "(02) 8290-6500",
+              "dial": "+63282906500",
               "type": "landline",
               "hours": "unknown",
               "channels": ["voice"],
-              "notes": "Las Piñas DRRMO / Mayor's Office direct line",
-              "verified_at": "2026-12-11",
-              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
+              "notes": "Local disaster management office.",
+              "verified_at": "2026-12-22",
+              "source_url": "https://laspinascity.gov.ph/directory"
             },
             {
-              "display": "(02) 8871-4344",
-              "dial": "+63288714344",
+              "display": "(02) 8242-6703",
+              "dial": "+63282426703",
               "type": "landline",
               "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
+              "notes": "Local disaster management office.",
+              "verified_at": "2026-12-22",
+              "source_url": "https://laspinascity.gov.ph/directory"
             },
             {
-              "display": "(02) 8871-4345",
-              "dial": "+63288714345",
+              "display": "(02) 8242-5836",
+              "dial": "+63282425836",
               "type": "landline",
               "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
-            },
-            {
-              "display": "(02) 8873-0765",
-              "dial": "+63288730765",
-              "type": "landline",
-              "hours": "unknown",
-              "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
-            },
-            {
-              "display": "(02) 8526-7056",
-              "dial": "+63285267056",
-              "type": "landline",
-              "hours": "unknown",
-              "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
+              "notes": "Local disaster management office.",
+              "verified_at": "2026-12-22",
+              "source_url": "https://laspinascity.gov.ph/directory"
             }
           ]
         },
@@ -182,11 +166,11 @@
               "display": "(02) 8874-6177",
               "dial": "+63288746177",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Las Piñas Fire Station hotline",
-              "verified_at": "2026-12-11",
-              "source_url": "https://laspinascity.gov.ph/guest/telephone-directory"
+              "verified_at": "2026-12-22",
+              "source_url": "https://laspinascity.gov.ph/directory"
             }
           ]
         },
@@ -267,9 +251,7 @@
               "dial": "168",
               "type": "short_code",
               "hours": "24/7",
-              "channels": [
-                "voice"
-              ],
+              "channels": ["voice"],
               "notes": "Makati C3 emergency hotline",
               "verified_at": "2026-12-11",
               "source_url": "https://www.makati.gov.ph/"
@@ -548,21 +530,21 @@
               "display": "(02) 8533-2225",
               "dial": "+63285332225",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Mandaluyong CDRRMO emergency hotline",
-              "verified_at": "2026-12-11",
-              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+              "verified_at": "2026-12-22",
+              "source_url": "https://mandaluyong.gov.ph/government/fire-protection/"
             },
             {
               "display": "(02) 8533-1897",
               "dial": "+63285331897",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "notes": "Mandaluyong CDRRMO direct line",
-              "verified_at": "2026-12-11",
-              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+              "notes": "CDRRMO office contact.",
+              "verified_at": "2026-12-22",
+              "source_url": "https://mandaluyong.gov.ph/city-disaster-risk-reduction-and-management-office-cdrrmo/"
             }
           ]
         },
@@ -576,21 +558,11 @@
               "display": "(02) 8532-2145",
               "dial": "+63285322145",
               "type": "landline",
-              "hours": "24/7",
-              "channels": ["voice"],
-              "notes": "Mandaluyong Police emergency hotline",
-              "verified_at": "2026-12-11",
-              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
-            },
-            {
-              "display": "(02) 8532-5001",
-              "dial": "+63285325001",
-              "type": "landline",
               "hours": "unknown",
               "channels": ["voice"],
-              "notes": "Mandaluyong City Hall & Police trunk line",
-              "verified_at": "2026-12-11",
-              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+              "notes": "Mandaluyong Police emergency hotline",
+              "verified_at": "2026-12-22",
+              "source_url": "https://mandaluyong.gov.ph/government/fire-protection/"
             }
           ]
         },
@@ -604,51 +576,51 @@
               "display": "(02) 8532-2189",
               "dial": "+63285322189",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Mandaluyong Fire Station hotline",
-              "verified_at": "2026-12-11",
-              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+              "verified_at": "2026-12-22",
+              "source_url": "https://mandaluyong.gov.ph/government/fire-protection/"
             },
             {
               "display": "(02) 8532-2402",
               "dial": "+63285322402",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Mandaluyong Fire Station hotline",
-              "verified_at": "2026-12-11",
-              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+              "verified_at": "2026-12-22",
+              "source_url": "https://mandaluyong.gov.ph/government/fire-protection/"
             },
             {
               "display": "(02) 8534-7450",
               "dial": "+63285347450",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Hulo Fire Substation",
-              "verified_at": "2026-12-11",
-              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+              "verified_at": "2026-12-22",
+              "source_url": "https://mandaluyong.gov.ph/government/fire-protection/"
             },
             {
               "display": "(02) 8531-7476",
               "dial": "+63285317476",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Gen. Kalentong Fire Substation",
-              "verified_at": "2026-12-11",
-              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+              "verified_at": "2026-12-22",
+              "source_url": "https://mandaluyong.gov.ph/government/fire-protection/"
             },
             {
               "display": "(02) 8634-2070",
               "dial": "+63286342070",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Greenfield District Fire Substation",
-              "verified_at": "2026-12-11",
-              "source_url": "https://mandaluyong.gov.ph/government/support/cdrrmo.php"
+              "verified_at": "2026-12-22",
+              "source_url": "https://mandaluyong.gov.ph/government/fire-protection/"
             }
           ]
         }
@@ -761,19 +733,19 @@
               "display": "(02) 8846-7629",
               "dial": "+63288467629",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=21"
             },
             {
               "display": "(02) 8525-5479",
               "dial": "+63285255479",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=21"
             }
           ]
         }
@@ -797,9 +769,7 @@
               "dial": "161",
               "type": "short_code",
               "hours": "24/7",
-              "channels": [
-                "voice"
-              ],
+              "channels": ["voice"],
               "notes": "Marikina Rescue 161 hotline",
               "verified_at": "2026-12-11",
               "source_url": "https://www.marikina.gov.ph/"
@@ -808,69 +778,69 @@
               "display": "(02) 8646-2436",
               "dial": "+63286462436",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Rescue 161 trunk line (8646-2436 to 38)",
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.marikina.gov.ph/contact"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.marikina.gov.ph/contact-us"
             },
             {
               "display": "(02) 8646-0427",
               "dial": "+63286460427",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.marikina.gov.ph/contact"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.marikina.gov.ph/contact-us"
             },
             {
               "display": "(02) 7116-5532",
               "dial": "+63271165532",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.marikina.gov.ph/contact"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.marikina.gov.ph/contact-us"
             },
             {
               "display": "0917-584-2168",
               "dial": "+639175842168",
               "type": "mobile",
               "carrier": "globe",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.marikina.gov.ph/contact"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.marikina.gov.ph/contact-us"
             },
             {
               "display": "0928-559-3341",
               "dial": "+639285593341",
               "type": "mobile",
               "carrier": "smart",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.marikina.gov.ph/contact"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.marikina.gov.ph/contact-us"
             },
             {
               "display": "0998-997-0115",
               "dial": "+639989970115",
               "type": "mobile",
               "carrier": "smart",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.marikina.gov.ph/contact"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.marikina.gov.ph/contact-us"
             },
             {
               "display": "0998-579-6435",
               "dial": "+639985796435",
               "type": "mobile",
               "carrier": "smart",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.marikina.gov.ph/contact"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.marikina.gov.ph/contact-us"
             }
           ]
         },
@@ -1158,19 +1128,19 @@
               "display": "(02) 8374-0135",
               "dial": "+63283740135",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=23"
             },
             {
               "display": "(02) 8374-3463",
               "dial": "+63283743463",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=23"
             }
           ]
         }
@@ -1187,39 +1157,17 @@
           "id": "lgu-13810-paranaque-drrmo",
           "agency": "Parañaque Emergency Operations Center (ELO)",
           "category": "drrmo",
-          "coverage_note": "Parañaque City emergency operations and disaster response lines.",
+          "coverage_note": "City disaster risk reduction and management contact.",
           "numbers": [
             {
               "display": "(02) 8820-7783",
               "dial": "+63288207783",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "notes": "Parañaque local hotline (8820-PQUE)",
-              "verified_at": "2026-12-11",
-              "source_url": "https://mb.com.ph/2024/11/17/para-a-que-mayor-issues-pre-emptive-evacuation-order-due-to-st-pepito"
-            },
-            {
-              "display": "0961-096-6249",
-              "dial": "+639610966249",
-              "type": "mobile",
-              "carrier": "smart",
-              "hours": "24/7",
-              "channels": ["voice"],
-              "notes": "Smart mobile hotline",
-              "verified_at": "2026-12-11",
-              "source_url": "https://mb.com.ph/2024/11/17/para-a-que-mayor-issues-pre-emptive-evacuation-order-due-to-st-pepito"
-            },
-            {
-              "display": "0956-394-0176",
-              "dial": "+639563940176",
-              "type": "mobile",
-              "carrier": "globe",
-              "hours": "24/7",
-              "channels": ["voice"],
-              "notes": "Globe mobile hotline",
-              "verified_at": "2026-12-11",
-              "source_url": "https://newsinfo.inquirer.net/1273574/complaints-and-abuses"
+              "notes": "City disaster management hotline.",
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.tourism.gov.ph/sports/venues/solaire-grand-ballroom"
             }
           ]
         }
@@ -1360,24 +1308,22 @@
               "dial": "+63286430000",
               "type": "landline",
               "carrier": "pldt",
-              "hours": "24/7",
-              "channels": [
-                "voice"
-              ],
+              "hours": "unknown",
+              "channels": ["voice"],
               "notes": "Pasig City emergency hotline",
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.pasigcity.gov.ph/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasigcity.gov.ph/"
             },
             {
               "display": "0908-899-3333",
               "dial": "+639088993333",
               "type": "mobile",
               "carrier": "smart",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["sms"],
               "notes": "Pasig Ka-TXT text-only emergency hotline",
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.pasigcity.gov.ph/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasigcity.gov.ph/news-and-releases/advisory-pasig-city-emergency-hotline-february-28-2025-as-of-0930pm-922"
             }
           ]
         },
@@ -1391,10 +1337,10 @@
               "display": "(02) 8477-7953",
               "dial": "+63284777953",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.pasigcity.gov.ph/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasigcity.gov.ph/"
             }
           ]
         },
@@ -1409,19 +1355,19 @@
               "dial": "+639327798621",
               "type": "mobile",
               "carrier": "smart",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.pasigcity.gov.ph/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasigcity.gov.ph/news-and-releases/emergency-contact-numbers-ng-lungsod-ng-pasig-393"
             },
             {
               "display": "(02) 8641-2815",
               "dial": "+63286412815",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.pasigcity.gov.ph/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasigcity.gov.ph/"
             }
           ]
         },
@@ -1435,31 +1381,31 @@
               "display": "(02) 8642-7379",
               "dial": "+63286427379",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Pasig City General Hospital",
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.pasigcity.gov.ph/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasigcity.gov.ph/news-and-releases/emergency-contact-numbers-ng-lungsod-ng-pasig-393"
             },
             {
               "display": "(02) 8642-7381",
               "dial": "+63286427381",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Pasig City General Hospital",
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.pasigcity.gov.ph/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasigcity.gov.ph/news-and-releases/emergency-contact-numbers-ng-lungsod-ng-pasig-393"
             },
             {
               "display": "(02) 8643-2222",
               "dial": "+63286432222",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Pasig City Children's Hospital",
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.pasigcity.gov.ph/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://pasigcity.gov.ph/news-and-releases/emergency-contact-numbers-ng-lungsod-ng-pasig-393"
             }
           ]
         }
@@ -1483,9 +1429,7 @@
               "dial": "122",
               "type": "short_code",
               "hours": "24/7",
-              "channels": [
-                "voice"
-              ],
+              "channels": ["voice"],
               "notes": "QC Helpline 122",
               "verified_at": "2026-12-11",
               "source_url": "https://quezoncity.gov.ph/"
@@ -1593,20 +1537,20 @@
               "display": "(02) 8928-8363",
               "dial": "+63289288363",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://quezoncity.gov.ph/departments/quezon-city-fire-district/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/"
             },
             {
               "display": "(02) 8330-2344",
               "dial": "+63283302344",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "Cougar Base",
-              "verified_at": "2026-12-11",
-              "source_url": "https://quezoncity.gov.ph/departments/quezon-city-fire-district/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/"
             }
           ]
         },
@@ -1696,11 +1640,11 @@
               "dial": "+639959101474",
               "type": "mobile",
               "carrier": "globe",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
               "notes": "San Juan Fire Station mobile hotline",
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.sanjuancity.gov.ph/department_files/BFP/BUREAU%20OF%20FIRE%20PROTECTION.html"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sanjuancity.gov.ph/department_files/SJFD/BUREAU%20OF%20FIRE%20PROTECTION.pdf#page=1"
             },
             {
               "display": "0962-458-4237",
@@ -1710,8 +1654,8 @@
               "hours": "unknown",
               "channels": ["voice"],
               "notes": "Kalingang Bumbero mental health crisis hotline",
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.sanjuancity.gov.ph/department_files/BFP/BUREAU%20OF%20FIRE%20PROTECTION.html"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.sanjuancity.gov.ph/department_files/SJFD/BUREAU%20OF%20FIRE%20PROTECTION.pdf#page=1"
             }
           ]
         },
@@ -1725,19 +1669,19 @@
               "display": "(02) 8536-9573",
               "dial": "+63285369573",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=26"
             },
             {
               "display": "(02) 8725-3765",
               "dial": "+63287253765",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": ["voice"],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.philhealth.gov.ph/partners/providers/hosp/cy2026/hospitals_09302026.pdf"
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=26"
             }
           ]
         }

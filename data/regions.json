@@ -907,7 +907,7 @@
     "0800000000": {
       "psgc": "0800000000",
       "name": "Region VIII (Eastern Visayas)",
-      "updated_at": "2026-12-11",
+      "updated_at": "2026-12-22",
       "contacts": [
         {
           "id": "reg-0800-ocd-region8",
@@ -943,14 +943,44 @@
               "dial": "+639178427606",
               "type": "mobile",
               "carrier": "globe",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": [
-                "voice",
-                "sms",
-                "viber"
+                "voice"
               ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.philembassy.org.au/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://region8.deped.gov.ph/wp-content/uploads/2025/07/RM-No.-793-s.-2025-ESSD-SPPS-DRRM-BCSA-112025.pdf#page=3",
+              "notes": "Regional emergency operations contact. Hours unconfirmed."
+            },
+            {
+              "display": "0917 589 8044",
+              "dial": "+639175898044",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://region8.deped.gov.ph/wp-content/uploads/2025/07/RM-No.-793-s.-2025-ESSD-SPPS-DRRM-BCSA-112025.pdf#page=3",
+              "notes": "Regional emergency operations contact. Hours unconfirmed."
+            }
+          ]
+        },
+        {
+          "id": "reg-0800-coast-guard",
+          "agency": "Coast Guard District Eastern Visayas",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0916 232 7414",
+              "dial": "+639162327414",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.coastguard.gov.ph/images/2025/CC/PCG_CC_03302025.pdf#page=859",
+              "notes": "District office contact. Rescue dispatch hours unconfirmed."
             }
           ]
         }
@@ -968,41 +998,16 @@
           "coverage_note": "Zamboanga Peninsula regional disaster risk reduction and emergency operations center.",
           "numbers": [
             {
-              "display": "(062) 925-6854",
-              "dial": "+63629256854",
-              "type": "landline",
-              "hours": "24/7",
-              "channels": [
-                "voice"
-              ],
-              "notes": "OCD Region IX Operations Center line",
-              "verified_at": "2026-12-11",
-              "source_url": "https://depdev.gov.ph/"
-            },
-            {
-              "display": "(062) 945-0969",
-              "dial": "+63629450969",
-              "type": "landline",
-              "hours": "24/7",
-              "channels": [
-                "voice"
-              ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.philembassy.org.au/"
-            },
-            {
               "display": "0915-647-8884",
               "dial": "+639156478884",
               "type": "mobile",
               "carrier": "globe",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": [
-                "voice",
-                "sms",
-                "viber"
+                "voice"
               ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.philembassy.org.au/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://zn.deped.gov.ph/files/memos/2026/DM.No.134s.2026.pdf#page=6"
             },
             {
               "display": "0998 280 5411",
@@ -1014,6 +1019,26 @@
               ],
               "verified_at": "2026-12-22",
               "source_url": "https://zn.deped.gov.ph/files/memos/2026/DM.No.134s.2026.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "id": "reg-0900-ocd-director",
+          "agency": "Office of Civil Defense Region IX Regional Director’s Office",
+          "category": "drrmo",
+          "coverage_note": "Office inquiries only.",
+          "numbers": [
+            {
+              "display": "(062) 925-6854",
+              "dial": "+63629256854",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "notes": "Regional director’s office. For emergency operations use the mobile numbers.",
+              "verified_at": "2026-12-22",
+              "source_url": "https://dro9.depdev.gov.ph/sectoral-committees-directory/"
             }
           ]
         }

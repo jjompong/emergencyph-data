@@ -25,7 +25,39 @@
       "name": "Basey",
       "type": "municipality",
       "slug": "basey--samar",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0806002000-utilities",
+          "agency": "SAMELCO II Basey",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0917 327 1858",
+              "dial": "+639173271858",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://samelcodos.com/contact-us/",
+              "notes": "Office Service Center."
+            },
+            {
+              "display": "0926 885 2238",
+              "dial": "+639268852238",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://samelcodos.com/contact-us/",
+              "notes": "Maintenance desk."
+            }
+          ]
+        }
+      ]
     },
     "0806003000": {
       "psgc": "0806003000",
@@ -80,6 +112,25 @@
               "source_url": "https://calbayog.gov.ph/lgu-directory/"
             }
           ]
+        },
+        {
+          "id": "lgu-0806003000-utilities-water",
+          "agency": "Calbayog Water Company Inc.",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0917 818 8577",
+              "dial": "+639178188577",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calbayog.gov.ph/lgu-directory/",
+              "notes": "Water company office contact."
+            }
+          ]
         }
       ]
     },
@@ -111,6 +162,99 @@
               ],
               "verified_at": "2026-12-22",
               "source_url": "https://catbalogancity.gov.ph/city-offices/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806005000-utilities",
+          "agency": "SAMELCO II Catbalogan Service Center",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "(055) 251-5645",
+              "dial": "+63552515645",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://samelcodos.com/contact-us/",
+              "notes": "Office Service Center."
+            },
+            {
+              "display": "(055) 543-8703",
+              "dial": "+63555438703",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://samelcodos.com/contact-us/",
+              "notes": "Office Service Center, first floor."
+            },
+            {
+              "display": "(055) 530-0274",
+              "dial": "+63555300274",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://samelcodos.com/contact-us/",
+              "notes": "Office Service Center, second floor."
+            },
+            {
+              "display": "0999 992 8911",
+              "dial": "+639999928911",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://samelcodos.com/contact-us/",
+              "notes": "Office Service Center mobile."
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806005000-utilities-substation",
+          "agency": "SAMELCO II Catbalogan Substation",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0927 492 4901",
+              "dial": "+639274924901",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://samelcodos.com/contact-us/",
+              "notes": "Substation contact."
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806005000-utilities-water",
+          "agency": "Catbalogan Water District",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "(055) 544-2576",
+              "dial": "+63555442576",
+              "type": "landline",
+              "hours": "office_hours",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.catbaloganwd.gov.ph/citizen%20charter.html",
+              "notes": "Customer service desk for complaints. 8 AM to noon and 1 PM to 5 PM."
             }
           ]
         }

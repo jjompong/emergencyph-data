@@ -386,27 +386,26 @@
               "display": "911",
               "dial": "911",
               "type": "short_code",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": [
                 "voice"
               ],
               "notes": "Cagayan de Oro 911 / Oro Rescue",
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.cagayandeoro.gov.ph/index.php/the-city/the-city-hall/the-departments-and-offices/city-disaster-risk-reduction-and-management-department"
+              "verified_at": "2026-12-22",
+              "source_url": "https://cdotvi.cagayandeoro.gov.ph/index.php/news/the-city-hall/the-departments-and-offices.html?id=13"
             },
             {
               "display": "0917-770-5044",
               "dial": "+639177705044",
               "type": "mobile",
               "carrier": "globe",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": [
-                "voice",
-                "sms"
+                "voice"
               ],
               "notes": "CDRRMD - Oro Rescue",
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.cagayandeoro.gov.ph/index.php/the-city/the-city-hall/the-departments-and-offices/city-disaster-risk-reduction-and-management-department"
+              "verified_at": "2026-12-22",
+              "source_url": "https://cdotvi.cagayandeoro.gov.ph/index.php/news/the-city-hall/the-departments-and-offices.html?id=13"
             }
           ]
         },
@@ -455,26 +454,6 @@
               "notes": "City Tactical Operations Center",
               "verified_at": "2026-12-11",
               "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
-            }
-          ]
-        },
-        {
-          "id": "prc-10305-cdo-chapter",
-          "agency": "Philippine Red Cross — Misamis Oriental–Cagayan de Oro Chapter",
-          "category": "medical",
-          "coverage_note": "Mindanao Regional Blood Center and humanitarian response.",
-          "numbers": [
-            {
-              "display": "(088) 856-8855",
-              "dial": "+63888568855",
-              "type": "landline",
-              "hours": "unknown",
-              "channels": [
-                "voice"
-              ],
-              "notes": "Mindanao Regional Blood Center",
-              "verified_at": "2026-12-11",
-              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
             }
           ]
         }

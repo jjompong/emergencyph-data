@@ -574,25 +574,6 @@
               "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
             }
           ]
-        },
-        {
-          "id": "prc-08316-leyte-chapter",
-          "agency": "Philippine Red Cross — Leyte Chapter",
-          "category": "medical",
-          "coverage_note": "Humanitarian, blood services, and disaster relief in Tacloban and Leyte.",
-          "numbers": [
-            {
-              "display": "(053) 321-3330",
-              "dial": "+63533213330",
-              "type": "landline",
-              "hours": "unknown",
-              "channels": [
-                "voice"
-              ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
-            }
-          ]
         }
       ]
     }

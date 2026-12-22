@@ -26,9 +26,9 @@
               "channels": [
                 "voice"
               ],
-              "notes": "Mon–Fri 8:00 AM–5:00 PM",
-              "verified_at": "2026-12-11",
-              "source_url": "https://iloilo.gov.ph/en/office-provincial-disaster-risk-reduction-and-management-officer"
+              "notes": "Office hours Monday to Friday, 8 AM to 5 PM except holidays.",
+              "verified_at": "2026-12-22",
+              "source_url": "https://iloilo.gov.ph/en/node/56"
             },
             {
               "display": "(033) 328-7900",
@@ -38,9 +38,9 @@
               "channels": [
                 "voice"
               ],
-              "notes": "Local 120; Mon–Fri 8:00 AM–5:00 PM",
-              "verified_at": "2026-12-11",
-              "source_url": "https://iloilo.gov.ph/en/office-provincial-disaster-risk-reduction-and-management-officer"
+              "notes": "Provincial switchboard, local 120. Monday to Friday, 8 AM to 5 PM except holidays.",
+              "verified_at": "2026-12-22",
+              "source_url": "https://iloilo.gov.ph/en/node/56"
             }
           ]
         },
@@ -632,38 +632,6 @@
               "notes": "Office of the City Director",
               "verified_at": "2026-12-11",
               "source_url": "https://www.pnp.gov.ph/wp-content/uploads/2021/08/Directory-1.pdf"
-            }
-          ]
-        },
-        {
-          "id": "prc-06310-iloilo-chapter",
-          "agency": "Philippine Red Cross — Iloilo Chapter",
-          "category": "medical",
-          "coverage_note": "Western Visayas Regional Blood Center and humanitarian response in Iloilo.",
-          "numbers": [
-            {
-              "display": "(033) 337-2359",
-              "dial": "+63333372359",
-              "type": "landline",
-              "hours": "unknown",
-              "channels": [
-                "voice"
-              ],
-              "notes": "Western Visayas Regional Blood Center / Iloilo Chapter",
-              "verified_at": "2026-12-11",
-              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
-            },
-            {
-              "display": "(033) 337-3088",
-              "dial": "+63333373088",
-              "type": "landline",
-              "hours": "unknown",
-              "channels": [
-                "voice"
-              ],
-              "notes": "Western Visayas Regional Blood Center / Iloilo Chapter",
-              "verified_at": "2026-12-11",
-              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
             }
           ]
         }

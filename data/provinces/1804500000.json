@@ -433,8 +433,8 @@
               "channels": [
                 "voice"
               ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://bacolodcity.gov.ph/hotlines/"
             },
             {
               "display": "(034) 432-3872",
@@ -444,8 +444,8 @@
               "channels": [
                 "voice"
               ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://bacolodcity.gov.ph/hotlines/"
             },
             {
               "display": "(034) 432-3873",
@@ -455,21 +455,20 @@
               "channels": [
                 "voice"
               ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://bacolodcity.gov.ph/hotlines/"
             },
             {
               "display": "0930-243-4706",
               "dial": "+639302434706",
               "type": "mobile",
               "carrier": "smart",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": [
-                "voice",
-                "sms"
+                "voice"
               ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/?page_id=204"
             },
             {
               "display": "(034) 432-3879",
@@ -480,8 +479,8 @@
                 "voice"
               ],
               "notes": "Admin office (office hours only)",
-              "verified_at": "2026-12-11",
-              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://bacolodcity.gov.ph/hotlines/"
             },
             {
               "display": "(034) 469-8932",
@@ -492,8 +491,8 @@
                 "voice"
               ],
               "notes": "LDRRMO office (office hours only)",
-              "verified_at": "2026-12-11",
-              "source_url": "https://servicesdirectory.bacolodcity.gov.ph/citizen-charter/office-of-the-mayor-disaster-risk-reduction-and-management-office/"
+              "verified_at": "2026-12-22",
+              "source_url": "https://bacolodcity.gov.ph/hotlines/"
             }
           ]
         },
@@ -539,12 +538,12 @@
               "display": "(034) 433-6566",
               "dial": "+63344336566",
               "type": "landline",
-              "hours": "24/7",
+              "hours": "unknown",
               "channels": [
                 "voice"
               ],
-              "verified_at": "2026-12-11",
-              "source_url": "https://www.bacolodcity.gov.ph/wp-content/uploads/2026/02/Bacolod-City-DRRM-Plan-2026-2028-Annexes.pdf"
+              "verified_at": "2026-12-22",
+              "source_url": "https://bacolodcity.gov.ph/wp-content/uploads/2024/04/E.-Bacolod-City-DRRM-Plan-2026-2028-Annexes-References.pdf#page=38"
             },
             {
               "display": "0907-278-0149",
@@ -589,18 +588,6 @@
               ],
               "verified_at": "2026-12-11",
               "source_url": "https://bacolodcity.gov.ph/contact-us/"
-            },
-            {
-              "display": "(034) 434-9286",
-              "dial": "+63344349286",
-              "type": "landline",
-              "hours": "unknown",
-              "channels": [
-                "voice"
-              ],
-              "notes": "Blood services / fax",
-              "verified_at": "2026-12-11",
-              "source_url": "https://redcross.org.ph/where-to-donate-blood/"
             }
           ]
         }
