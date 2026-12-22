@@ -301,6 +301,24 @@
               "source_url": "https://tapaz.gov.ph/hotlines"
             }
           ]
+        },
+        {
+          "id": "lgu-0601917000-fire-san-nicolas",
+          "agency": "San Nicolas Fire Substation (Tapaz)",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0953 138 5546",
+              "dial": "+639531385546",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://tapaz.gov.ph/hotlines"
+            }
+          ]
         }
       ]
     }

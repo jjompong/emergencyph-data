@@ -552,5 +552,13 @@
       "evidence_url": "https://sulu.region9.dilg.gov.ph/?page_id=94",
       "checked_at": "2026-12-22"
     }
+  ],
+  "0203100000": [
+    {
+      "agency": "Provincial Disaster Risk Reduction and Management Council of Isabela",
+      "page_url": "https://www.facebook.com/PDRRMCIsabelaPH",
+      "evidence_url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "checked_at": "2026-12-22"
+    }
   ]
 }

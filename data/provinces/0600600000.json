@@ -176,7 +176,27 @@
       "name": "San Jose",
       "type": "municipality",
       "slug": "san-jose--antique",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0600613000-utilities",
+          "agency": "Antique Electric Cooperative (ANTECO) Main Office",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "(036) 641-6360",
+              "dial": "+63366416360",
+              "type": "landline",
+              "hours": "office_hours",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://web.anteco.com.ph/ContactUs",
+              "notes": "Main office, Monday to Friday, 8 AM to 5 PM except holidays."
+            }
+          ]
+        }
+      ]
     },
     "0600614000": {
       "psgc": "0600614000",

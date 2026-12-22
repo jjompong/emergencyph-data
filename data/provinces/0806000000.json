@@ -32,7 +32,56 @@
       "name": "City of Calbayog",
       "type": "city",
       "slug": "city-of-calbayog--samar",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0806003000-fire",
+          "agency": "Calbayog City Fire Station",
+          "category": "fire",
+          "numbers": [
+            {
+              "display": "0927 127 9488",
+              "dial": "+639271279488",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calbayog.gov.ph/lgu-directory/"
+            },
+            {
+              "display": "(055) 209-3188",
+              "dial": "+63552093188",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calbayogcity.deped.gov.ph/wp-content/uploads/2026/03/OM-No.-015-s.-2026.pdf#page=2",
+              "notes": "Office telephone. Emergency dispatch and hours unconfirmed."
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806003000-police",
+          "agency": "Calbayog City Police Station",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0905 425 4511",
+              "dial": "+639054254511",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://calbayog.gov.ph/lgu-directory/"
+            }
+          ]
+        }
+      ]
     },
     "0806004000": {
       "psgc": "0806004000",
@@ -46,7 +95,26 @@
       "name": "City of Catbalogan",
       "type": "city",
       "slug": "city-of-catbalogan--samar",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0806005000-drrmo",
+          "agency": "Catbalogan CDRRMO",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0935 713 5886",
+              "dial": "+639357135886",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://catbalogancity.gov.ph/city-offices/"
+            }
+          ]
+        }
+      ]
     },
     "0806006000": {
       "psgc": "0806006000",
@@ -183,6 +251,17 @@
               ],
               "verified_at": "2026-12-21",
               "source_url": "https://santarita.gov.ph/"
+            },
+            {
+              "display": "0917 635 5044",
+              "dial": "+639176355044",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://santarita.gov.ph/emergency-and-safety/"
             }
           ]
         },

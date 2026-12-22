@@ -40,6 +40,24 @@
               "source_url": "https://ormindoro.gov.ph/2026/11/03/pdrrmo-nagsagawa-ng-operations-briefing-para-sa-oplan-undas-2026/"
             }
           ]
+        },
+        {
+          "id": "prov-1705200000-coast-guard",
+          "agency": "Coast Guard Station Oriental Mindoro",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0975 542 6908",
+              "dial": "+639755426908",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://ormindoro.gov.ph/2026/02/05/pcg-ormin-alerto-sa-banta-ng-bagyong-basyang/"
+            }
+          ]
         }
       ]
     },
@@ -69,14 +87,52 @@
       "name": "Bulalacao",
       "type": "municipality",
       "slug": "bulalacao--oriental-mindoro",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705204000-coast-guard",
+          "agency": "Coast Guard Sub-Station Bulalacao",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0967 044 8335",
+              "dial": "+639670448335",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://ormindoro.gov.ph/2026/02/05/pcg-ormin-alerto-sa-banta-ng-bagyong-basyang/"
+            }
+          ]
+        }
+      ]
     },
     "1705205000": {
       "psgc": "1705205000",
       "name": "City of Calapan",
       "type": "city",
       "slug": "city-of-calapan--oriental-mindoro",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705205000-coast-guard",
+          "agency": "Coast Guard Sub-Station Calapan",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0977 424 1512",
+              "dial": "+639774241512",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://ormindoro.gov.ph/2026/02/05/pcg-ormin-alerto-sa-banta-ng-bagyong-basyang/"
+            }
+          ]
+        }
+      ]
     },
     "1705206000": {
       "psgc": "1705206000",
@@ -249,7 +305,26 @@
       "name": "Puerto Galera",
       "type": "municipality",
       "slug": "puerto-galera--oriental-mindoro",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1705211000-coast-guard",
+          "agency": "Coast Guard Sub-Station Puerto Galera",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0953 067 8568",
+              "dial": "+639530678568",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://ormindoro.gov.ph/2026/02/05/pcg-ormin-alerto-sa-banta-ng-bagyong-basyang/"
+            }
+          ]
+        }
+      ]
     },
     "1705212000": {
       "psgc": "1705212000",
@@ -308,6 +383,24 @@
               ],
               "verified_at": "2026-12-22",
               "source_url": "https://www.roxasormindoro.gov.ph/emergency-contacts"
+            }
+          ]
+        },
+        {
+          "id": "lgu-1705212000-coast-guard",
+          "agency": "Coast Guard Sub-Station Roxas",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0960 401 6745",
+              "dial": "+639604016745",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://ormindoro.gov.ph/2026/02/05/pcg-ormin-alerto-sa-banta-ng-bagyong-basyang/"
             }
           ]
         }
