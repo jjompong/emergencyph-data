@@ -39,6 +39,7 @@ export function buildShards({
   const regionsSrc = JSON.parse(
     fs.readFileSync(path.join(dataDir, "regions.json"), "utf8")
   );
+  const spineByPsgc = new Map(spine.locations.map((location) => [location.psgc, location]));
 
   // Clean and recreate dist/data/
   fs.rmSync(distDataDir, { recursive: true, force: true });
@@ -78,6 +79,16 @@ export function buildShards({
 
     const outLocations = {};
     for (const [psgc, loc] of Object.entries(src.locations)) {
+      const spineLocation = spineByPsgc.get(psgc);
+      if (!spineLocation) throw new Error(`Location ${psgc} is missing from the geographic spine`);
+      let regionalOverride;
+      if (spineLocation.regionPsgc !== src.regionPsgc) {
+        const region = regionsSrc.regions?.[spineLocation.regionPsgc];
+        if (!region || !Array.isArray(region.contacts)) {
+          throw new Error(`Missing regional contacts for ${psgc}: ${spineLocation.regionPsgc}`);
+        }
+        regionalOverride = { regionPsgc: spineLocation.regionPsgc, contacts: region.contacts };
+      }
       const contacts = Array.isArray(loc.contacts) ? loc.contacts : [];
       if (contacts.length > 0) {
         localHasData.add(psgc);
@@ -89,6 +100,7 @@ export function buildShards({
         slug: loc.slug,
         ...(loc.skipProvinceFallback ? { skipProvinceFallback: true } : {}),
         contacts,
+        ...(regionalOverride ? { regionalOverride } : {}),
       };
     }
 

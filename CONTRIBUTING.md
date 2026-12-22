@@ -32,6 +32,17 @@ Thank you for helping keep Philippine emergency numbers accurate and easy to rea
    ```
 5. Keep each PR scoped to one province or LGU where practical, and summarize what you verified in the PR description.
 
+## Find coverage gaps
+
+Run `npm run build` after data edits, then `npm run --silent coverage`.
+The JSON report counts each location at its closest tier across all categories.
+A province with its own contact counts as direct. An entry for one service,
+such as fire, does not imply coverage for other services.
+
+The report ranks provinces by how many cities and municipalities would gain
+a closer fallback from a provincial contact. It excludes highly urbanized
+cities and any location that skips provincial fallback.
+
 ## Review a public Facebook source
 
 Look up the location by exact PSGC or slug, for example

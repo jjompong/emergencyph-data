@@ -13,6 +13,7 @@
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build-shards.mjs",
     "pages": "node scripts/pages.mjs",
+    "coverage": "node scripts/coverage.mjs",
     "test": "node --test test/*.test.mjs"
   },
   "keywords": [

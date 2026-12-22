@@ -5,6 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import { buildShards } from "../scripts/build-shards.mjs";
+import { summarize } from "../scripts/coverage.mjs";
 import { validateDataset } from "../scripts/validate.mjs";
 
 test("repository dataset passes full validation with zero errors", () => {
@@ -94,7 +95,71 @@ test("buildShards produces exact shared wire contract and valid SHA-256 hashes",
     );
     assert.equal(cebuShard.locations["0730600000"].skipProvinceFallback, true);
     assert.equal(cebuShard.locations[alcoy.psgc].skipProvinceFallback, undefined);
+
+    const readSource = (file) => JSON.parse(fs.readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"));
+    const spine = new Map(readSource("locations.psgc.json").locations.map((loc) => [loc.psgc, loc]));
+    const regions = readSource("regions.json").regions;
+    let overrides = 0;
+    let checked = 0;
+    for (const entry of Object.values(manifest.shards)) {
+      const shard = JSON.parse(fs.readFileSync(path.join(tmpOut, entry.file), "utf8"));
+      const source = readSource(shard.shardId === "1300000000" ? "ncr.json" : `provinces/${shard.shardId}.json`);
+      assert.equal(shard.regionPsgc, source.regionPsgc);
+      assert.deepEqual(shard.regionalContacts, regions[source.regionPsgc].contacts);
+      assert.deepEqual(shard.provinceContacts, source.shardId === "1300000000" ? [] : source.locations[source.shardId]?.contacts ?? []);
+      for (const [psgc, loc] of Object.entries(shard.locations)) {
+        const original = source.locations[psgc];
+        const regionPsgc = spine.get(psgc).regionPsgc;
+        assert.deepEqual(loc.contacts, original.contacts ?? []);
+        assert.equal(loc.skipProvinceFallback, original.skipProvinceFallback || undefined);
+        if (regionPsgc !== source.regionPsgc) {
+          overrides++;
+          assert.deepEqual(loc.regionalOverride, { regionPsgc, contacts: regions[regionPsgc].contacts });
+        } else {
+          assert.equal(loc.regionalOverride, undefined);
+        }
+        checked++;
+      }
+    }
+    assert.equal(checked, 1724);
+    assert.equal(overrides, 1);
+    const basilan = JSON.parse(fs.readFileSync(path.join(tmpOut, "provinces/1900700000.json"), "utf8"));
+    assert.equal(basilan.locations["0990101000"].regionalOverride.regionPsgc, "0900000000");
+    assert.equal(basilan.locations["0990101000"].skipProvinceFallback, true);
+    assert.equal(basilan.locations["1900702000"].regionalOverride, undefined);
   } finally {
     fs.rmSync(tmpOut, { recursive: true, force: true });
   }
+});
+
+test("rejects a missing region for a location override", () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "eph-region-"));
+  try {
+    const dataDir = path.join(tmp, "data");
+    fs.cpSync(new URL("../data", import.meta.url), dataDir, { recursive: true });
+    const regionsPath = path.join(dataDir, "regions.json");
+    const regions = JSON.parse(fs.readFileSync(regionsPath, "utf8"));
+    delete regions.regions["0900000000"];
+    fs.writeFileSync(regionsPath, JSON.stringify(regions));
+    assert.throws(
+      () => buildShards({ dataDir, distDataDir: path.join(tmp, "compiled") }),
+      /Missing regional contacts for 0990101000: 0900000000/,
+    );
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});
+
+test("coverage uses the location regional override, including an empty one", () => {
+  const shard = {
+    shardId: "1900700000", provinceName: "Basilan", provinceContacts: [],
+    regionalContacts: [{ id: "region-xix" }],
+    locations: {
+      a: { type: "city", contacts: [], skipProvinceFallback: true, regionalOverride: { contacts: [] } },
+      b: { type: "municipality", contacts: [] },
+    },
+  };
+  const result = summarize([shard]);
+  assert.equal(result.regional, 1);
+  assert.equal(result.national, 1);
 });
