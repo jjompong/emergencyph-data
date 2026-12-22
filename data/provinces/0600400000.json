@@ -11,7 +11,27 @@
       "name": "Aklan",
       "type": "province",
       "slug": "aklan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0600400000-drrmo",
+          "agency": "Aklan PDRRMO via Provincial Capitol (local 6000)",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "(036) 272-7000",
+              "dial": "+63362727000",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://aklan.gov.ph/directory/",
+              "notes": "Provincial Capitol trunkline. Ask for local 6000 for the PDRRMO."
+            }
+          ]
+        }
+      ]
     },
     "0600401000": {
       "psgc": "0600401000",
@@ -60,7 +80,27 @@
       "name": "Kalibo",
       "type": "municipality",
       "slug": "kalibo--aklan",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0600407000-medical",
+          "agency": "Philippine Red Cross Aklan Blood Station",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "(036) 268-4761",
+              "dial": "+63362684761",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://redcross.org.ph/where-to-donate-and-avail-blood/",
+              "notes": "Blood station enquiries. No emergency dispatch claim."
+            }
+          ]
+        }
+      ]
     },
     "0600408000": {
       "psgc": "0600408000",

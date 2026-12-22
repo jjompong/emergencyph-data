@@ -11,7 +11,26 @@
       "name": "Romblon",
       "type": "province",
       "slug": "romblon",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1705900000-police",
+          "agency": "Romblon Police Provincial Office",
+          "category": "police",
+          "numbers": [
+            {
+              "display": "0998 598 5879",
+              "dial": "+639985985879",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pia.gov.ph/news/luzon/mimaropa/romblon-police-deploys-961-personnel-strengthens-security-for-undas-2026/"
+            }
+          ]
+        }
+      ]
     },
     "1705901000": {
       "psgc": "1705901000",

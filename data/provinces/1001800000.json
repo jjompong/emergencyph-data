@@ -4,14 +4,65 @@
   "provinceName": "Camiguin",
   "regionPsgc": "1000000000",
   "regionName": "Region X (Northern Mindanao)",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-22",
   "locations": {
     "1001800000": {
       "psgc": "1001800000",
       "name": "Camiguin",
       "type": "province",
       "slug": "camiguin",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1001800000-drrmo",
+          "agency": "Camiguin Provincial Disaster Risk Reduction and Management Center",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 703 3619",
+              "dial": "+639177033619",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://camiguin.gov.ph/directory/",
+              "notes": "Office contact. Emergency dispatch and hours unconfirmed."
+            },
+            {
+              "display": "0917 176 5702",
+              "dial": "+639171765702",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://camiguin.gov.ph/directory/",
+              "notes": "Office contact. Emergency dispatch and hours unconfirmed."
+            }
+          ]
+        },
+        {
+          "id": "prov-1001800000-medical",
+          "agency": "Camiguin Provincial Health Office",
+          "category": "medical",
+          "numbers": [
+            {
+              "display": "0917 709 0820",
+              "dial": "+639177090820",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://camiguin.gov.ph/directory/",
+              "notes": "Office contact. Emergency dispatch and hours unconfirmed."
+            }
+          ]
+        }
+      ]
     },
     "1001801000": {
       "psgc": "1001801000",

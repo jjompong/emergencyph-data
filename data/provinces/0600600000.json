@@ -67,7 +67,26 @@
       "name": "Hamtic",
       "type": "municipality",
       "slug": "hamtic--antique",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0600608000-drrmo",
+          "agency": "Hamtic MDRRMO Rescue",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0936 829 8423",
+              "dial": "+639368298423",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://hamtic.gov.ph/?option=com_search&view=search"
+            }
+          ]
+        }
+      ]
     },
     "0600609000": {
       "psgc": "0600609000",

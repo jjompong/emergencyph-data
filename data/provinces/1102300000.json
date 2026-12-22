@@ -4,14 +4,34 @@
   "provinceName": "Davao del Norte",
   "regionPsgc": "1100000000",
   "regionName": "Region XI (Davao Region)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "1102300000": {
       "psgc": "1102300000",
       "name": "Davao del Norte",
       "type": "province",
       "slug": "davao-del-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-1102300000-drrmo",
+          "agency": "Davao del Norte PDRRMO Emergency Operations Center (Smart and TNT)",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0908 813 2007",
+              "dial": "+639088132007",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pia.gov.ph/news/authorities-lgus-assure-public-safety-this-holy-week/",
+              "notes": "PIA lists this emergency line for Smart and Talk ’N Text callers."
+            }
+          ]
+        }
+      ]
     },
     "1102301000": {
       "psgc": "1102301000",

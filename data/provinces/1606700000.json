@@ -184,7 +184,27 @@
       "name": "Gigaquit",
       "type": "municipality",
       "slug": "gigaquit--surigao-del-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1606711000-utilities",
+          "agency": "SURNECO San Isidro, Gigaquit Sub-office",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0920 945 9526",
+              "dial": "+639209459526",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://surneco.com.ph/",
+              "notes": "Office contact. Emergency dispatch and hours unconfirmed."
+            }
+          ]
+        }
+      ]
     },
     "1606714000": {
       "psgc": "1606714000",

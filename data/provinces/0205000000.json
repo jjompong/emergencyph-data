@@ -11,7 +11,39 @@
       "name": "Nueva Vizcaya",
       "type": "province",
       "slug": "nueva-vizcaya",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0205000000-drrmo",
+          "agency": "Nueva Vizcaya PDRRMO Office",
+          "category": "drrmo",
+          "numbers": [
+            {
+              "display": "0917 850 0670",
+              "dial": "+639178500670",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://nuevavizcaya.gov.ph/contact-us/",
+              "notes": "Office contact. Emergency dispatch and hours unconfirmed."
+            },
+            {
+              "display": "(078) 392-0154",
+              "dial": "+63783920154",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://nuevavizcaya.gov.ph/contact-us/",
+              "notes": "Office contact. Emergency dispatch and hours unconfirmed."
+            }
+          ]
+        }
+      ]
     },
     "0205001000": {
       "psgc": "0205001000",
