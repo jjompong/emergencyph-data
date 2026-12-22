@@ -4,7 +4,7 @@
   "provinceName": "Samar",
   "regionPsgc": "0800000000",
   "regionName": "Region VIII (Eastern Visayas)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "0806000000": {
       "psgc": "0806000000",
@@ -347,7 +347,55 @@
       "name": "Paranas",
       "type": "municipality",
       "slug": "paranas--samar",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-0806022000-utilities",
+          "agency": "SAMELCO II Paranas Main Office",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0939 903 7817",
+              "dial": "+639399037817",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://samelcodos.com/contact-us/"
+            },
+            {
+              "display": "0917 873 3453",
+              "dial": "+639178733453",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://samelcodos.com/contact-us/"
+            }
+          ]
+        },
+        {
+          "id": "lgu-0806022000-utilities-substation",
+          "agency": "SAMELCO II Paranas Substation",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0916 660 3276",
+              "dial": "+639166603276",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://samelcodos.com/contact-us/"
+            }
+          ]
+        }
+      ]
     },
     "0806023000": {
       "psgc": "0806023000",

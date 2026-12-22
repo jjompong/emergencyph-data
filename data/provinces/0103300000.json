@@ -11,7 +11,26 @@
       "name": "La Union",
       "type": "province",
       "slug": "la-union",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0103300000-coast-guard",
+          "agency": "Coast Guard Station La Union",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0936 265 9447",
+              "dial": "+639362659447",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pia.gov.ph/news/ph-coast-guard-ready-for-nika-response/"
+            }
+          ]
+        }
+      ]
     },
     "0103301000": {
       "psgc": "0103301000",

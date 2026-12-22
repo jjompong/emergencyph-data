@@ -11,7 +11,27 @@
       "name": "Eastern Samar",
       "type": "province",
       "slug": "eastern-samar",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0802600000-utilities",
+          "agency": "Eastern Samar Electric Cooperative (ESAMELCO)",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "(055) 560-1167",
+              "dial": "+63555601167",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.esamelco.com/contact",
+              "notes": "Electric cooperative office. Hours unconfirmed."
+            }
+          ]
+        }
+      ]
     },
     "0802601000": {
       "psgc": "0802601000",

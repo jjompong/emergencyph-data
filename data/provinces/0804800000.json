@@ -11,7 +11,59 @@
       "name": "Northern Samar",
       "type": "province",
       "slug": "northern-samar",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0804800000-utilities",
+          "agency": "Northern Samar Electric Cooperative (NORSAMELCO)",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0967 014 8423",
+              "dial": "+639670148423",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.norsamelco.com/"
+            },
+            {
+              "display": "0967 237 0255",
+              "dial": "+639672370255",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.norsamelco.com/"
+            },
+            {
+              "display": "0968 690 6150",
+              "dial": "+639686906150",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.norsamelco.com/"
+            },
+            {
+              "display": "0950 850 6795",
+              "dial": "+639508506795",
+              "type": "mobile",
+              "hours": "24/7",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://www.norsamelco.com/"
+            }
+          ]
+        }
+      ]
     },
     "0804801000": {
       "psgc": "0804801000",

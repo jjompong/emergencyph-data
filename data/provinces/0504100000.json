@@ -11,7 +11,26 @@
       "name": "Masbate",
       "type": "province",
       "slug": "masbate",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "prov-0504100000-coast-guard",
+          "agency": "Coast Guard Station Masbate",
+          "category": "coast_guard",
+          "numbers": [
+            {
+              "display": "0963 777 7190",
+              "dial": "+639637777190",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://pia.gov.ph/news/ph-coast-guard-ready-for-nika-response/"
+            }
+          ]
+        }
+      ]
     },
     "0504101000": {
       "psgc": "0504101000",

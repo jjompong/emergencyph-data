@@ -4,7 +4,7 @@
   "provinceName": "Lanao del Norte",
   "regionPsgc": "1000000000",
   "regionName": "Region X (Northern Mindanao)",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "locations": {
     "1003500000": {
       "psgc": "1003500000",
@@ -18,7 +18,26 @@
       "name": "Bacolod",
       "type": "municipality",
       "slug": "bacolod--lanao-del-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1003501000-utilities",
+          "agency": "LANECO Bacolod Branch",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0956 526 7108",
+              "dial": "+639565267108",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://laneco.co/wp-content/uploads/2026/01/LANECO-ANNUAL-REPORT-2024_smallest.pdf#page=93"
+            }
+          ]
+        }
+      ]
     },
     "1003502000": {
       "psgc": "1003502000",
@@ -67,14 +86,52 @@
       "name": "Lala",
       "type": "municipality",
       "slug": "lala--lanao-del-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1003509000-utilities",
+          "agency": "LANECO Lala Branch",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0956 526 7115",
+              "dial": "+639565267115",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://laneco.co/wp-content/uploads/2026/01/LANECO-ANNUAL-REPORT-2024_smallest.pdf#page=93"
+            }
+          ]
+        }
+      ]
     },
     "1003510000": {
       "psgc": "1003510000",
       "name": "Linamon",
       "type": "municipality",
       "slug": "linamon--lanao-del-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1003510000-utilities",
+          "agency": "LANECO Linamon Branch",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0956 526 7107",
+              "dial": "+639565267107",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://laneco.co/wp-content/uploads/2026/01/LANECO-ANNUAL-REPORT-2024_smallest.pdf#page=93"
+            }
+          ]
+        }
+      ]
     },
     "1003511000": {
       "psgc": "1003511000",
@@ -88,7 +145,26 @@
       "name": "Maigo",
       "type": "municipality",
       "slug": "maigo--lanao-del-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1003512000-utilities",
+          "agency": "LANECO Maigo Service Center",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "0956 526 7109",
+              "dial": "+639565267109",
+              "type": "mobile",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://laneco.co/wp-content/uploads/2026/01/LANECO-ANNUAL-REPORT-2024_smallest.pdf#page=93"
+            }
+          ]
+        }
+      ]
     },
     "1003513000": {
       "psgc": "1003513000",
@@ -158,7 +234,27 @@
       "name": "Tubod",
       "type": "municipality",
       "slug": "tubod--lanao-del-norte",
-      "contacts": []
+      "contacts": [
+        {
+          "id": "lgu-1003522000-utilities",
+          "agency": "LANECO Tubod Main Office",
+          "category": "utilities",
+          "numbers": [
+            {
+              "display": "(063) 302-7505",
+              "dial": "+63633027505",
+              "type": "landline",
+              "hours": "unknown",
+              "channels": [
+                "voice"
+              ],
+              "verified_at": "2026-12-22",
+              "source_url": "https://laneco.co/wp-content/uploads/2026/01/LANECO-ANNUAL-REPORT-2024_smallest.pdf#page=93",
+              "notes": "Electric cooperative main office. Hours unconfirmed."
+            }
+          ]
+        }
+      ]
     },
     "1003523000": {
       "psgc": "1003523000",
